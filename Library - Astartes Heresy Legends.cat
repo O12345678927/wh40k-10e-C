@@ -7377,7 +7377,7 @@
                         <entryLink import="true" name="Weapon Modifications" hidden="false" id="3f61-d834-f623-59a5" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
                       </entryLinks>
                     </entryLink>
-                    <entryLink import="true" name="Plasma Pistol - Maximal" hidden="false" id="40cf-20a2-05cf-256c" type="selectionEntry" targetId="a9d6-fe26-3e70-ec08">
+                    <entryLink import="true" name="Plasma Pistol" hidden="false" id="40cf-20a2-05cf-256c" type="selectionEntry" targetId="0313-40d8-7c6a-79a4">
                       <entryLinks>
                         <entryLink import="true" name="Weapon Modifications" hidden="false" id="ff18-a748-f145-34c8" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
                       </entryLinks>
@@ -7810,7 +7810,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       <profiles>
         <profile name="Bolt Pistol" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="49c0-4f87-fe1b-0cd9">
           <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc"/>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
@@ -7820,46 +7820,6 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
           </characteristics>
         </profile>
       </profiles>
-      <comment>BS 4+</comment>
-    </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Plasma Pistol - Maximal" hidden="false" id="a9d6-fe26-3e70-ec08">
-      <profiles>
-        <profile name="Plasma Pistol - Maximal" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="3c8f-e848-ad73-4a1d">
-          <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters, Hazardous</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink name="Hazardous" id="61d9-c513-7f25-58d8" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
-        <infoLink name="Close-Quarters" id="bf34-f11d-92b7-91a6" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
-      </infoLinks>
-      <comment>BS 4+</comment>
-    </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Plasma Pistol - Sustained" hidden="false" id="2114-da34-daff-6ead">
-      <profiles>
-        <profile name="Plasma Pistol - Sustained" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="054e-63f6-994d-7b12">
-          <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters</characteristic>
-          </characteristics>
-          <comment>BS 4+</comment>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink name="Close-Quarters" id="2086-5b4a-69ac-3d3a" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
-      </infoLinks>
       <comment>BS 4+</comment>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="15 Khenetai Occult Cabal" hidden="false" id="5c83-21ae-a143-1869">
@@ -7989,7 +7949,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
       </costs>
       <modifiers>
-        <modifier type="set" value="170" field="51b2-306e-1021-d207">
+        <modifier type="set" value="160" field="51b2-306e-1021-d207">
           <conditions>
             <condition type="atLeast" value="4" field="selections" scope="5c83-21ae-a143-1869" childId="cd7a-9e06-14c9-2ece" shared="true" id="6b72-bd16-9183-b00b"/>
           </conditions>
@@ -8550,7 +8510,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
                     <entryLink import="true" name="Weapon Modifications" hidden="false" id="57a9-904c-a4cd-4f31" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
                   </entryLinks>
                 </entryLink>
-                <entryLink import="true" name="Aether-Fire Cannon" hidden="false" id="1e12-134e-5d84-4b13" type="selectionEntry" targetId="af41-119e-dde1-ca53">
+                <entryLink import="true" name="Asphyx Bolt Cannon" hidden="false" id="1e12-134e-5d84-4b13" type="selectionEntry" targetId="7f8f-0605-ae4a-31b5">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e954-5e94-4640-0aa2"/>
                   </constraints>
@@ -8685,18 +8645,68 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Plasma Pistol" hidden="false" id="0313-40d8-7c6a-79a4">
-      <entryLinks>
-        <entryLink import="true" name="Plasma Pistol - Maximal" hidden="false" id="efaa-92c9-f009-f40c" type="selectionEntry" targetId="a9d6-fe26-3e70-ec08"/>
-        <entryLink import="true" name="Plasma Pistol - Sustained" hidden="false" id="83ff-247e-deb5-23d7" type="selectionEntry" targetId="2114-da34-daff-6ead"/>
-      </entryLinks>
       <comment>BS 4+</comment>
+      <profiles>
+        <profile name="Plasma Pistol - Maximal" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="5514-6d5e-7eb0-4c42">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters, Hazardous</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Plasma Pistol - Sustained" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="38d9-2f95-c55b-49d3">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">4+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters</characteristic>
+          </characteristics>
+          <comment>BS 3+</comment>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Close-Quarters" id="77aa-3686-f571-a854" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Hazardous" id="5446-c620-b2d0-7c40" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Plasma Pistol" hidden="false" id="8d17-a4f8-d2eb-f655">
-      <entryLinks>
-        <entryLink import="true" name="Plasma Pistol - Maximal" hidden="false" id="7816-23d6-8593-f144" type="selectionEntry" targetId="54f9-d40d-0824-9908"/>
-        <entryLink import="true" name="Plasma Pistol - Sustained" hidden="false" id="13bb-ee3a-1a39-9547" type="selectionEntry" targetId="5fed-7a00-99a9-0e0e"/>
-      </entryLinks>
       <comment>BS 3+</comment>
+      <profiles>
+        <profile name="Plasma Pistol - Sustained" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="4663-ddda-be02-99a6">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters</characteristic>
+          </characteristics>
+          <comment>BS 3+</comment>
+        </profile>
+        <profile name="Plasma Pistol - Maximal" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="ce29-4ddd-37ff-7e09">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters, Hazardous</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Hazardous" id="3ed8-766e-ad83-40b7" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
+        <infoLink name="Close-Quarters" id="1be6-8932-1445-6773" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Asphyx Bolter" hidden="false" id="6b33-0f74-054a-bbb9">
       <profiles>
@@ -10450,7 +10460,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       <modifiers>
         <modifier type="set" value="200" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="3" field="selections" scope="self" childId="model" shared="true" id="92c9-13ca-4f68-6257" includeChildSelections="true"/>
+            <condition type="atLeast" value="4" field="selections" scope="self" childId="model" shared="true" id="92c9-13ca-4f68-6257" includeChildSelections="true"/>
           </conditions>
         </modifier>
         <modifier type="set" value="true" field="hidden">
@@ -11203,19 +11213,19 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
                   </constraints>
                   <entryLinks>
                     <entryLink import="true" name="Master Crafted Power Weapon" hidden="false" id="07cc-0aa9-408d-dd6b" type="selectionEntry" targetId="5ad9-0080-f4ed-c047">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Modifications" hidden="false" id="2c20-b2d0-69a1-be8f" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
-                      </entryLinks>
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="100f-f668-1ef0-25ef"/>
+                      </constraints>
                     </entryLink>
                     <entryLink import="true" name="Astartes Chainsword" hidden="false" id="9d5f-f384-738a-a5a0" type="selectionEntry" targetId="7e34-8740-a71f-e50f">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Modifications" hidden="false" id="c32d-83bb-7129-1a56" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
-                      </entryLinks>
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1349-bb21-1f01-c8b0"/>
+                      </constraints>
                     </entryLink>
                     <entryLink import="true" name="Power Fist" hidden="false" id="b9e2-e4c7-1921-7a81" type="selectionEntry" targetId="2e1a-4543-ecfe-8deb">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Modifications" hidden="false" id="4b56-6f25-74c0-ec94" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
-                      </entryLinks>
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c579-0229-c9b9-d5ae"/>
+                      </constraints>
                     </entryLink>
                   </entryLinks>
                 </selectionEntryGroup>
@@ -11296,9 +11306,21 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
               <selectionEntryGroups>
                 <selectionEntryGroup name="Weapon Option" id="a17b-2cfc-e47d-232d" hidden="false">
                   <entryLinks>
-                    <entryLink import="true" name="Bolt Rifle" hidden="false" id="e59e-3ab0-3ae2-de46" type="selectionEntry" targetId="6adc-185b-160e-b8d9"/>
-                    <entryLink import="true" name="Astartes Chainsword" hidden="false" id="7760-f12d-4a6f-fdb8" type="selectionEntry" targetId="7e34-8740-a71f-e50f"/>
-                    <entryLink import="true" name="Volkite Charger" hidden="false" id="2a86-e980-ce8c-64f9" type="selectionEntry" targetId="0e27-3a19-466a-a661"/>
+                    <entryLink import="true" name="Bolt Rifle" hidden="false" id="e59e-3ab0-3ae2-de46" type="selectionEntry" targetId="6adc-185b-160e-b8d9">
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e585-b9cf-438f-7540"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink import="true" name="Astartes Chainsword" hidden="false" id="7760-f12d-4a6f-fdb8" type="selectionEntry" targetId="7e34-8740-a71f-e50f">
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9eb2-52ba-c6f3-f96c"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink import="true" name="Volkite Charger" hidden="false" id="2a86-e980-ce8c-64f9" type="selectionEntry" targetId="0e27-3a19-466a-a661">
+                      <constraints>
+                        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7684-d801-6a5c-e4f8"/>
+                      </constraints>
+                    </entryLink>
                   </entryLinks>
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="11ee-fbd3-4ba5-9f3c"/>
@@ -11629,10 +11651,6 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       <comment>A4 WS3+</comment>
     </selectionEntry>
     <selectionEntry id="7e34-8740-a71f-e50f" name="Astartes Chainsword" hidden="false" collective="false" import="true" type="upgrade">
-      <constraints>
-        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f04b-544b-6f45-4ac9" type="min"/>
-        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="252f-c55e-0ba1-034a" type="max"/>
-      </constraints>
       <profiles>
         <profile id="e389-b103-d253-272a" name="Astartes Chainsword" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
@@ -12120,7 +12138,7 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
             <selectionEntry type="model" import="true" name="Pyroclast" hidden="false" id="7865-1b28-ec22-b5a1" sortIndex="2">
               <constraints>
                 <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="4911-0273-da5a-f181"/>
-                <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="e25e-97e2-46fd-b4e3"/>
+                <constraint type="max" value="9" field="selections" scope="parent" shared="true" id="e25e-97e2-46fd-b4e3"/>
               </constraints>
               <entryLinks>
                 <entryLink import="true" name="Pyroclast Flame Projector" hidden="false" id="7240-d26a-298c-df22" type="selectionEntry" targetId="9326-ba4a-fcc7-e8e1">
@@ -12205,7 +12223,7 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
           </selectionEntries>
           <constraints>
             <constraint type="min" value="5" field="selections" scope="parent" shared="true" id="0282-68ba-afca-c8f5" includeChildSelections="true"/>
-            <constraint type="max" value="5" field="selections" scope="parent" shared="true" id="f1d8-e83b-bb13-17a2" includeChildSelections="true"/>
+            <constraint type="max" value="10" field="selections" scope="parent" shared="true" id="f1d8-e83b-bb13-17a2" includeChildSelections="true"/>
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -13245,7 +13263,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
       <modifiers>
         <modifier type="set" value="240" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="3" field="selections" scope="parent" childId="540d-d771-ab2f-769e" shared="true"/>
+            <condition type="atLeast" value="4" field="selections" scope="self" childId="model" shared="true" includeChildSelections="true"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -13343,36 +13361,37 @@ Each Unit may only use this Ability once per Battle</characteristic>
                   <entryLinks>
                     <entryLink import="true" name="Volkite Cavitor" hidden="false" id="cacd-4ebe-8456-f956" type="selectionEntry" targetId="3c9e-3880-d2fe-0207">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3446-69f8-96a0-068f"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5f14-cac5-bed9-a6f4"/>
                       </constraints>
                     </entryLink>
                     <entryLink import="true" name="Heavy flamer" hidden="false" id="4b9f-5727-7fbe-3cb6" type="selectionEntry" targetId="bcef-39ba-a990-5490">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f5ff-5797-5249-da71"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2389-f281-8034-18b9"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d6b6-78c1-22f4-4a74"/>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="650e-6c4a-0e7f-2719"/>
                   </constraints>
                 </selectionEntryGroup>
                 <selectionEntryGroup name="Melee Weapon" id="7525-87e1-efda-ae38" hidden="false">
                   <entryLinks>
                     <entryLink import="true" name="Power Weapon" hidden="false" id="96eb-afb4-d31b-7b79" type="selectionEntry" targetId="8504-91b4-305a-b7d7">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cff1-5c58-1fde-f88e"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0907-dbe6-0a2f-319c"/>
                       </constraints>
                     </entryLink>
                     <entryLink import="true" name="Nostraman Chainglaive" hidden="false" id="db8d-c29e-a1c8-d923" type="selectionEntry" targetId="6482-c97f-fc7c-10a2">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="095b-4167-c26c-77de"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4c92-e8d7-1481-e1cd"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ccb7-b9d4-09ff-deef"/>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="60c0-f224-8c66-81ce"/>
+                  </constraints>
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
@@ -13429,31 +13448,28 @@ Each Unit may only use this Ability once per Battle</characteristic>
                   <entryLinks>
                     <entryLink import="true" name="Combi-Weapon" hidden="false" id="2d17-40db-6bd9-e127" type="selectionEntry" targetId="8882-6dc0-3a7b-5266">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4f5e-2196-31f3-e58e"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7f84-ed2a-8c65-3780"/>
                       </constraints>
                     </entryLink>
                     <entryLink import="true" name="Volkite Cavitor" hidden="false" id="fcb7-9b69-32df-f654" type="selectionEntry" targetId="3c9e-3880-d2fe-0207">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="35d8-950d-79bf-5287"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f2ee-919c-b780-6b3f"/>
                       </constraints>
                     </entryLink>
                     <entryLink import="true" name="Combi-Bolter" hidden="false" id="e0a9-86f5-1371-f757" type="selectionEntry" targetId="670a-2bad-e270-b2ea">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="af0b-6402-7c7a-1298"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d1db-30e0-64a7-edca"/>
                       </constraints>
                     </entryLink>
                     <entryLink import="true" name="Heavy flamer" hidden="false" id="f86d-86f5-34da-14c4" type="selectionEntry" targetId="bcef-39ba-a990-5490">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c6ca-236b-e378-dc9e"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cd0d-4dd8-b022-0798"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a077-cb9d-ccaf-2384"/>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="efa3-1635-db13-ae0a"/>
                   </constraints>
                 </selectionEntryGroup>
               </selectionEntryGroups>
@@ -13461,7 +13477,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
           </selectionEntries>
           <constraints>
             <constraint type="min" value="5" field="selections" scope="parent" shared="true" id="d994-9761-d108-4db3"/>
-            <constraint type="max" value="10" field="selections" scope="parent" shared="true" id="dcd6-d7fe-60fe-0b7f" includeChildSelections="false"/>
+            <constraint type="max" value="20" field="selections" scope="parent" shared="true" id="dcd6-d7fe-60fe-0b7f" includeChildSelections="false"/>
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -13693,9 +13709,6 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
               </constraints>
               <entryLinks>
                 <entryLink import="true" name="Plasma Pistol" hidden="false" id="4bdb-7d65-deb4-049f" type="selectionEntry" targetId="8d17-a4f8-d2eb-f655">
-                  <entryLinks>
-                    <entryLink import="true" name="Weapon Modifications" hidden="false" id="8314-2fd6-0e92-4f14" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
-                  </entryLinks>
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6394-4b59-d595-5667" includeChildSelections="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="16c8-4c97-77f9-e255" includeChildSelections="false"/>
@@ -13718,11 +13731,7 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
                 <selectionEntryGroup name="Melee Weapon" id="df9b-b68f-d23b-5a62" hidden="false">
                   <entryLinks>
                     <entryLink import="true" name="Nostraman Chainglaive" hidden="false" id="1e6a-802f-bcc4-ddb7" type="selectionEntry" targetId="4364-3252-cb68-45e8">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Modifications" hidden="false" id="db8b-10c0-e70e-c238" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
-                      </entryLinks>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ba34-3554-ae92-c330" includeChildSelections="false"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ef95-9363-3d40-8a41" includeChildSelections="false"/>
                       </constraints>
                     </entryLink>
@@ -13731,11 +13740,14 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
                         <entryLink import="true" name="Weapon Modifications" hidden="false" id="c848-b835-cb8d-4182" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
                       </entryLinks>
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b929-e10b-533e-e9fc" includeChildSelections="false"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b85a-3d5a-58c0-73f8" includeChildSelections="false"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="10a0-507f-e717-a728"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8dc4-aeeb-8fd4-993a"/>
+                  </constraints>
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
@@ -14059,12 +14071,12 @@ Each Unit may only use this Ability once per Battle</characteristic>
       <modifiers>
         <modifier type="set" value="260" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="6" field="selections" scope="parent" childId="19e6-de24-d459-5b66" shared="true"/>
+            <condition type="atLeast" value="6" field="selections" scope="self" childId="model" shared="true" includeChildSelections="true"/>
           </conditions>
         </modifier>
         <modifier type="set" value="370" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="11" field="selections" scope="parent" childId="19e6-de24-d459-5b66" shared="true"/>
+            <condition type="atLeast" value="11" field="selections" scope="self" childId="model" shared="true" includeChildSelections="true"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -14257,7 +14269,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
             <selectionEntry type="model" import="true" name="Phoenix Guard" hidden="false" id="9b26-bf5e-d11f-6d4e">
               <constraints>
                 <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="a9b7-7645-3830-54f4"/>
-                <constraint type="max" value="9" field="selections" scope="parent" shared="true" id="74a4-5171-189d-23ec"/>
+                <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="74a4-5171-189d-23ec"/>
               </constraints>
               <entryLinks>
                 <entryLink import="true" name="Phoenix Power Spear" hidden="false" id="b455-4f9e-5878-4510" type="selectionEntry" targetId="8752-b27e-b551-1d55">
@@ -14431,46 +14443,6 @@ Each Unit may only use this Ability once per Battle</characteristic>
         </profile>
       </profiles>
       <comment>A4 2+</comment>
-    </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Plasma Pistol - Sustained" hidden="false" id="5fed-7a00-99a9-0e0e">
-      <profiles>
-        <profile name="Plasma Pistol - Sustained" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="e213-2a29-b542-e040">
-          <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters</characteristic>
-          </characteristics>
-          <comment>BS 3+</comment>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink name="Close-Quarters" id="ae08-7273-7e2a-8fc2" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
-      </infoLinks>
-      <comment>BS 3+</comment>
-    </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Plasma Pistol - Maximal" hidden="false" id="54f9-d40d-0824-9908">
-      <profiles>
-        <profile name="Plasma Pistol - Maximal" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="02a4-b74c-2375-e9d2">
-          <characteristics>
-            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
-            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters, Hazardous</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink name="Hazardous" id="a1bd-8bdc-5eeb-ae6d" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
-        <infoLink name="Close-Quarters" id="1378-1094-fce7-d970" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
-      </infoLinks>
-      <comment>BS 3+</comment>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedProfiles>
