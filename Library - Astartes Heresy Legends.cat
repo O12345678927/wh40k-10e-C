@@ -9022,14 +9022,15 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="S" typeId="2229-f494-25db-c5d3">6</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Devastating Wounds, Ignores Cover, Heavy</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Devastating Wounds, Ignores Cover, Heavy, Blast 1</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Heavy" id="f7e6-2a10-558c-a7bf" hidden="false" type="rule" targetId="1202-10a8-78e9-4c67"/>
+        <infoLink name="Blast" id="f7e6-2a10-558c-a7bf" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
         <infoLink name="Devastating Wounds" id="34c6-d0fc-b6b2-a96d" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
         <infoLink name="Ignores Cover" id="96bd-4bb3-2e76-b7e5" hidden="false" type="rule" targetId="4640-43e7-30b-215a"/>
+        <infoLink name="Heavy" id="59a8-e4fa-175f-1ab1" hidden="false" type="rule" targetId="1202-10a8-78e9-4c67"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Close combat weapon" hidden="false" id="e515-c471-0738-9df1" collective="true">
@@ -11194,7 +11195,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
                         <entryLink import="true" name="Weapon Modifications" hidden="false" id="3a4a-275d-df2d-e9ea" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
                       </entryLinks>
                     </entryLink>
-                    <entryLink import="true" name="Bolt Rifle" hidden="false" id="168b-3c79-f61f-1f60" type="selectionEntry" targetId="6adc-185b-160e-b8d9" sortIndex="2">
+                    <entryLink import="true" name="Heavy Bolt Rifle" hidden="false" id="168b-3c79-f61f-1f60" type="selectionEntry" targetId="44e1-df6a-49ca-5ebf" sortIndex="2">
                       <entryLinks>
                         <entryLink import="true" name="Weapon Modifications" hidden="false" id="a62a-e038-c992-8c9b" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
                       </entryLinks>
@@ -11306,7 +11307,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
               <selectionEntryGroups>
                 <selectionEntryGroup name="Weapon Option" id="a17b-2cfc-e47d-232d" hidden="false">
                   <entryLinks>
-                    <entryLink import="true" name="Bolt Rifle" hidden="false" id="e59e-3ab0-3ae2-de46" type="selectionEntry" targetId="6adc-185b-160e-b8d9">
+                    <entryLink import="true" name="Heavy Bolt Rifle" hidden="false" id="e59e-3ab0-3ae2-de46" type="selectionEntry" targetId="44e1-df6a-49ca-5ebf">
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e585-b9cf-438f-7540"/>
                       </constraints>
@@ -13417,25 +13418,21 @@ Each Unit may only use this Ability once per Battle</characteristic>
                   <entryLinks>
                     <entryLink import="true" name="Headsman&apos;s Axe" hidden="false" id="3761-ff34-5397-63a6" type="selectionEntry" targetId="0273-bfc0-ead7-ab96">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e381-8137-6c97-da4b"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0b63-43bf-307e-47c4"/>
                       </constraints>
                     </entryLink>
                     <entryLink import="true" name="Power Weapon" hidden="false" id="b6fd-9028-e5ac-5311" type="selectionEntry" targetId="8504-91b4-305a-b7d7">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c059-21ea-507e-26f8"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="380d-a2a4-3a19-6457"/>
                       </constraints>
                     </entryLink>
                     <entryLink import="true" name="Nostraman Chainglaive" hidden="false" id="8b48-e68c-a2aa-b19b" type="selectionEntry" targetId="6482-c97f-fc7c-10a2">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="56b7-4a60-4b0f-6f95"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a88c-a8d8-be4e-5bd3"/>
                       </constraints>
                     </entryLink>
                     <entryLink import="true" name="Escaton Power Claw" hidden="false" id="db1f-187e-1d3d-6457" type="selectionEntry" targetId="c624-1ea7-b9ef-d27a">
                       <constraints>
-                        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="af27-9f2e-f0c8-6507"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bdf8-5c71-6306-aeb6"/>
                       </constraints>
                     </entryLink>
@@ -13757,7 +13754,7 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
       <modifiers>
         <modifier type="set" value="260" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="5" field="selections" scope="parent" childId="8ab3-d9af-41a5-8279" shared="true"/>
+            <condition type="atLeast" value="6" field="selections" scope="self" childId="model" shared="true" includeChildSelections="true"/>
           </conditions>
         </modifier>
       </modifiers>
