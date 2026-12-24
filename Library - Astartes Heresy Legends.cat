@@ -8693,8 +8693,8 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Plasma Pistol" hidden="false" id="8d17-a4f8-d2eb-f655">
       <entryLinks>
-        <entryLink import="true" name="Plasma Pistol - Maximal" hidden="false" id="7816-23d6-8593-f144" type="selectionEntry" targetId="4681-c186-db4f-1676"/>
-        <entryLink import="true" name="Plasma Pistol - Sustained" hidden="false" id="13bb-ee3a-1a39-9547" type="selectionEntry" targetId="251e-ee48-1bcc-a5e0"/>
+        <entryLink import="true" name="Plasma Pistol - Maximal" hidden="false" id="7816-23d6-8593-f144" type="selectionEntry" targetId="54f9-d40d-0824-9908"/>
+        <entryLink import="true" name="Plasma Pistol - Sustained" hidden="false" id="13bb-ee3a-1a39-9547" type="selectionEntry" targetId="5fed-7a00-99a9-0e0e"/>
       </entryLinks>
       <comment>BS 3+</comment>
     </selectionEntry>
@@ -11217,11 +11217,6 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
                         <entryLink import="true" name="Weapon Modifications" hidden="false" id="4b56-6f25-74c0-ec94" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
                       </entryLinks>
                     </entryLink>
-                    <entryLink import="true" name="Close combat weapon" hidden="false" id="4ec6-bc4d-efb2-879d" type="selectionEntry" targetId="e515-c471-0738-9df1">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Modifications" hidden="false" id="7076-57dc-3d83-c69e" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
-                      </entryLinks>
-                    </entryLink>
                   </entryLinks>
                 </selectionEntryGroup>
               </selectionEntryGroups>
@@ -11338,6 +11333,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </modifiers>
       <infoLinks>
         <infoLink name="Feel No Pain" id="90d4-4536-a90d-69a4" hidden="false" type="rule" targetId="9bf4-280f-bbe2-6fbb"/>
+        <infoLink name="Invulnerable Save [5+]" id="5033-a322-8bc9-199d" hidden="false" type="profile" targetId="0b83-bdb8-5b21-0efc"/>
       </infoLinks>
       <modifierGroups>
         <modifierGroup type="and">
@@ -14435,6 +14431,46 @@ Each Unit may only use this Ability once per Battle</characteristic>
         </profile>
       </profiles>
       <comment>A4 2+</comment>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Plasma Pistol - Sustained" hidden="false" id="5fed-7a00-99a9-0e0e">
+      <profiles>
+        <profile name="Plasma Pistol - Sustained" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="e213-2a29-b542-e040">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters</characteristic>
+          </characteristics>
+          <comment>BS 3+</comment>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Close-Quarters" id="ae08-7273-7e2a-8fc2" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+      </infoLinks>
+      <comment>BS 3+</comment>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Plasma Pistol - Maximal" hidden="false" id="54f9-d40d-0824-9908">
+      <profiles>
+        <profile name="Plasma Pistol - Maximal" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="02a4-b74c-2375-e9d2">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters, Hazardous</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Hazardous" id="a1bd-8bdc-5eeb-ae6d" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
+        <infoLink name="Close-Quarters" id="1378-1094-fce7-d970" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+      </infoLinks>
+      <comment>BS 3+</comment>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedProfiles>
