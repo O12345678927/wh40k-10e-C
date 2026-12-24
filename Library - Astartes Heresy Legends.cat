@@ -13567,6 +13567,9 @@ Each Unit may only use this Ability once per Battle</characteristic>
       <categoryLinks>
         <categoryLink name="Melee Weapon" hidden="false" id="dcc5-6f0a-b7af-a6ea" targetId="ccdd-3987-11ed-90cd" primary="false"/>
       </categoryLinks>
+      <infoLinks>
+        <infoLink name="Devastating Wounds" id="6867-7924-5d8e-6387" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Escaton Power Claw" hidden="false" id="c624-1ea7-b9ef-d27a" collective="false">
       <profiles>
@@ -13587,6 +13590,10 @@ Each Unit may only use this Ability once per Battle</characteristic>
       <categoryLinks>
         <categoryLink name="Melee Weapon" hidden="false" id="740d-bced-24e4-71ab" targetId="ccdd-3987-11ed-90cd" primary="false"/>
       </categoryLinks>
+      <infoLinks>
+        <infoLink name="Anti-" id="4eb0-98fd-6f89-c51d" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
+        <infoLink name="Devastating Wounds" id="54f2-b58b-ac70-90d8" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Headsman&apos;s Axe" hidden="false" id="0273-bfc0-ead7-ab96" collective="false">
       <profiles>
@@ -13607,6 +13614,9 @@ Each Unit may only use this Ability once per Battle</characteristic>
       <categoryLinks>
         <categoryLink name="Melee Weapon" hidden="false" id="2ade-d5df-7875-5377" targetId="ccdd-3987-11ed-90cd" primary="false"/>
       </categoryLinks>
+      <infoLinks>
+        <infoLink name="Devastating Wounds" id="a6f3-e386-0b17-8348" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Power Weapon" hidden="false" id="8504-91b4-305a-b7d7" collective="false">
       <profiles>
@@ -13778,6 +13788,9 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
       <categoryLinks>
         <categoryLink name="Melee Weapon" hidden="false" id="595f-4264-ef1b-392a" targetId="ccdd-3987-11ed-90cd" primary="false"/>
       </categoryLinks>
+      <infoLinks>
+        <infoLink name="Devastating Wounds" id="e266-e34f-51b8-7c75" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="4 Tyrant Siege Terminators" hidden="false" id="4901-a60a-fcd6-5f97">
       <categoryLinks>
