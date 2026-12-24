@@ -7293,6 +7293,11 @@
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Models with the Bulky [X] Ability take up X spaces when inside a transport</characteristic>
           </characteristics>
         </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="6f19-a309-d3e0-d7f5">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Astartes Jump Pack Unit; it can be attached to this Unit instead</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <constraints>
         <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="7207-7a27-0ac8-7982"/>
@@ -7530,6 +7535,11 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <profile name="Bulky [2]" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="baba-668a-eb12-599a">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Models with the Bulky [X] Ability take up X spaces when inside a transport</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="b3b8-e95d-a74d-8baf">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Unit; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -7864,6 +7874,11 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <profile name="Mindsong of Blades [PSYCHIC]" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="a4ed-5dbb-4f17-1ab7">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Command phase, you can make a psychic test - Warp Charge 5; If you succeeded improve the Movement Characteristic of models in this unit by 1 until the end of the turn. Also, improve the A and WS Characteristic of melee weapons equipped by models in this unit by 1.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="72d8-2da9-66dc-db12">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Leader Unit can be attached to a Bladeguard Veteran or Chosen Squad; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -8748,9 +8763,9 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Ignores Cover, Heavy</characteristic>
           </characteristics>
         </profile>
@@ -8759,9 +8774,9 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Hazardous, Ignores Cover, Heavy</characteristic>
           </characteristics>
         </profile>
@@ -8905,6 +8920,11 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <profile name="Perfect Hunters" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="3c9a-cbc5-5fab-1874">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the battle *or* if the Sun Killer Quarry is Destroyed; Designate one enemy unit to be the Sun Killer Quarry. When a model in this unit makes an attack that targets the Sun Killer Quarry; you may re-roll Hit and Wound Rolls of 1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="ec6c-80f5-3225-2874">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Sternguard or Havoc Unit, it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9952,18 +9972,19 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <profile name="Scatterbolt Launcher" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="59bd-6644-0195-6d5c">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+1</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent, Twin Linked</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent, Twin Linked, Blast</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Torrent" id="c29f-c6e0-9eb2-064d" hidden="false" type="rule" targetId="5edf-d619-23e0-9b56"/>
+        <infoLink name="Blast" id="c29f-c6e0-9eb2-064d" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
         <infoLink name="Twin-linked" id="d085-be94-93cd-15d1" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
+        <infoLink name="Torrent" id="0356-2464-e2a6-4eb1" hidden="false" type="rule" targetId="5edf-d619-23e0-9b56"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Ranged Weapon" hidden="false" id="0f4d-5c20-fa2c-5108" targetId="eeda-8544-a2f3-3fab" primary="false"/>
@@ -10016,16 +10037,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </profile>
         <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="56c9-e4ad-215e-f8fe">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
-
-■ Assault Intercessor Squad
-■ Desolation Squad
-■ Devastator Squad
-■ Hellblaster Squad
-■ Infernus Squad
-■ Intercessor Squad
-■ Sternguard Veteran Squad
-■ Tactical Squad</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This Unit can Join any Unit a Librarian or Sorcerer Unit could join</characteristic>
           </characteristics>
         </profile>
         <profile name="Call of the Wind" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="8dfd-7f42-e420-ce4b">
@@ -10186,7 +10198,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </profile>
         <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="787d-acc6-4af2-66ab">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Squad or Terminator Assault Squad Unit; it can be attached to this Unit instead</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Unit; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -10308,7 +10320,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent</characteristic>
           </characteristics>
         </profile>
@@ -10319,7 +10331,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent, Hazardous</characteristic>
           </characteristics>
         </profile>
@@ -10438,7 +10450,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       <modifiers>
         <modifier type="set" value="200" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="6" field="selections" scope="self" childId="model" shared="true" id="92c9-13ca-4f68-6257" includeChildSelections="true"/>
+            <condition type="atLeast" value="3" field="selections" scope="self" childId="model" shared="true" id="92c9-13ca-4f68-6257" includeChildSelections="true"/>
           </conditions>
         </modifier>
         <modifier type="set" value="true" field="hidden">
@@ -10534,7 +10546,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </modifierGroups>
       <rules>
         <rule name="Leaders" id="cdcb-6ab7-e278-8ce4" hidden="false">
-          <description>If a Model can be Attached to an INFERNUS SQUAD Unit; it can be Attached to this Unit instead</description>
+          <description>If a Model can be Attached to an INFERNUS or HAVOC Unit; it can be Attached to this Unit instead</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -10605,7 +10617,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       <profiles>
         <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="06b7-7afa-30ed-e16f">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Intercessor, Assault Intercessor, or Tactical Squad Unit; it can be attached to this Unit instead</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Astartes Battleline Unit; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
         <profile name="Shield Wall" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="2665-d93d-8dc6-3ffe">
@@ -10822,7 +10834,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       <profiles>
         <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="742b-b29d-7689-9684">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Squad or Terminator Assault Squad Unit, it can be attached to this Unit instead</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Unit, it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
         <profile name="Unflinching Bulwark" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="0fad-d637-1c3f-60c3">
@@ -11021,13 +11033,9 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Shooting phase, you can select one Friendly Unit within 12&quot; of and visible to this PSYKER and roll one D6: on a 1, this PSYKER Model suffers 1 mortal wound; on a 2-5, that Friendly Unit gains the Stealth Ability, on a 6, that Friendly Unit also gains the Feel No Pain 6+ Ability (if a Model already has the Feel No Pain Ability, improve the value of that Feel No Pain Ability by 1)</characteristic>
           </characteristics>
         </profile>
-        <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f81e-c21c-0276-d69d">
+        <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="53fd-3b20-9f9a-8790">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
-
-■ Wolf Guard Headtakers
-■ Grey Hunters
-■ Blood Claws</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This Unit can Join any Unit a Librarian or Sorcerer Unit could join</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -11150,7 +11158,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </profile>
         <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="7ab8-1b49-5f4c-7a66">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Gravis Unit, it can be attached to this Unit instead</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Gravis, Mutilator or Obliterator Unit, it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -11418,6 +11426,11 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <profile name="The Flesh Is Weak (5+++)" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="75df-abce-847e-e287">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Models in this unit have the Feel No Pain 5+ Ability</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="546f-7c69-688f-e3f1">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Unit; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -11754,7 +11767,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </profile>
         <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="82e2-aaf2-c6b1-f21c">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a PHOBOS Unit, it can be attached to this Unit instead</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Astartes Infantry Unit, it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
         <profile name="Ravenlord&apos;s Judgement" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="47f2-736a-0a9e-d1cf">
@@ -11924,6 +11937,11 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
 ■ **Incursion** - 1
 ■ **Strike Force** - 2
 ■ **Onslaught** - 3</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="4985-e7eb-0b07-6bfe">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Astartes Jump Pack Unit; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12288,6 +12306,11 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
         </modifierGroup>
       </modifierGroups>
       <comment>Mine</comment>
+      <rules>
+        <rule name="Leaders" id="3cb6-0e9f-715e-b986" hidden="false">
+          <description>If a Model can be Attached to an INFERNUS or HAVOC Unit; it can be Attached to this Unit instead</description>
+        </rule>
+      </rules>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Pyroclast Flame Projector" hidden="false" id="9326-ba4a-fcc7-e8e1">
       <profiles>
@@ -12338,6 +12361,11 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
         <profile name="It Will Not Die" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="1794-a8a5-eceb-0bbf">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the End of each of your Turns, roll 1D6 for each Wound suffered by Models in this Unit; on a 6+ that Model regains one lost Wound</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="bd0f-23d3-918a-b00a">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Unit; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12552,7 +12580,7 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
       <profiles>
         <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="c63b-8c6e-690f-b122">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Leader Unit can be attached to a Bladeguard Veteran Squad; it can be attached to this Unit instead</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Leader Unit can be attached to a Bladeguard Veteran or Chosen Squad; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
         <profile name="Tactical Flexibility" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="685e-62d8-5bfc-7602">
@@ -12759,15 +12787,15 @@ Each Unit may only use this Ability once per Battle</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in this unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="5476-9429-b8d3-372c">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Intercessor or Tactical Squad Unit, it can be attached to this Unit instead</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Tactical Flexibility" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="fb1d-5b5c-9437-6c3a">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle round, one Unit from your army may use this Ability. When that Unit is targeted with a Stratagem; Reduce the CP cost of that use of that Stratagem by 1CP.
 Each Unit may only use this Ability once per Battle</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="a28c-5e88-173e-53bc">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Astartes Battleline Unit; it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12973,6 +13001,11 @@ Each Unit may only use this Ability once per Battle</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Models in this Unit start the Game Hidden, and remain Hidden until they make a Ranged Attack</characteristic>
           </characteristics>
         </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f5cb-6382-eff6-0296">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Unit; it can be attached to this Unit instead</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="0766-8410-077e-eef8" targetId="cf47-a0d7-7207-29dc" primary="true"/>
@@ -13131,6 +13164,11 @@ Each Unit may only use this Ability once per Battle</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Weapons equipped by Models in this Unit gain the Precision Ability</characteristic>
           </characteristics>
         </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="7322-826b-0664-054f">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Astartes Infantry Unit, it can be attached to this Unit instead</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <selectionEntryGroups>
         <selectionEntryGroup name="Headhunters" id="adc3-0f67-5e62-e26b" hidden="false" sortIndex="2">
@@ -13265,6 +13303,11 @@ Each Unit may only use this Ability once per Battle</characteristic>
   ▀  If the Target Unit&apos;s Current Strength is less than This Unit&apos;s Current Strength; Add 1 to the Wound Roll</characteristic>
           </characteristics>
         </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f652-23bb-47b7-5686">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Unit; it can be attached to this Unit instead</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="e946-0910-5a0a-4f18" targetId="cf47-a0d7-7207-29dc" primary="true"/>
@@ -13316,8 +13359,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
                     </entryLink>
                   </entryLinks>
                   <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d6b6-78c1-22f4-4a74-min"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d6b6-78c1-22f4-4a74-max"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d6b6-78c1-22f4-4a74"/>
                   </constraints>
                 </selectionEntryGroup>
                 <selectionEntryGroup name="Melee Weapon" id="7525-87e1-efda-ae38" hidden="false">
@@ -13383,6 +13425,9 @@ Each Unit may only use this Ability once per Battle</characteristic>
                       </constraints>
                     </entryLink>
                   </entryLinks>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d2a6-5ff0-d8d4-ba91"/>
+                  </constraints>
                 </selectionEntryGroup>
                 <selectionEntryGroup name="Ranged Weapon" id="6a3d-1f3f-e1c0-a1e8" hidden="false">
                   <entryLinks>
@@ -13412,8 +13457,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
                     </entryLink>
                   </entryLinks>
                   <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a077-cb9d-ccaf-2384-min"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a077-cb9d-ccaf-2384-max"/>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a077-cb9d-ccaf-2384"/>
                   </constraints>
                 </selectionEntryGroup>
               </selectionEntryGroups>
@@ -13605,6 +13649,11 @@ Each Unit may only use this Ability once per Battle</characteristic>
 Your selected target must make a Battleshock Test, subtracting 1 from the result for each Model slain by this Unit&apos;s Attack</characteristic>
           </characteristics>
         </profile>
+        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="2266-e5ff-e4e6-0a81">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to an Astartes Infantry Unit; it can be attached to this Unit instead</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <selectionEntryGroups>
         <selectionEntryGroup name="Terror Squad" id="1557-bcc5-a520-db75" hidden="false" sortIndex="2">
@@ -13736,7 +13785,7 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
       <profiles>
         <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="44aa-ac5b-c677-7cd8">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Squad or Terminator Assault Squad Unit, it can be attached to this Unit instead</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Unit, it can be attached to this Unit instead</characteristic>
           </characteristics>
         </profile>
         <profile name="Bitter Fury" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="3b3e-d5d2-ffe7-4e94">
@@ -13891,8 +13940,18 @@ Each Unit may only use this Ability once per Battle</characteristic>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Tyrant Rocket Launcher" hidden="false" id="7869-047b-6190-386e">
       <entryLinks>
-        <entryLink import="true" name="Tyrant Rocket Launcher - Swarmer" hidden="false" id="167d-b250-e7ad-7f91" type="selectionEntry" targetId="4681-c186-db4f-1676"/>
-        <entryLink import="true" name="Tyrant Rocket Launcher - Breaker" hidden="false" id="a750-fa36-33ff-ab2f" type="selectionEntry" targetId="251e-ee48-1bcc-a5e0"/>
+        <entryLink import="true" name="Tyrant Rocket Launcher - Swarmer" hidden="false" id="167d-b250-e7ad-7f91" type="selectionEntry" targetId="4681-c186-db4f-1676">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="25a8-c619-4034-e7af"/>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="aae4-c260-7272-50eb"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Tyrant Rocket Launcher - Breaker" hidden="false" id="a750-fa36-33ff-ab2f" type="selectionEntry" targetId="251e-ee48-1bcc-a5e0">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ffc5-f982-419c-4815"/>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a2ac-96c7-5af5-4bcf"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
       <comment>BS 3+</comment>
     </selectionEntry>
@@ -13919,12 +13978,9 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <constraint type="min" value="0" field="716d-91b7-d55a-1022" scope="self" shared="true" id="1199-15e8-2bfd-c822" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Fear Incarnate" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f714-675e-2f22-ffc2">
+        <profile name="Bitter Duty" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f714-675e-2f22-ffc2">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">After This Unit has made a Melee Attack which destroyed at least one Enemy Model you can apply the following effect:
-  ▀  If This Unit Destroyed an Enemy Unit; Select one Enemy Unit within 6&quot; and visible to this Unit
-  ▀  Otherwise, select one Enemy Unit from which a Model was Destroyed
-Your selected target must make a Battleshock Test, subtracting 1 from the result for each Model slain by this Unit&apos;s Attack</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Models in this Unit cannot become Battleshocked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -13934,7 +13990,7 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
             <selectionEntry type="model" import="true" name="Legionary" hidden="false" id="e2d4-bb3e-64c6-2f98" sortIndex="2">
               <constraints>
                 <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="b40c-5534-968f-2b3d"/>
-                <constraint type="max" value="9" field="selections" scope="parent" shared="true" id="2754-c031-c78b-a686"/>
+                <constraint type="max" value="14" field="selections" scope="parent" shared="true" id="2754-c031-c78b-a686"/>
               </constraints>
               <profiles>
                 <profile name="Legionary" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="e1d6-421a-30b9-f4f3">
@@ -14007,7 +14063,12 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
       <modifiers>
         <modifier type="set" value="260" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="5" field="selections" scope="parent" childId="e2d4-bb3e-64c6-2f98" shared="true"/>
+            <condition type="atLeast" value="6" field="selections" scope="parent" childId="19e6-de24-d459-5b66" shared="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="370" field="51b2-306e-1021-d207">
+          <conditions>
+            <condition type="atLeast" value="11" field="selections" scope="parent" childId="19e6-de24-d459-5b66" shared="true"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -14045,9 +14106,14 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a Shooting Attack Targets this Unit; Reduce the S and D of those Attacks by 2 (min 1)</characteristic>
           </characteristics>
         </profile>
-        <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="527b-c089-ec65-df6a">
+        <profile name="Bulky [4]" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="12c3-155e-088c-a7e0">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If a Model from your army with the Leader Ability can be attached to a Terminator Squad or Terminator Assault Squad Unit; it can be attached to this Unit instead</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573"/>
+          </characteristics>
+        </profile>
+        <profile name="Lord&apos;s Retinue" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="786a-35e0-5cfa-0026">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the Start of the Battle; Attach this Unit to one WARLORD Unit in your army, even if one or more other models have already been attached to it. In such cases, if that Bodyguard unit is destroyed, the WARLORD model becomes leader of this unit. If you cannot attach this model to a WARLORD Unit, this Unit cannot be deployed and counts as having been destroyed during the first battle round.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -14107,7 +14173,7 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
       <modifiers>
         <modifier type="set" value="150" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="6" field="selections" scope="3d63-5c3c-25fd-f294" childId="1bb2-76a5-f47e-9424" shared="true" id="1ed8-948f-a8cf-bceb"/>
+            <condition type="atLeast" value="3" field="selections" scope="3d63-5c3c-25fd-f294" childId="1bb2-76a5-f47e-9424" shared="true" id="1ed8-948f-a8cf-bceb"/>
           </conditions>
         </modifier>
         <modifier type="add" value="e21f-8e64-c5d-7df0" field="category">
@@ -14122,8 +14188,8 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
         </modifier>
       </modifiers>
       <infoLinks>
-        <infoLink name="Deep Strike" id="e276-7b6c-b85d-3278" hidden="false" type="rule" targetId="7cb5-dd6b-dd87-ad3b"/>
         <infoLink name="Invulnerable Save [6+]" id="adb1-efdc-a960-7888" hidden="false" type="profile" targetId="28a1-4a46-69dd-780b"/>
+        <infoLink name="Deep Strike" id="6eab-de74-876d-c9d4" hidden="false" type="rule" targetId="7cb5-dd6b-dd87-ad3b"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Graviton Crusher" hidden="false" id="fe6e-7b48-dd35-c76d">
@@ -14249,15 +14315,15 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
             </selectionEntry>
           </selectionEntries>
           <constraints>
-            <constraint type="min" value="5" field="selections" scope="parent" shared="true" id="d016-419d-0781-585e"/>
-            <constraint type="max" value="10" field="selections" scope="parent" shared="true" id="90df-e0b5-fe45-74b6"/>
+            <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="d016-419d-0781-585e"/>
+            <constraint type="max" value="5" field="selections" scope="parent" shared="true" id="90df-e0b5-fe45-74b6"/>
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
         <modifier type="set" value="300" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="6" field="selections" scope="82d8-a85d-05ef-78bb" childId="1ac4-d085-a225-acca" shared="true" id="d92b-4c31-aa8e-8cc7"/>
+            <condition type="atLeast" value="3" field="selections" scope="82d8-a85d-05ef-78bb" childId="1ac4-d085-a225-acca" shared="true" id="d92b-4c31-aa8e-8cc7"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -14356,7 +14422,7 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c3b0-fcc7-8320-5f08" includeChildSelections="false"/>
       </constraints>
       <profiles>
-        <profile name="Close combat weapon" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="256f-d224-c850-1b5a">
+        <profile name="Phoenix Power Spear" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="256f-d224-c850-1b5a">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
@@ -14439,7 +14505,14 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
     <entryLink import="true" name="Rune Priest" hidden="false" id="ae77-c87c-5097-2bf8" type="selectionEntry" targetId="0113-dca9-a25a-62ff"/>
     <entryLink import="true" name="Khan on Shamshir Jetbike" hidden="false" id="feac-93ce-34f7-e8e4" type="selectionEntry" targetId="28ef-e492-3ec5-8fbe"/>
     <entryLink import="true" name="Sagyar Mazan Khan" hidden="false" id="1d17-b5cc-cc3c-ae26" type="selectionEntry" targetId="ba69-3a8a-9fb0-2a00"/>
-    <entryLink import="true" name="Stormseer" hidden="false" id="29b5-ddcd-2bb6-867b" type="selectionEntry" targetId="07f8-ed5b-6013-9700"/>
+    <entryLink import="true" name="Stormseer" hidden="false" id="29b5-ddcd-2bb6-867b" type="selectionEntry" targetId="07f8-ed5b-6013-9700">
+      <categoryLinks>
+        <categoryLink targetId="9cfd-1c32-585f-7d5c" id="2a94-aa29-f1c4-8018" primary="true" name="Character"/>
+        <categoryLink targetId="cf47-a0d7-7207-29dc" id="de13-fea5-e975-acce" primary="false" name="Infantry"/>
+        <categoryLink targetId="5a38-27cb-5b40-73b5" id="d463-d152-db53-8d5c" primary="false" name="Custom"/>
+        <categoryLink targetId="5a61-81ac-eb7c-a87e" id="052e-78cb-af0a-6ab5" primary="false" name="Grenades"/>
+      </categoryLinks>
+    </entryLink>
     <entryLink import="true" name="Ebon Keshig" hidden="false" id="3cdf-f5f9-9e45-d5fc" type="selectionEntry" targetId="628c-c53a-fed0-2c17"/>
     <entryLink import="true" name="Tyrant Siege Terminators" hidden="false" id="90c6-b03f-59de-e27c" type="selectionEntry" targetId="4901-a60a-fcd6-5f97"/>
     <entryLink import="true" name="Phalanx Warders" hidden="false" id="2d54-c85f-2ee2-36d2" type="selectionEntry" targetId="a416-1960-c64b-e74b"/>
