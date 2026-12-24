@@ -7264,7 +7264,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="12 Red Hand Destroyers" hidden="false" id="c098-83ea-0440-0645">
+    <selectionEntry type="unit" import="true" name="World Eaters Red Hand Destroyers" hidden="false" id="c098-83ea-0440-0645">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -7504,7 +7504,7 @@
         </modifierGroup>
       </modifierGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="12 Red Butchers" hidden="false" id="b3a0-3c43-72d2-582b">
+    <selectionEntry type="unit" import="true" name="World Eaters Red Butchers" hidden="false" id="b3a0-3c43-72d2-582b">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -7822,7 +7822,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </profiles>
       <comment>BS 4+</comment>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="15 Khenetai Occult Cabal" hidden="false" id="5c83-21ae-a143-1869">
+    <selectionEntry type="unit" import="true" name="Thousand Sons Khenetai Occult Cabal" hidden="false" id="5c83-21ae-a143-1869">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="0ec7-2245-b07b-8640" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Grenades" hidden="false" id="fb22-4cf1-6a2f-f3df" targetId="5a61-81ac-eb7c-a87e" primary="false"/>
@@ -8060,7 +8060,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <infoLink name="Hazardous" id="5cdb-2407-5122-28cc" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="15 Osiron-Magus Dreadnought" hidden="false" id="1c1f-119d-c020-d113">
+    <selectionEntry type="model" import="true" name="Thousand Sons Osiron-Magus Dreadnought" hidden="false" id="1c1f-119d-c020-d113">
       <infoLinks>
         <infoLink name="Deadly Demise" id="3cb6-79a9-8123-5e3d" hidden="false" type="rule" targetId="b68a-5ded-65ac-98c">
           <modifiers>
@@ -8433,7 +8433,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <infoLink name="Twin-linked" id="3f04-755c-f0ec-0de5" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="15 Castellax-Achea Automata" hidden="false" id="d5c0-0616-62c2-4ac0">
+    <selectionEntry type="model" import="true" name="Thousand Sons Castellax-Achea Automata" hidden="false" id="d5c0-0616-62c2-4ac0">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -8798,7 +8798,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <infoLink name="Blast" id="0dff-7c15-c91b-aa91" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="3 Sun Killer Squad" hidden="false" id="0bc8-2e50-e5af-3518">
+    <selectionEntry type="unit" import="true" name="Emperor&apos;s Children Sun Killer Squad" hidden="false" id="0bc8-2e50-e5af-3518">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -9110,7 +9110,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <infoLink name="Devastating Wounds" id="2139-3a69-d22d-dbf3" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="16 Justaerin Honour Guard" hidden="false" id="b9c1-5377-82a3-2887">
+    <selectionEntry type="unit" import="true" name="Black Legion Justaerin Honour Guard" hidden="false" id="b9c1-5377-82a3-2887">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -9289,7 +9289,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </modifierGroup>
       </modifierGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="5 Ebon Keshig" hidden="false" id="628c-c53a-fed0-2c17">
+    <selectionEntry type="unit" import="true" name="White Scars Ebon Keshig" hidden="false" id="628c-c53a-fed0-2c17">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -9469,7 +9469,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </modifierGroup>
       </modifierGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="5 Golden Keshig Squadron" hidden="false" id="816b-3793-505a-fc8b">
+    <selectionEntry type="unit" import="true" name="White Scars Golden Keshig Squadron" hidden="false" id="816b-3793-505a-fc8b">
       <constraints>
         <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="5915-3d9b-0232-5739"/>
         <constraint type="max" value="3" field="75bb-ded1-c86d-bdf0" scope="self" shared="true" id="3d27-e368-4746-ebc7" includeChildSelections="false"/>
@@ -9716,7 +9716,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </infoLinks>
       <comment>A5 WS2</comment>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="5 Khan on Shamshir Jetbike" hidden="false" id="28ef-e492-3ec5-8fbe">
+    <selectionEntry type="model" import="true" name="White Scars Khan on Shamshir Jetbike" hidden="false" id="28ef-e492-3ec5-8fbe">
       <categoryLinks>
         <categoryLink name="Character" hidden="false" id="c58b-5dbe-f7b6-ea9c" targetId="9cfd-1c32-585f-7d5c" primary="true"/>
         <categoryLink name="Grenades" hidden="false" id="b73f-197c-d48d-8038" targetId="5a61-81ac-eb7c-a87e" primary="false"/>
@@ -9904,7 +9904,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </infoLinks>
       <comment>Cpt</comment>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="5 Sagyar Mazan Khan" hidden="false" id="ba69-3a8a-9fb0-2a00">
+    <selectionEntry type="model" import="true" name="White Scars Sagyar Mazan Khan" hidden="false" id="ba69-3a8a-9fb0-2a00">
       <infoLinks>
         <infoLink name="Leader" id="2a93-f958-53fe-8d21" hidden="false" type="rule" targetId="b4dd-3e1f-41cb-218f"/>
         <infoLink name="Deep Strike" id="5ba1-249c-5a65-fc69" hidden="false" type="rule" targetId="7cb5-dd6b-dd87-ad3b"/>
@@ -10001,7 +10001,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <categoryLink name="Ranged Weapon" hidden="false" id="0f4d-5c20-fa2c-5108" targetId="eeda-8544-a2f3-3fab" primary="false"/>
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="5 Stormseer" hidden="false" id="07f8-ed5b-6013-9700">
+    <selectionEntry type="model" import="true" name="White Scars Stormseer" hidden="false" id="07f8-ed5b-6013-9700">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -10186,7 +10186,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </infoLinks>
       <comment>Cpt</comment>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="1 Inner Circle Knights Cenobium" hidden="false" id="7543-cf78-fe7d-d317">
+    <selectionEntry type="unit" import="true" name="Dark Angels Inner Circle Knights Cenobium" hidden="false" id="7543-cf78-fe7d-d317">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -10352,7 +10352,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <infoLink name="Torrent" id="9474-5ca0-d314-9e74" hidden="false" type="rule" targetId="5edf-d619-23e0-9b56"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="1 Dreadwing Interemptor Squad" hidden="false" id="035a-e150-a80f-de3c">
+    <selectionEntry type="unit" import="true" name="Dark Angels Dreadwing Interemptor Squad" hidden="false" id="035a-e150-a80f-de3c">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -10617,7 +10617,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </categoryLinks>
       <comment>A2 WS3+</comment>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="7 Phalanx Warders" hidden="false" id="a416-1960-c64b-e74b">
+    <selectionEntry type="unit" import="true" name="Imperial Fists Phalanx Warders" hidden="false" id="a416-1960-c64b-e74b">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="ad44-1c3a-f616-ac6c" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Grenades" hidden="false" id="e1f4-f936-fa80-d164" targetId="5a61-81ac-eb7c-a87e" primary="false"/>
@@ -10834,7 +10834,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </modifierGroup>
       </modifierGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="7 Huscarl Retinue" hidden="false" id="6d29-cc3c-5fc4-0028">
+    <selectionEntry type="unit" import="true" name="Imperial Fists Huscarl Retinue" hidden="false" id="6d29-cc3c-5fc4-0028">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="ebdb-2e75-a97b-6727" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Imperium" hidden="false" id="7c7d-4b34-f757-1c8e" targetId="aff3-d6a3-2a95-9dc" primary="false"/>
@@ -11001,7 +11001,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <infoLink name="Rapid Fire" id="4ef2-e4e3-5ad2-b951" hidden="false" type="rule" targetId="c5c8-8b58-b8b6-7786"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="6 Rune Priest" hidden="false" id="0113-dca9-a25a-62ff">
+    <selectionEntry type="model" import="true" name="Space Wolves Rune Priest" hidden="false" id="0113-dca9-a25a-62ff">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
       </costs>
@@ -11152,7 +11152,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="10 Medusan Immortals" hidden="false" id="a991-b7d5-6449-46ee">
+    <selectionEntry type="unit" import="true" name="Iron Hands Medusan Immortals" hidden="false" id="a991-b7d5-6449-46ee">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="2ccd-4a9b-3092-98df" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Grenades" hidden="false" id="77bd-36bd-e902-8522" targetId="5a61-81ac-eb7c-a87e" primary="false"/>
@@ -11426,7 +11426,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </modifierGroup>
       </modifierGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="10 Gorgon Terminator Squad" hidden="false" id="5754-3c41-7450-91fd">
+    <selectionEntry type="unit" import="true" name="Iron Hands Gorgon Terminator Squad" hidden="false" id="5754-3c41-7450-91fd">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="c73a-c7c7-da0f-279d" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Imperium" hidden="false" id="6c5d-4c64-dfb7-58ee" targetId="aff3-d6a3-2a95-9dc" primary="false"/>
@@ -11770,7 +11770,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <categoryLink name="Ranged Weapon" hidden="false" id="210f-d02d-a170-4076" targetId="eeda-8544-a2f3-3fab" primary="false"/>
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="19 Mor Deythan Squad" hidden="false" id="3832-5a91-54b9-05eb">
+    <selectionEntry type="unit" import="true" name="Raven Guard Mor Deythan Squad" hidden="false" id="3832-5a91-54b9-05eb">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
       </costs>
@@ -11911,7 +11911,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <constraint type="min" value="0" field="716d-91b7-d55a-1022" scope="self" shared="true" id="64f8-dbfc-1681-ffaf" includeChildSelections="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="19 Dark Fury Squad" hidden="false" id="76ee-91fd-bce4-5a63">
+    <selectionEntry type="unit" import="true" name="Raven Guard Dark Fury Squad" hidden="false" id="76ee-91fd-bce4-5a63">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="140"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -12114,7 +12114,7 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
         </modifierGroup>
       </modifierGroups>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="18 Pyroclast Squad" hidden="false" id="80d7-a91b-5eea-b802">
+    <selectionEntry type="unit" import="true" name="Salamanders Pyroclast Squad" hidden="false" id="80d7-a91b-5eea-b802">
       <profiles>
         <profile name="Dragon&apos;s Breath" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="018f-ea14-01a9-f58c">
           <characteristics>
@@ -12358,7 +12358,7 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
         <infoLink name="Torrent" id="a1ee-c9a9-e2e1-1ba8" hidden="false" type="rule" targetId="5edf-d619-23e0-9b56"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="18 Firedrake Terminator Squad" hidden="false" id="c3e2-36e3-28de-601c">
+    <selectionEntry type="unit" import="true" name="Salamanders Firedrake Terminator Squad" hidden="false" id="c3e2-36e3-28de-601c">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="55d6-3a0b-bbfb-7ad3" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Imperium" hidden="false" id="830f-6d83-ed5f-37c4" targetId="aff3-d6a3-2a95-9dc" primary="false"/>
@@ -12583,7 +12583,7 @@ Each time a Model in this Unit makes an attack that targets a Sentenced Unit; th
         <infoLink name="Devastating Wounds" id="cb30-2d7c-1967-1132" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="13 Invictarus Suzerain Squad" hidden="false" id="818a-4c2a-c2e4-c68f">
+    <selectionEntry type="unit" import="true" name="Ultramarines Invictarus Suzerain Squad" hidden="false" id="818a-4c2a-c2e4-c68f">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="54b0-07f3-8676-6564" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Grenades" hidden="false" id="ab49-9771-1923-a45c" targetId="5a61-81ac-eb7c-a87e" primary="false"/>
@@ -12787,7 +12787,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
       </categoryLinks>
       <comment>A2 WS2+</comment>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="13 Praetorian Breacher Squad" hidden="false" id="e41a-e86a-f08d-b0f7">
+    <selectionEntry type="unit" import="true" name="Ultramarines Praetorian Breacher Squad" hidden="false" id="e41a-e86a-f08d-b0f7">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="3272-7c55-69ca-7b11" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Grenades" hidden="false" id="2bb1-e694-23af-6687" targetId="5a61-81ac-eb7c-a87e" primary="false"/>
@@ -12994,7 +12994,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <categoryLink name="Melee Weapon" hidden="false" id="48b2-edde-c5ab-d835" targetId="ccdd-3987-11ed-90cd" primary="false"/>
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="20 Lernaen Terminator Squad" hidden="false" id="bde0-2950-d6f0-bed8">
+    <selectionEntry type="unit" import="true" name="Alpha Legion Lernaen Terminator Squad" hidden="false" id="bde0-2950-d6f0-bed8">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -13151,7 +13151,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
       </categoryLinks>
       <comment>A4 WS3+</comment>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="20 Headhunter Kill Team" hidden="false" id="a1bb-d44c-9f9f-613b">
+    <selectionEntry type="unit" import="true" name="Alpha Legion Headhunter Kill Team" hidden="false" id="a1bb-d44c-9f9f-613b">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -13292,7 +13292,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <infoLink name="Anti-" id="14b2-f033-629d-e606" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="8 Atramentar Terminator Squad" hidden="false" id="5d40-95c6-0e25-c50a">
+    <selectionEntry type="unit" import="true" name="Night Lords Atramentar Terminator Squad" hidden="false" id="5d40-95c6-0e25-c50a">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="200"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -13637,7 +13637,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <categoryLink name="Melee Weapon" hidden="false" id="8b59-fa48-32f5-1312" targetId="ccdd-3987-11ed-90cd" primary="false"/>
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="8 Terror Squad" hidden="false" id="5d07-3097-4125-0a68">
+    <selectionEntry type="unit" import="true" name="Night Lords Terror Squad" hidden="false" id="5d07-3097-4125-0a68">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -13792,7 +13792,7 @@ Your selected target must make a Battleshock Test, subtracting 1 from the result
         <infoLink name="Devastating Wounds" id="e266-e34f-51b8-7c75" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="4 Tyrant Siege Terminators" hidden="false" id="4901-a60a-fcd6-5f97">
+    <selectionEntry type="unit" import="true" name="Iron Warriors Tyrant Siege Terminators" hidden="false" id="4901-a60a-fcd6-5f97">
       <categoryLinks>
         <categoryLink name="Infantry" hidden="false" id="1907-e8fd-ad29-0f7b" targetId="cf47-a0d7-7207-29dc" primary="true"/>
         <categoryLink name="Imperium" hidden="false" id="ec14-024e-3c26-1da1" targetId="aff3-d6a3-2a95-9dc" primary="false"/>
@@ -13973,7 +13973,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
       </entryLinks>
       <comment>BS 3+</comment>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="4 Iron Legionaries" hidden="false" id="39e5-0442-1ab8-bdd7">
+    <selectionEntry type="unit" import="true" name="Iron Warriors Iron Legionaries" hidden="false" id="39e5-0442-1ab8-bdd7">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="130"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -14109,7 +14109,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <infoLink name="Pinning" id="d948-78e2-05c1-985f" hidden="false" type="rule" targetId="dd98-6ec0-823f-1be3"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="4 Iron Circle Maniple" hidden="false" id="3d63-5c3c-25fd-f294">
+    <selectionEntry type="unit" import="true" name="Iron Warriors Iron Circle Maniple" hidden="false" id="3d63-5c3c-25fd-f294">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
@@ -14256,7 +14256,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <infoLink name="Pinning" id="c848-f5ca-7afa-f4d4" hidden="false" type="rule" targetId="dd98-6ec0-823f-1be3"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="3 Phoenix Guard Terminators" hidden="false" id="82d8-a85d-05ef-78bb">
+    <selectionEntry type="unit" import="true" name="Emperor&apos;s Children Phoenix Guard Terminators" hidden="false" id="82d8-a85d-05ef-78bb">
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="150"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
