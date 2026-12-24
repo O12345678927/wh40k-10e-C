@@ -526,6 +526,7 @@
       </modifiers>
     </categoryEntry>
     <categoryEntry name="Assault Weapon" id="e106-0758-7137-2432" hidden="true"/>
+    <categoryEntry name="Custom" id="5a38-27cb-5b40-73b5" hidden="false"/>
   </categoryEntries>
   <forceEntries>
     <forceEntry id="bb9d-299a-ed60-2d8a" name="Army Roster" hidden="false">
@@ -561,6 +562,7 @@
         <categoryLink id="9198-c35d-71cd-eea3" name="Fortification" hidden="false" targetId="19d7-9c74-2140-5851" primary="false"/>
         <categoryLink id="a41a-6330-4718-d8d2" name="Unit" hidden="false" targetId="1160-70ae-a862-b1a8" primary="false"/>
         <categoryLink name="Allied Units" hidden="false" id="8d39-1cfc-6e44-2dae" targetId="887b-ab87-92a2-20f5"/>
+        <categoryLink name="Custom" hidden="false" id="44fd-0ed5-f549-b19e" targetId="5a38-27cb-5b40-73b5"/>
       </categoryLinks>
     </forceEntry>
     <forceEntry name="Boarding Action" hidden="true" id="1d6e-2579-8e7f-1ed4">
@@ -1070,10 +1072,10 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedRules>
-    <rule id="8bf7-8812-923d-29e4" name="Pistol" publicationId="48fc-15aa-b307-9443" page="25" hidden="false">
-      <description>Weapons with **[PISTOL]** in their profile are known as Pistols. If a unit contains any models equipped with Pistols, that unit is eligible to shoot in its controlling player’s Shooting phase even while it is within Engagement Range of one or more enemy units. When such a unit is selected to shoot, it can only resolve attacks using its Pistols and can only target one of the enemy units it is within Engagement Range of. In such circumstances, a Pistol can target an enemy unit even if other friendly units are within Engagement Range of the same enemy unit. 
+    <rule id="8bf7-8812-923d-29e4" name="Close-Quarters" publicationId="48fc-15aa-b307-9443" page="25" hidden="false">
+      <description>Weapons with **[CLOSE-QUARTERS]** in their profile are known as Close-Quarters Weapons (CQW). If a unit contains any models equipped with CQW, that unit is eligible to shoot in its controlling player’s Shooting phase even while it is within Engagement Range of one or more enemy units. When such a unit is selected to shoot, it can only resolve attacks using its CQWs and can only target one of the enemy units it is within Engagement Range of. In such circumstances, a CQW can target an enemy unit even if other friendly units are within Engagement Range of the same enemy unit. 
 
-If a model is equipped with one or more Pistols, unless it is a **^^Monster^^** or **^^Vehicle^^** model, it can either shoot with its Pistols or with all of its other ranged weapons. Declare whether such a model will shoot with its Pistols or its other ranged weapons before selecting targets.</description>
+If a model is equipped with one or more CQWs, unless it is a **^^Monster^^** or **^^Vehicle^^** model, it can either shoot with its CQWs or with all of its other ranged weapons. Declare whether such a model will shoot with its CQWs or its other ranged weapons before selecting targets.</description>
     </rule>
     <rule id="8367-374c-f87-c627" name="Hazardous" publicationId="48fc-15aa-b307-9443" page="28" hidden="false">
       <description>Weapons with **[HAZARDOUS]** in their profile are known as Hazardous weapons. Each time a unit is selected to shoot or fight, after that unit has resolved all of its attacks, for each Hazardous weapon that targets were selected for when resolving those attacks, that unit must take one Hazardous test. To do so, roll one D6: on a 1, that test is failed. For each failed test you must resolve the following sequence (resolve each failed test one at a time): 
@@ -1198,6 +1200,9 @@ If a model is in Hover mode, then until the end of the battle, its Move characte
     </rule>
     <rule id="cd26-1611-860a-91e4" name="One Shot" hidden="false">
       <description>The bearer can only shoot with this weapon once per battle.</description>
+    </rule>
+    <rule id="dd98-6ec0-823f-1be3" name="Pinning" publicationId="48fc-15aa-b307-9443" page="26" hidden="false">
+      <description>Weapons with **[PINNING X]** in their profile are known as Pinning weapons. After resolving a Shooting Attack with a Pinning Weapon, select one Unit hit by those Attacks; That Unit must make a Leadership Test. If that Test Fails; That Unit is Pinned, and must subtract [X] from their Movement Characteristic</description>
     </rule>
   </sharedRules>
   <sharedProfiles>
