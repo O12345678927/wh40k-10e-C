@@ -11154,12 +11154,13 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Iron Hands Medusan Immortals" hidden="false" id="a991-b7d5-6449-46ee">
       <categoryLinks>
-        <categoryLink name="Infantry" hidden="false" id="2ccd-4a9b-3092-98df" targetId="cf47-a0d7-7207-29dc" primary="true"/>
+        <categoryLink name="Infantry" hidden="false" id="2ccd-4a9b-3092-98df" targetId="cf47-a0d7-7207-29dc" primary="false"/>
         <categoryLink name="Grenades" hidden="false" id="77bd-36bd-e902-8522" targetId="5a61-81ac-eb7c-a87e" primary="false"/>
         <categoryLink name="Imperium" hidden="false" id="d770-39a0-7071-df8b" targetId="aff3-d6a3-2a95-9dc" primary="false"/>
         <categoryLink name="Faction: Adeptus Astartes" hidden="false" id="d658-ff46-b19b-52a4" targetId="6e7-40c-58d9-e402" primary="false"/>
         <categoryLink name="Faction: Iron Hands" hidden="false" id="b6c9-457a-0589-ced4" targetId="b88e-1b0c-b79f-5cdf" primary="false"/>
         <categoryLink targetId="5a38-27cb-5b40-73b5" id="0e0b-8412-978f-15bc" primary="false" name="Custom"/>
+        <categoryLink targetId="e338-111e-d0c6-b687" id="fc65-f492-85e2-d3c5" primary="true" name="Battleline"/>
       </categoryLinks>
       <profiles>
         <profile name="The Flesh is Weak (5+++)" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="279e-c81a-9b0f-077c">
@@ -12959,11 +12960,11 @@ Each Unit may only use this Ability once per Battle</characteristic>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink name="Infantry" hidden="false" id="0766-8410-077e-eef8" targetId="cf47-a0d7-7207-29dc" primary="true"/>
+        <categoryLink name="Infantry" hidden="false" id="0766-8410-077e-eef8" targetId="cf47-a0d7-7207-29dc" primary="false"/>
         <categoryLink name="Terminator" hidden="false" id="3885-5226-1f82-2f83" targetId="740a-892c-8958-defa" primary="false"/>
         <categoryLink name="Faction: World Eaters" hidden="false" id="95f9-c4cc-791d-fe3f" targetId="bd1d-c1a5-6ca2-c791" primary="false"/>
         <categoryLink name="Custom" hidden="false" id="d7cd-a3b2-cd0c-6246" targetId="5a38-27cb-5b40-73b5" primary="false"/>
-        <categoryLink targetId="e338-111e-d0c6-b687" id="1c60-c5e1-596e-cd8c" primary="false" name="Battleline"/>
+        <categoryLink targetId="e338-111e-d0c6-b687" id="1c60-c5e1-596e-cd8c" primary="true" name="Battleline"/>
       </categoryLinks>
       <constraints>
         <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="154a-c59e-edc6-375d"/>
