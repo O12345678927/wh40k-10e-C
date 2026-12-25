@@ -10019,7 +10019,6 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <categoryLink name="Imperium" hidden="false" id="0d69-4142-e423-f171" targetId="aff3-d6a3-2a95-9dc" primary="false"/>
         <categoryLink name="Psyker" hidden="false" id="2b99-3841-4e37-bb3e" targetId="13bf-2bee-3ae0-b414" primary="false"/>
         <categoryLink name="Faction: Adeptus Astartes" hidden="false" id="8b51-5c0f-6d54-cf61" targetId="6e7-40c-58d9-e402" primary="false"/>
-        <categoryLink name="Faction: White Scars" hidden="false" id="d39c-5a00-d4d5-336e" targetId="5c0e-2250-dd3a-1df9" primary="false"/>
       </categoryLinks>
       <infoLinks>
         <infoLink name="Leader" id="56a8-7449-858d-ca17" hidden="false" type="rule" targetId="b4dd-3e1f-41cb-218f"/>
@@ -10057,9 +10056,6 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
           </characteristics>
         </profile>
       </profiles>
-      <modifiers>
-        <modifier type="set" value="true" field="hidden"/>
-      </modifiers>
       <selectionEntryGroups>
         <selectionEntryGroup name="Wargear" id="0a33-f7b7-4b38-e2a8" hidden="false" sortIndex="4">
           <entryLinks>
