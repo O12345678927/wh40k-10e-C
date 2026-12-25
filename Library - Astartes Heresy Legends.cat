@@ -461,7 +461,7 @@
                 </selectionEntry>
               </selectionEntries>
               <entryLinks>
-                <entryLink import="true" name="Combi-weapon" hidden="false" id="1514-c24f-d6fd-c0ab" collective="false" targetId="8882-6dc0-3a7b-5266" type="selectionEntry"/>
+                <entryLink import="true" name="Combi-Weapon" hidden="false" id="1514-c24f-d6fd-c0ab" collective="false" targetId="8882-6dc0-3a7b-5266" type="selectionEntry"/>
                 <entryLink import="true" name="Heavy bolter" hidden="false" id="c6d9-e55-c30e-35de" collective="false" targetId="d243-77eb-2a1-ff34" type="selectionEntry"/>
                 <entryLink import="true" name="Heavy flamer" hidden="false" id="4670-1449-7ee5-7d90" collective="false" targetId="bcef-39ba-a990-5490" type="selectionEntry"/>
                 <entryLink import="true" name="Multi-melta" hidden="false" id="32b0-fc75-8b2e-7a25" collective="false" targetId="91c8-b628-4d47-d01e" type="selectionEntry"/>
@@ -5176,7 +5176,7 @@
                     <entryLink import="true" name="Weapon Modifications" hidden="false" id="334d-0f59-d1ba-75cd" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9" flatten="false"/>
                   </entryLinks>
                 </entryLink>
-                <entryLink import="true" name="Combi-weapon" hidden="false" id="63f0-2077-1c71-eb3d" type="selectionEntry" targetId="8882-6dc0-3a7b-5266"/>
+                <entryLink import="true" name="Combi-Weapon" hidden="false" id="63f0-2077-1c71-eb3d" type="selectionEntry" targetId="8882-6dc0-3a7b-5266"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="Sponsons" id="e293-8e6b-414-1035" hidden="false" defaultSelectionEntryId="3035-c6f9-c373-a69c">
@@ -5646,7 +5646,7 @@
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Two volkite culverins" hidden="false" id="f8cd-614f-4146-a7a1">
                   <entryLinks>
-                    <entryLink import="true" name="Volkite culverin" hidden="false" id="f00b-b0ae-dd81-4c37" type="selectionEntry" targetId="22d5-4f9d-ae18-7734">
+                    <entryLink import="true" name="Volkite Culverin" hidden="false" id="f00b-b0ae-dd81-4c37" type="selectionEntry" targetId="22d5-4f9d-ae18-7734">
                       <constraints>
                         <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="822d-8884-768c-2fa9"/>
                         <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="b569-f466-6f2b-38b5"/>
@@ -5697,7 +5697,7 @@
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Two volkite culverins" hidden="false" id="6c2e-cb35-e6e3-b633">
                   <entryLinks>
-                    <entryLink import="true" name="Volkite culverin" hidden="false" id="7ce9-74ff-bad4-32cf" type="selectionEntry" targetId="22d5-4f9d-ae18-7734">
+                    <entryLink import="true" name="Volkite Culverin" hidden="false" id="7ce9-74ff-bad4-32cf" type="selectionEntry" targetId="22d5-4f9d-ae18-7734">
                       <constraints>
                         <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="822d-8884-768c-2fa9"/>
                         <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="b569-f466-6f2b-38b5"/>
@@ -11307,17 +11307,17 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
               <selectionEntryGroups>
                 <selectionEntryGroup name="Weapon Option" id="a17b-2cfc-e47d-232d" hidden="false">
                   <entryLinks>
-                    <entryLink import="true" name="Heavy Bolt Rifle" hidden="false" id="e59e-3ab0-3ae2-de46" type="selectionEntry" targetId="44e1-df6a-49ca-5ebf">
+                    <entryLink import="true" name="Heavy Bolt Rifle" hidden="false" id="e59e-3ab0-3ae2-de46" type="selectionEntry" targetId="44e1-df6a-49ca-5ebf" sortIndex="2">
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e585-b9cf-438f-7540"/>
                       </constraints>
                     </entryLink>
-                    <entryLink import="true" name="Astartes Chainsword" hidden="false" id="7760-f12d-4a6f-fdb8" type="selectionEntry" targetId="7e34-8740-a71f-e50f">
+                    <entryLink import="true" name="Astartes Chainsword" hidden="false" id="7760-f12d-4a6f-fdb8" type="selectionEntry" targetId="7e34-8740-a71f-e50f" sortIndex="3">
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9eb2-52ba-c6f3-f96c"/>
                       </constraints>
                     </entryLink>
-                    <entryLink import="true" name="Volkite Charger" hidden="false" id="2a86-e980-ce8c-64f9" type="selectionEntry" targetId="0e27-3a19-466a-a661">
+                    <entryLink import="true" name="Volkite Charger" hidden="false" id="2a86-e980-ce8c-64f9" type="selectionEntry" targetId="0e27-3a19-466a-a661" sortIndex="1">
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7684-d801-6a5c-e4f8"/>
                       </constraints>
@@ -11338,7 +11338,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="145"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -11348,7 +11348,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <modifiers>
-        <modifier type="set" value="240" field="51b2-306e-1021-d207">
+        <modifier type="set" value="290" field="51b2-306e-1021-d207">
           <conditions>
             <condition type="atLeast" value="6" field="selections" scope="a991-b7d5-6449-46ee" childId="97cb-9ec0-4083-1d12" shared="true" id="cebe-bce1-bfa1-1746" includeChildSelections="true"/>
           </conditions>
@@ -11425,6 +11425,9 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
           <comment>Crusade modifiers</comment>
         </modifierGroup>
       </modifierGroups>
+      <rules>
+        <rule name="Bulky [2]" id="93ac-92ff-ba7e-6542" hidden="false"/>
+      </rules>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Iron Hands Gorgon Terminator Squad" hidden="false" id="5754-3c41-7450-91fd">
       <categoryLinks>
@@ -11464,7 +11467,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <infoLink name="Invulnerable Save [5+]" id="6716-2783-b676-510a" hidden="false" type="profile" targetId="0b83-bdb8-5b21-0efc"/>
       </infoLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="210"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="230"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -11547,7 +11550,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="set" value="410" field="51b2-306e-1021-d207">
+        <modifier type="set" value="460" field="51b2-306e-1021-d207">
           <conditions>
             <condition type="atLeast" value="6" field="selections" scope="5754-3c41-7450-91fd" childId="c732-0c5b-b036-2caa" shared="true" id="50e2-089f-3caf-55b7"/>
           </conditions>
@@ -11563,73 +11566,6 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
           </conditions>
         </modifier>
       </modifiers>
-      <modifierGroups>
-        <modifierGroup type="and">
-          <modifiers>
-            <modifier type="set" value="6" field="5eb4-203e-1113-54da">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="self" childId="1511-18fe-f51e-7b9d" shared="true" includeChildSelections="true"/>
-              </conditions>
-            </modifier>
-            <modifier type="increment" value="2" field="457b-dde3-4320-1830">
-              <repeats>
-                <repeat value="1" repeats="1" field="selections" scope="self" childId="d1a5-4297-168b-11cd" shared="true" roundUp="false" includeChildSelections="true"/>
-              </repeats>
-            </modifier>
-            <modifier type="increment" value="2" field="feea-3d78-0dbb-73ed">
-              <repeats>
-                <repeat value="1" repeats="1" field="selections" scope="self" childId="d1a5-4297-168b-11cd" shared="true" roundUp="false" includeChildSelections="true"/>
-              </repeats>
-            </modifier>
-            <modifier type="append" value="(Battle-ready)" field="name">
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition type="atMost" value="5" field="selections" scope="self" childId="2dbf-4d49-5d74-85c9" shared="true" includeChildSelections="true"/>
-                    <condition type="atLeast" value="1" field="forces" scope="roster" childId="cac3-71d1-ea4b-795d" shared="true" includeChildSelections="true" includeChildForces="true"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-            <modifier type="append" value="(Blooded)" field="name">
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition type="greaterThan" value="5" field="selections" scope="self" childId="2dbf-4d49-5d74-85c9" shared="true" includeChildSelections="true"/>
-                    <condition type="atMost" value="15" field="selections" scope="self" childId="2dbf-4d49-5d74-85c9" shared="true" includeChildSelections="true"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-            <modifier type="append" value="(Battle-hardened)" field="name">
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition type="greaterThan" value="15" field="selections" scope="self" childId="2dbf-4d49-5d74-85c9" shared="true" includeChildSelections="true"/>
-                    <condition type="atMost" value="30" field="selections" scope="self" childId="2dbf-4d49-5d74-85c9" shared="true" includeChildSelections="true"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-            <modifier type="append" value="(Heroic)" field="name">
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition type="greaterThan" value="30" field="selections" scope="self" childId="2dbf-4d49-5d74-85c9" shared="true" includeChildSelections="true"/>
-                    <condition type="atMost" value="50" field="selections" scope="self" childId="2dbf-4d49-5d74-85c9" shared="true" includeChildSelections="true"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifier>
-            <modifier type="append" value="(Legendary)" field="name">
-              <conditions>
-                <condition type="greaterThan" value="50" field="selections" scope="self" childId="2dbf-4d49-5d74-85c9" shared="true" includeChildSelections="true"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-          <comment>Crusade modifiers</comment>
-        </modifierGroup>
-      </modifierGroups>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Artificer Power Axe" hidden="false" id="c8c1-3b30-b354-060c">
       <profiles>
@@ -11638,7 +11574,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
@@ -14514,16 +14450,16 @@ Each Unit may only use this Ability once per Battle</characteristic>
     </rule>
   </sharedRules>
   <entryLinks>
-    <entryLink import="true" name="20 Lernaen Terminator Squad" hidden="false" id="d1a0-6a9d-3807-3a9d" type="selectionEntry" targetId="bde0-2950-d6f0-bed8"/>
-    <entryLink import="true" name="Dreadwing Interemptor Squad" hidden="false" id="abd3-6968-29e8-5c63" type="selectionEntry" targetId="035a-e150-a80f-de3c"/>
-    <entryLink import="true" name="Inner Circle Knights Cenobium" hidden="false" id="c25d-b85b-a7c8-1e92" type="selectionEntry" targetId="7543-cf78-fe7d-d317"/>
-    <entryLink import="true" name="Golden Keshig Squadron" hidden="false" id="4496-b774-7a4d-9d9e" type="selectionEntry" targetId="816b-3793-505a-fc8b"/>
-    <entryLink import="true" name="Iron Circle Maniple" hidden="false" id="d312-cd51-3dd9-898e" type="selectionEntry" targetId="3d63-5c3c-25fd-f294"/>
-    <entryLink import="true" name="Iron Legionaries" hidden="false" id="8027-c588-5755-104a" type="selectionEntry" targetId="39e5-0442-1ab8-bdd7"/>
-    <entryLink import="true" name="Rune Priest" hidden="false" id="ae77-c87c-5097-2bf8" type="selectionEntry" targetId="0113-dca9-a25a-62ff"/>
-    <entryLink import="true" name="Khan on Shamshir Jetbike" hidden="false" id="feac-93ce-34f7-e8e4" type="selectionEntry" targetId="28ef-e492-3ec5-8fbe"/>
-    <entryLink import="true" name="Sagyar Mazan Khan" hidden="false" id="1d17-b5cc-cc3c-ae26" type="selectionEntry" targetId="ba69-3a8a-9fb0-2a00"/>
-    <entryLink import="true" name="Stormseer" hidden="false" id="29b5-ddcd-2bb6-867b" type="selectionEntry" targetId="07f8-ed5b-6013-9700">
+    <entryLink import="true" name="Alpha Legion Lernaen Terminator Squad" hidden="false" id="d1a0-6a9d-3807-3a9d" type="selectionEntry" targetId="bde0-2950-d6f0-bed8"/>
+    <entryLink import="true" name="Dark Angels Dreadwing Interemptor Squad" hidden="false" id="abd3-6968-29e8-5c63" type="selectionEntry" targetId="035a-e150-a80f-de3c"/>
+    <entryLink import="true" name="Dark Angels Inner Circle Knights Cenobium" hidden="false" id="c25d-b85b-a7c8-1e92" type="selectionEntry" targetId="7543-cf78-fe7d-d317"/>
+    <entryLink import="true" name="White Scars Golden Keshig Squadron" hidden="false" id="4496-b774-7a4d-9d9e" type="selectionEntry" targetId="816b-3793-505a-fc8b"/>
+    <entryLink import="true" name="Iron Warriors Iron Circle Maniple" hidden="false" id="d312-cd51-3dd9-898e" type="selectionEntry" targetId="3d63-5c3c-25fd-f294"/>
+    <entryLink import="true" name="Iron Warriors Iron Legionaries" hidden="false" id="8027-c588-5755-104a" type="selectionEntry" targetId="39e5-0442-1ab8-bdd7"/>
+    <entryLink import="true" name="Space Wolves Rune Priest" hidden="false" id="ae77-c87c-5097-2bf8" type="selectionEntry" targetId="0113-dca9-a25a-62ff"/>
+    <entryLink import="true" name="White Scars Khan on Shamshir Jetbike" hidden="false" id="feac-93ce-34f7-e8e4" type="selectionEntry" targetId="28ef-e492-3ec5-8fbe"/>
+    <entryLink import="true" name="White Scars Sagyar Mazan Khan" hidden="false" id="1d17-b5cc-cc3c-ae26" type="selectionEntry" targetId="ba69-3a8a-9fb0-2a00"/>
+    <entryLink import="true" name="White Scars Stormseer" hidden="false" id="29b5-ddcd-2bb6-867b" type="selectionEntry" targetId="07f8-ed5b-6013-9700">
       <categoryLinks>
         <categoryLink targetId="9cfd-1c32-585f-7d5c" id="2a94-aa29-f1c4-8018" primary="true" name="Character"/>
         <categoryLink targetId="cf47-a0d7-7207-29dc" id="de13-fea5-e975-acce" primary="false" name="Infantry"/>
@@ -14531,28 +14467,28 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <categoryLink targetId="5a61-81ac-eb7c-a87e" id="052e-78cb-af0a-6ab5" primary="false" name="Grenades"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Ebon Keshig" hidden="false" id="3cdf-f5f9-9e45-d5fc" type="selectionEntry" targetId="628c-c53a-fed0-2c17"/>
-    <entryLink import="true" name="Tyrant Siege Terminators" hidden="false" id="90c6-b03f-59de-e27c" type="selectionEntry" targetId="4901-a60a-fcd6-5f97"/>
-    <entryLink import="true" name="Phalanx Warders" hidden="false" id="2d54-c85f-2ee2-36d2" type="selectionEntry" targetId="a416-1960-c64b-e74b"/>
-    <entryLink import="true" name="Huscarl Retinue" hidden="false" id="cbe8-2d51-6e95-0272" type="selectionEntry" targetId="6d29-cc3c-5fc4-0028"/>
-    <entryLink import="true" name="3 Phoenix Guard Terminators" hidden="false" id="e31f-cb41-4f24-e1e9" type="selectionEntry" targetId="82d8-a85d-05ef-78bb"/>
-    <entryLink import="true" name="Atramentar Terminator Squad" hidden="false" id="7fa3-1e3b-9383-fced" type="selectionEntry" targetId="5d40-95c6-0e25-c50a"/>
-    <entryLink import="true" name="Terror Squad" hidden="false" id="1ee9-b724-de82-fc2b" type="selectionEntry" targetId="5d07-3097-4125-0a68"/>
-    <entryLink import="true" name="Medusan Immortals" hidden="false" id="3e2e-5244-5d18-aeda" type="selectionEntry" targetId="a991-b7d5-6449-46ee"/>
-    <entryLink import="true" name="Gorgon Terminator Squad" hidden="false" id="2956-f2bc-57b7-2521" type="selectionEntry" targetId="5754-3c41-7450-91fd"/>
-    <entryLink import="true" name="Red Butchers" hidden="false" id="648e-02b0-8429-9231" type="selectionEntry" targetId="b3a0-3c43-72d2-582b"/>
-    <entryLink import="true" name="12 Red Hand Destroyers" hidden="false" id="800d-2c99-c59f-e9c9" type="selectionEntry" targetId="c098-83ea-0440-0645"/>
-    <entryLink import="true" name="13 Invictarus Suzerain Squad" hidden="false" id="9fbf-60d6-0262-5ce7" type="selectionEntry" targetId="818a-4c2a-c2e4-c68f"/>
-    <entryLink import="true" name="13 Praetorian Breacher Squad" hidden="false" id="ebdc-369f-49a7-eea4" type="selectionEntry" targetId="e41a-e86a-f08d-b0f7"/>
-    <entryLink import="true" name="15 Castellax-Achea Automata" hidden="false" id="109d-2c07-5075-1286" type="selectionEntry" targetId="d5c0-0616-62c2-4ac0"/>
-    <entryLink import="true" name="15 Khenetai Occult Cabal" hidden="false" id="dfc7-c6e8-1708-4de3" type="selectionEntry" targetId="5c83-21ae-a143-1869"/>
-    <entryLink import="true" name="15 Osiron-Magus Dreadnought" hidden="false" id="f188-c651-3144-3246" type="selectionEntry" targetId="1c1f-119d-c020-d113"/>
-    <entryLink import="true" name="16 Justaerin Honour Guard" hidden="false" id="2926-8db4-6164-d2cc" type="selectionEntry" targetId="b9c1-5377-82a3-2887"/>
-    <entryLink import="true" name="18 Firedrake Terminator Squad" hidden="false" id="4fe5-09e9-f60a-4201" type="selectionEntry" targetId="c3e2-36e3-28de-601c"/>
-    <entryLink import="true" name="18 Pyroclast Squad" hidden="false" id="4a7c-763c-3901-198a" type="selectionEntry" targetId="80d7-a91b-5eea-b802"/>
-    <entryLink import="true" name="19 Dark Fury Squad" hidden="false" id="cf00-9709-f0ac-2c33" type="selectionEntry" targetId="76ee-91fd-bce4-5a63"/>
-    <entryLink import="true" name="19 Mor Deythan Squad" hidden="false" id="d9ad-0e62-2bf1-3e7a" type="selectionEntry" targetId="3832-5a91-54b9-05eb"/>
-    <entryLink import="true" name="20 Headhunter Kill Team" hidden="false" id="2ca7-8b25-84fe-a273" type="selectionEntry" targetId="a1bb-d44c-9f9f-613b"/>
-    <entryLink import="true" name="3 Sun Killer Squad" hidden="false" id="3262-bee9-6bf1-1cfb" type="selectionEntry" targetId="0bc8-2e50-e5af-3518"/>
+    <entryLink import="true" name="White Scars Ebon Keshig" hidden="false" id="3cdf-f5f9-9e45-d5fc" type="selectionEntry" targetId="628c-c53a-fed0-2c17"/>
+    <entryLink import="true" name="Iron Warriors Tyrant Siege Terminators" hidden="false" id="90c6-b03f-59de-e27c" type="selectionEntry" targetId="4901-a60a-fcd6-5f97"/>
+    <entryLink import="true" name="Imperial Fists Phalanx Warders" hidden="false" id="2d54-c85f-2ee2-36d2" type="selectionEntry" targetId="a416-1960-c64b-e74b"/>
+    <entryLink import="true" name="Imperial Fists Huscarl Retinue" hidden="false" id="cbe8-2d51-6e95-0272" type="selectionEntry" targetId="6d29-cc3c-5fc4-0028"/>
+    <entryLink import="true" name="Emperor&apos;s Children Phoenix Guard Terminators" hidden="false" id="e31f-cb41-4f24-e1e9" type="selectionEntry" targetId="82d8-a85d-05ef-78bb"/>
+    <entryLink import="true" name="Night Lords Atramentar Terminator Squad" hidden="false" id="7fa3-1e3b-9383-fced" type="selectionEntry" targetId="5d40-95c6-0e25-c50a"/>
+    <entryLink import="true" name="Night Lords Terror Squad" hidden="false" id="1ee9-b724-de82-fc2b" type="selectionEntry" targetId="5d07-3097-4125-0a68"/>
+    <entryLink import="true" name="Iron Hands Medusan Immortals" hidden="false" id="3e2e-5244-5d18-aeda" type="selectionEntry" targetId="a991-b7d5-6449-46ee"/>
+    <entryLink import="true" name="Iron Hands Gorgon Terminator Squad" hidden="false" id="2956-f2bc-57b7-2521" type="selectionEntry" targetId="5754-3c41-7450-91fd"/>
+    <entryLink import="true" name="World Eaters Red Butchers" hidden="false" id="648e-02b0-8429-9231" type="selectionEntry" targetId="b3a0-3c43-72d2-582b"/>
+    <entryLink import="true" name="World Eaters Red Hand Destroyers" hidden="false" id="800d-2c99-c59f-e9c9" type="selectionEntry" targetId="c098-83ea-0440-0645"/>
+    <entryLink import="true" name="Ultramarines Invictarus Suzerain Squad" hidden="false" id="9fbf-60d6-0262-5ce7" type="selectionEntry" targetId="818a-4c2a-c2e4-c68f"/>
+    <entryLink import="true" name="Ultramarines Praetorian Breacher Squad" hidden="false" id="ebdc-369f-49a7-eea4" type="selectionEntry" targetId="e41a-e86a-f08d-b0f7"/>
+    <entryLink import="true" name="Thousand Sons Castellax-Achea Automata" hidden="false" id="109d-2c07-5075-1286" type="selectionEntry" targetId="d5c0-0616-62c2-4ac0"/>
+    <entryLink import="true" name="Thousand Sons Khenetai Occult Cabal" hidden="false" id="dfc7-c6e8-1708-4de3" type="selectionEntry" targetId="5c83-21ae-a143-1869"/>
+    <entryLink import="true" name="Thousand Sons Osiron-Magus Dreadnought" hidden="false" id="f188-c651-3144-3246" type="selectionEntry" targetId="1c1f-119d-c020-d113"/>
+    <entryLink import="true" name="Black Legion Justaerin Honour Guard" hidden="false" id="2926-8db4-6164-d2cc" type="selectionEntry" targetId="b9c1-5377-82a3-2887"/>
+    <entryLink import="true" name="Salamanders Firedrake Terminator Squad" hidden="false" id="4fe5-09e9-f60a-4201" type="selectionEntry" targetId="c3e2-36e3-28de-601c"/>
+    <entryLink import="true" name="Salamanders Pyroclast Squad" hidden="false" id="4a7c-763c-3901-198a" type="selectionEntry" targetId="80d7-a91b-5eea-b802"/>
+    <entryLink import="true" name="Raven Guard Dark Fury Squad" hidden="false" id="cf00-9709-f0ac-2c33" type="selectionEntry" targetId="76ee-91fd-bce4-5a63"/>
+    <entryLink import="true" name="Raven Guard Mor Deythan Squad" hidden="false" id="d9ad-0e62-2bf1-3e7a" type="selectionEntry" targetId="3832-5a91-54b9-05eb"/>
+    <entryLink import="true" name="Alpha Legion Headhunter Kill Team" hidden="false" id="2ca7-8b25-84fe-a273" type="selectionEntry" targetId="a1bb-d44c-9f9f-613b"/>
+    <entryLink import="true" name="Emperor&apos;s Children Sun Killer Squad" hidden="false" id="3262-bee9-6bf1-1cfb" type="selectionEntry" targetId="0bc8-2e50-e5af-3518"/>
   </entryLinks>
 </catalogue>
