@@ -8,7 +8,14 @@
   <sharedSelectionEntries>
     <selectionEntry type="model" import="true" name="Iron Father Feirros" hidden="false" id="6c9d-4ec3-69dd-90b2">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="105"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="9cfd-1c32-585f-7d5c" id="89d0-5339-27f1-35bc" primary="false" name="Character"/>
@@ -23,6 +30,7 @@
       <infoLinks>
         <infoLink name="Leader" hidden="false" type="rule" id="749a-2376-83f7-aa59" targetId="b4dd-3e1f-41cb-218f"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="b8e3-a8f0-5fea-aaa2" targetId="3b76-4053-ece9-6e7d"/>
+        <infoLink name="Feel No Pain" id="74c7-94e1-0738-12cc" hidden="false" type="rule" targetId="9bf4-280f-bbe2-6fbb"/>
       </infoLinks>
       <profiles>
         <profile name="Iron Father Ferrios" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="2c1e-850c-46cc-a167">
@@ -37,7 +45,7 @@
         </profile>
         <profile name="Rites of Tempering" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="219d-340d-6681-ab1">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.</characteristic>
           </characteristics>
         </profile>
         <profile name="Iron Father" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="2095-1be1-e5cc-1cee">
@@ -47,7 +55,13 @@
         </profile>
         <profile name="Master of the Forge" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="c393-649d-7810-bcae">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, select one friendly Adeptus Astartes Vehicle model within 3&quot; of this model. That model regains up to 3 lost wounds and, until the start of your next Command phase, each time that Vehicle model makes an attack, add 1 to the Hit roll. You cannot select a unit for this ability that has already been selected for the Blessing of the Omnissiah ability this phase, and vice versa.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Movement phase, at the start or end of this unit’s move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3&quot; of this model:
+
+
+    That VEHICLE model heals 3 wounds.
+    That VEHICLE model’s attacks can ignore modifiers to the following until the start of your next Movement phase:
+        BS.
+        Hit rolls and wound rolls.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="b3b3-c43c-41b1-a086">
@@ -59,11 +73,9 @@
 ■ Heavy Intercessor Squad</characteristic>
           </characteristics>
         </profile>
-        <profile name="Inspiring Commander" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="1d65-986b-9266-a544">
+        <profile name="Feel No Pain 5+" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="5e68-c9d5-9b57-8d44">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If you include this model in your army, until the end of the battle, non-Character models in Heavy
-Intercessor Squad units from your army have an Objective Control characteristic of 3 while they are
-not Battle-shocked.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">5+++</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -88,15 +100,16 @@ not Battle-shocked.</characteristic>
                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
                 <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
                 <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-                <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+                <characteristic name="S" typeId="2229-f494-25db-c5d3">6</characteristic>
                 <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                 <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-                <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Sustained Hits 2</characteristic>
+                <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Sustained Hits 2, Rapid Fire 2</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <infoLinks>
-            <infoLink name="Sustained Hits" hidden="false" type="rule" id="50c1-1935-3fda-7a46" targetId="1897-c22c-9597-12b1"/>
+            <infoLink name="Rapid Fire" hidden="false" type="rule" id="50c1-1935-3fda-7a46" targetId="c5c8-8b58-b8b6-7786"/>
+            <infoLink name="Sustained Hits" hidden="false" type="rule" id="4ee2-e99d-2ade-8768" targetId="1897-c22c-9597-12b1"/>
           </infoLinks>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Harrowhand" hidden="false" id="9953-a38d-1b9e-7ab2">
@@ -129,7 +142,7 @@ not Battle-shocked.</characteristic>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">2</characteristic>
                 <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-                <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
+                <characteristic name="S" typeId="ab33-d393-96ce-ccba">10</characteristic>
                 <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
                 <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Extra Attacks</characteristic>
@@ -157,7 +170,7 @@ not Battle-shocked.</characteristic>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Caanok Var" hidden="false" id="efbb-2823-7b70-5a7a">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="110"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -170,7 +183,7 @@ not Battle-shocked.</characteristic>
         <profile name="Caanok Var" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="7fc6-306e-0a01-ce9f">
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
-            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">6</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">6</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
@@ -179,16 +192,18 @@ not Battle-shocked.</characteristic>
         </profile>
         <profile name="Cold and Calculating" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="10ac-79f8-b15d-f71e">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a model in this model’s unit makes an attack that targets a Monster or Vehicle unit, that
-attack has the [LETHAL HITS] ability. Each time a model in this model’s unit makes an attack that targets any other unit, that attack has the [SUSTAINED HITS 1] ability.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Cold and Calculating: In your Shooting phase or the Fight phase, when this unit is selected to attack, you can select one of the following for this unit’s attacks to have:
+
+
+    [Lethal Hits: Monster/Vehicle].
+    Or: [Sustained Hits 1: non-Monster/Vehicle].
+    Or: If the tactical doctrine is active for this unit, [Lethal Hits: Monster/Vehicle] and [Sustained Hits 1: non-Monster/Vehicle].</characteristic>
           </characteristics>
         </profile>
         <profile name="Cerebrex Logic Engine" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="1799-5ca3-1b00-be16">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">■ At the start of the Declare Battle Formations step, you can select one Adeptus Astartes Infantry unit from your army. Until the end of the battle, that unit gains the Scouts 6&quot; ability.
-
-
-■ After both players have deployed their armies, you can select one Adeptus Astartes unit from your army and redeploy it. When doing so, you can set that unit up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.</characteristic>
+</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="02a1-6815-f043-2fd8">
@@ -231,26 +246,15 @@ attack has the [LETHAL HITS] ability. Each time a model in this model’s unit 
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Axiom" hidden="false" id="b975-3eaa-e67e-b336">
           <profiles>
-            <profile name="Axiom - Strike" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="24a8-048e-3348-9638">
+            <profile name="Axiom" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="24a8-048e-3348-9638">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
                 <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
                 <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
-                <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+                <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
                 <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
-              </characteristics>
-            </profile>
-            <profile name="Axiom - Sweep" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="c162-f94f-fa04-9014">
-              <characteristics>
-                <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-                <characteristic name="A" typeId="2337-daa1-6682-b110">10</characteristic>
-                <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-                <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
-                <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-                <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e"/>
+                <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Cleave [1]</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -258,6 +262,9 @@ attack has the [LETHAL HITS] ability. Each time a model in this model’s unit 
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f3b8-fc83-e119-8519-min" includeChildSelections="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f3b8-fc83-e119-8519-max" includeChildSelections="false"/>
           </constraints>
+          <infoLinks>
+            <infoLink name="Cleave" id="2021-9a5c-418a-1253" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+          </infoLinks>
         </selectionEntry>
       </selectionEntries>
       <constraints>
@@ -506,6 +513,6 @@ attack has the [LETHAL HITS] ability. Each time a model in this model’s unit 
     <entryLink import="true" name="Iron Father Feirros" hidden="false" type="selectionEntry" id="545-17a0-487d-d535" targetId="6c9d-4ec3-69dd-90b2"/>
     <entryLink import="true" name="Caanok Var" hidden="false" id="bea0-eae7-2100-53a7" type="selectionEntry" targetId="efbb-2823-7b70-5a7a"/>
     <entryLink import="true" name="Gorgon Terminator Squad" hidden="false" type="selectionEntry" id="2ebb-ce8b-7cb6-9218" targetId="00cc-be13-fbc2-8124"/>
-    <entryLink import="true" name="Medusan Immortals" hidden="false" type="selectionEntry" id="bc70-5757-f446-3357" targetId="a991-b7d5-6449-46ee"/>
+    <entryLink import="true" name="Iron Hands Medusan Immortals" hidden="false" type="selectionEntry" id="bc70-5757-f446-3357" targetId="a991-b7d5-6449-46ee"/>
   </entryLinks>
 </catalogue>

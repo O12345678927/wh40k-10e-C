@@ -3088,15 +3088,15 @@
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="db36-d909-e0fe-bd8d" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="db36-d909-e0fe-bd8d" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <comment>BS2+</comment>
       <categoryLinks>
@@ -3129,9 +3129,9 @@
         <profile id="7bf3-e01c-dce7-60fd" name="Master-crafted Power Weapon" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">6</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
@@ -3182,10 +3182,10 @@
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">-</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 1, Assault</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -3948,18 +3948,17 @@
         <profile name="Hand Flamer" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="5dec-ac64-4bf5-7d6c">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
-            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">3</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Pistol, Torrent</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters, Torrent</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="3852-5446-e10a-a9a7" targetId="8bf7-8812-923d-29e4"/>
-        <infoLink name="Ignores Cover" hidden="false" type="rule" id="e5b7-eef6-30f7-e3c4" targetId="4640-43e7-30b-215a"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="3852-5446-e10a-a9a7" targetId="8bf7-8812-923d-29e4"/>
         <infoLink name="Torrent" hidden="false" type="rule" id="d812-2a33-a3c8-4aa7" targetId="5edf-d619-23e0-9b56"/>
       </infoLinks>
       <categoryLinks>
@@ -3995,7 +3994,7 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="8caa-34c3-b1ea-1940" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="8caa-34c3-b1ea-1940" targetId="8bf7-8812-923d-29e4"/>
         <infoLink name="Melta" hidden="false" type="rule" id="6c6d-4a26-d4ef-b892" targetId="7cdb-fb99-44a9-8849"/>
       </infoLinks>
       <categoryLinks>
@@ -4394,15 +4393,15 @@
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="fce6-333e-b6c1-fa9c" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="fce6-333e-b6c1-fa9c" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <comment>BS3+</comment>
       <categoryLinks>
@@ -4441,7 +4440,7 @@
             <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Hazardous, Pistol</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Hazardous, Close-Quarters</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="2+" field="94d-8a98-cf90-183e">
@@ -4466,7 +4465,7 @@
             <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="2+" field="94d-8a98-cf90-183e">
@@ -4486,7 +4485,7 @@
       </profiles>
       <infoLinks>
         <infoLink name="Hazardous" hidden="false" type="rule" id="dfa2-3bc4-90a7-5a2a" targetId="8367-374c-f87-c627"/>
-        <infoLink name="Pistol" hidden="false" type="rule" id="e0d3-e72e-9be4-fa60" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="e0d3-e72e-9be4-fa60" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Ranged Weapon" hidden="false" id="87fc-6532-20a9-811d" targetId="eeda-8544-a2f3-3fab" primary="false"/>
@@ -4542,7 +4541,7 @@
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">4+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Devastating Wounds</characteristic>
           </characteristics>
         </profile>
@@ -4815,9 +4814,9 @@
         <categoryLink targetId="5179-8ede-45e3-49a2" id="1026-4987-381d-f0a2" primary="false" name="Tacticus"/>
       </categoryLinks>
       <profiles>
-        <profile name="Shock Assault" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f80a-70bd-e9d-3452">
+        <profile name="Targeted Intercession" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f80a-70bd-e9d-3452">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a model in this unit targets an enemy unit with a melee attack, re-roll a Wound roll of 1. If that enemy unit is within range of an objective marker, you can re-roll the Wound roll instead.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If this unit made a charge move this turn, this unit’s melee attacks have +1 S and AP.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -4889,7 +4888,7 @@
                 <profile name="Assault Intercessor Sergeant" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="0f11-fbd6-b3b3-c674">
                   <characteristics>
                     <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
-                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
+                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
                     <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">2</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
@@ -4921,7 +4920,7 @@
                 <profile name="Assault Intercessor" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="8338-209b-2e33-3edc">
                   <characteristics>
                     <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
-                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
+                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
                     <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">2</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
@@ -4938,10 +4937,17 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <modifiers>
-        <modifier type="set" value="150" field="51b2-306e-1021-d207">
+        <modifier type="set" value="160" field="51b2-306e-1021-d207">
           <conditions>
             <condition type="atLeast" value="6" field="selections" scope="a10b-fbfe-b1fa-6f0c" childId="1e84-b3ff-decc-2f0e" shared="true" id="7fb-b246-7f73-7065" includeChildSelections="true"/>
           </conditions>
@@ -5035,7 +5041,7 @@
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">18&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
@@ -5043,7 +5049,7 @@
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="5ad3-aa2e-bd46-f90e" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="5ad3-aa2e-bd46-f90e" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Ranged Weapon" hidden="false" id="1db6-8dfc-cb2d-facb" targetId="eeda-8544-a2f3-3fab" primary="false"/>
@@ -6537,7 +6543,7 @@ this unit, add 1 to any armour saving throw made against that attack.</character
       </profiles>
       <infoLinks>
         <infoLink name="Heavy" hidden="false" type="rule" id="23f3-fa87-1719-d54b" targetId="1202-10a8-78e9-4c67"/>
-        <infoLink name="Blast" hidden="false" type="rule" id="b447-536d-dd20-1b21" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" hidden="false" type="rule" id="b447-536d-dd20-1b21" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <comment>BS 4+, Heavy</comment>
     </selectionEntry>
@@ -6589,7 +6595,7 @@ this unit, add 1 to any armour saving throw made against that attack.</character
       <infoLinks>
         <infoLink name="Hazardous" hidden="false" type="rule" id="1753-73de-512c-e56e" targetId="8367-374c-f87-c627"/>
         <infoLink name="Heavy" hidden="false" type="rule" id="e893-c7fc-ae3b-f4cd" targetId="1202-10a8-78e9-4c67"/>
-        <infoLink name="Blast" hidden="false" type="rule" id="beb6-8c62-8e4-8383" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" hidden="false" type="rule" id="beb6-8c62-8e4-8383" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <comment>BS4+ Heavy</comment>
       <categoryLinks>
@@ -6627,7 +6633,7 @@ this unit, add 1 to any armour saving throw made against that attack.</character
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
@@ -6666,7 +6672,7 @@ this unit, add 1 to any armour saving throw made against that attack.</character
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="a98-22cf-4fac-162e" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="a98-22cf-4fac-162e" targetId="8bf7-8812-923d-29e4"/>
         <infoLink name="Anti-" id="e8ea-43fc-7e39-3f08" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
       </infoLinks>
       <categoryLinks>
@@ -7549,12 +7555,13 @@ Strategic Reserves.</characteristic>
         <categoryLink targetId="6e7-40c-58d9-e402" id="c369-e8ab-10af-1c6f" primary="false" name="Faction: Adeptus Astartes"/>
       </categoryLinks>
       <profiles>
-        <profile name="Bladeguard" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="13f1-27da-509b-815f">
+        <profile name="Bladeguard (OPT)" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="13f1-27da-509b-815f">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the start of the Fight phase, you can select one of the following abilities to apply to models in this unit until the end of the phase:
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In the Fight phase, when this unit is selected to fight or when an enemy unit targets this unit, you can select one of the following:
 
-■ Swords of the Imperium: Each time a model in this unit makes a melee attack, re-roll a Hit roll of 1.
-■ Shields of the Imperium: Each time an invulnerable saving throw is made for a model in this unit, re-roll a saving throw of 1.</characteristic>
+
+    This unit’s melee attacks have +1 to hit rolls.
+    Or: Attacks that target this unit have -1 to hit rolls.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -7590,7 +7597,7 @@ Strategic Reserves.</characteristic>
                 <profile name="Bladeguard Veteran" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="e234-7a6-1f3f-af1b">
                   <characteristics>
                     <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
-                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
+                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
                     <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
                     <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
@@ -7633,13 +7640,13 @@ Strategic Reserves.</characteristic>
                             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
                             <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
                             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Devastating Wounds, Pistol</characteristic>
+                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Devastating Wounds, Close-Quarters</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
                       <infoLinks>
                         <infoLink name="Devastating Wounds" hidden="false" type="rule" id="a13c-4213-149b-a" targetId="be1e-ac8e-1e2c-3528"/>
-                        <infoLink name="Pistol" hidden="false" type="rule" id="26a1-2970-e692-3867" targetId="8bf7-8812-923d-29e4"/>
+                        <infoLink name="Close-Quarters" hidden="false" type="rule" id="26a1-2970-e692-3867" targetId="8bf7-8812-923d-29e4"/>
                       </infoLinks>
                       <entryLinks>
                         <entryLink import="true" name="Weapon Modifications" hidden="false" id="907f-34d1-5e29-b27b" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -7681,15 +7688,17 @@ Strategic Reserves.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
         <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
         <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <modifiers>
-        <modifier type="set" value="170" field="51b2-306e-1021-d207">
+        <modifier type="set" value="190" field="51b2-306e-1021-d207">
           <conditions>
             <condition type="atLeast" value="4" field="selections" scope="7044-bf1-f949-c32d" childId="fa1c-b448-12fa-e1d6" shared="true" id="392e-6b9-8a3c-cc35"/>
           </conditions>
@@ -8700,7 +8709,7 @@ Strategic Reserves.</characteristic>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="71c2-187d-c6b7-5efd"/>
                   </constraints>
                   <infoLinks>
-                    <infoLink name="Pistol" hidden="false" type="rule" id="ab39-3de4-a152-1280" targetId="8bf7-8812-923d-29e4"/>
+                    <infoLink name="Close-Quarters" hidden="false" type="rule" id="ab39-3de4-a152-1280" targetId="8bf7-8812-923d-29e4"/>
                     <infoLink name="Precision" hidden="false" type="rule" id="72f5-d22d-59a9-8b5c" targetId="9143-31ae-e0a6-6007"/>
                   </infoLinks>
                 </selectionEntry>
@@ -8994,10 +9003,9 @@ bearer can be moved during that move</characteristic>
         <constraint type="min" value="0" field="716d-91b7-d55a-1022" scope="self" shared="true" id="dcec-b744-0d4a-1677" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Close-quarters Firepower" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f948-3939-520a-6b26">
+        <profile name="Close-quarters Firestorm" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f948-3939-520a-6b26">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a model in this unit makes a ranged attack that targets the closest eligible target, improve the Armour Penetration characteristic of that attack
-by 1.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit’s attacks that target an enemy unit within 9&quot; of this unit have +1 S.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9021,8 +9029,8 @@ by 1.</characteristic>
                                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">18&quot;</characteristic>
                                 <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
                                 <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-                                <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-                                <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                                <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+                                <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                                 <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
                                 <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-linked</characteristic>
                               </characteristics>
@@ -9051,22 +9059,34 @@ by 1.</characteristic>
                     </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="Flamestorm Gauntlets" hidden="false" id="1390-7a2d-64fc-fd2e">
                       <profiles>
-                        <profile name="Flamestorm Gauntlets" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="dcee-66cc-b8c2-b464">
+                        <profile name="Flamestorm Gauntlets - Close Quarters" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="dcee-66cc-b8c2-b464">
                           <characteristics>
                             <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
-                            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+1</characteristic>
+                            <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
                             <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
                             <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-                            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Ignores Cover, Torrent, Twin-linked</characteristic>
+                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters, Torrent, Twin-linked</characteristic>
+                          </characteristics>
+                        </profile>
+                        <profile name="Flamestorm Gauntlets" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="1c5d-472e-13c2-d104">
+                          <characteristics>
+                            <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
+                            <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
+                            <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
+                            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
+                            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+                            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 2, Torrent, Twin-linked</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
                       <infoLinks>
                         <infoLink name="Torrent" id="4ff1-6cf3-14b7-98ef" hidden="false" type="rule" targetId="5edf-d619-23e0-9b56"/>
-                        <infoLink name="Ignores Cover" id="f868-39db-8d99-db8f" hidden="false" type="rule" targetId="4640-43e7-30b-215a"/>
+                        <infoLink name="Blast" id="f868-39db-8d99-db8f" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                         <infoLink name="Twin-linked" id="b82d-9f04-4d56-b933" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
+                        <infoLink name="Close-Quarters" id="6130-bae1-ceb6-43f1" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
                       </infoLinks>
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6c2f-4b6d-a6ef-0118" includeChildSelections="false"/>
@@ -11077,8 +11097,9 @@ by 1.</characteristic>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Twin Heavy Bolter" hidden="false" id="d107-1e89-9d3f-c9c7">
       <infoLinks>
-        <infoLink name="Sustained Hits" hidden="false" type="rule" id="1228-b5cc-a06e-2a06" targetId="1897-c22c-9597-12b1"/>
+        <infoLink name="Rapid Fire" hidden="false" type="rule" id="1228-b5cc-a06e-2a06" targetId="c5c8-8b58-b8b6-7786"/>
         <infoLink name="Twin-linked" hidden="false" type="rule" id="904a-5854-e599-21a7" targetId="cf93-ad4d-2f08-a79d"/>
+        <infoLink name="Sustained Hits" hidden="false" type="rule" id="3fc8-2f3e-5306-0165" targetId="1897-c22c-9597-12b1"/>
       </infoLinks>
       <profiles>
         <profile name="Twin Heavy Bolter" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="edd0-6f1c-83e7-c0ea">
@@ -11089,7 +11110,7 @@ by 1.</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Sustained Hits 1, Twin-linked</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 2, Sustained Hits 1, Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -11102,14 +11123,14 @@ by 1.</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Blast" hidden="false" type="rule" id="5b3e-7dee-bc9-351" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" hidden="false" type="rule" id="5b3e-7dee-bc9-351" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Attacks Dx Weapon" hidden="false" id="8ab8-465c-0b8d-9c96" targetId="e993-e086-6de1-12af" primary="false"/>
@@ -11711,7 +11732,7 @@ by 1.</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Blast" hidden="false" type="rule" id="cfd2-c6ca-76a3-c58e" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" hidden="false" type="rule" id="cfd2-c6ca-76a3-c58e" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <comment>BS 3+</comment>
     </selectionEntry>
@@ -12186,7 +12207,7 @@ by 1.</characteristic>
                     </profile>
                   </profiles>
                   <infoLinks>
-                    <infoLink name="Blast" id="3ff7-e8f0-7620-b9a7" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                    <infoLink name="Blast" id="3ff7-e8f0-7620-b9a7" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                     <infoLink name="Twin-linked" id="a9c9-2001-b76f-aa80" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
                   </infoLinks>
                   <entryLinks>
@@ -12196,23 +12217,22 @@ by 1.</characteristic>
                     <categoryLink name="Attacks Dx Weapon" hidden="false" id="eb9f-fe2f-4fbc-089e" targetId="e993-e086-6de1-12af" primary="false"/>
                   </categoryLinks>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Twin Storm Bolter" hidden="false" id="1063-59-2a38-61fd">
+                <selectionEntry type="upgrade" import="true" name="Storm Bolters" hidden="false" id="1063-59-2a38-61fd">
                   <profiles>
-                    <profile name="Twin Storm Bolter" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="27cb-34a-cb99-600b">
+                    <profile name="Storm Bolters" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="27cb-34a-cb99-600b">
                       <characteristics>
                         <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
-                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
+                        <characteristic name="A" typeId="3bb-c35f-f54-fb08">4</characteristic>
                         <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-                        <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-                        <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                        <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+                        <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                         <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 2, Twin-linked</characteristic>
+                        <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 4</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
                   <infoLinks>
                     <infoLink name="Rapid Fire" id="b7f2-d299-d045-6792" hidden="false" type="rule" targetId="c5c8-8b58-b8b6-7786"/>
-                    <infoLink name="Twin-linked" id="247f-3595-47ec-5b54" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
                   </infoLinks>
                   <entryLinks>
                     <entryLink import="true" name="Weapon Modifications" hidden="false" id="db80-54f4-b592-040c" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -12356,7 +12376,7 @@ by 1.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Hazardous" hidden="false" type="rule" id="4e79-d62d-4151-6266" targetId="8367-374c-f87-c627"/>
-        <infoLink name="Blast" hidden="false" type="rule" id="1a64-9e3f-1dbc-fcc0" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" hidden="false" type="rule" id="1a64-9e3f-1dbc-fcc0" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Icarus Rocket Pod" hidden="false" id="5afc-2af9-3bb7-d28f">
@@ -12428,7 +12448,7 @@ by 1.</characteristic>
         </profile>
         <profile name="Ballistus Strike" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="167c-25a9-9fed-9d96">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this model makes a ranged attack that targets a unit that is not Below Half-strength, you can re-roll the Hit roll.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit’s ranged attacks that target an enemy unit within 24&quot; of this unit have [Sustained Hits 1].</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12436,14 +12456,18 @@ by 1.</characteristic>
         <entryLink import="true" name="Crusade" hidden="false" id="af80-f121-8970-d074" type="selectionEntryGroup" targetId="9a99-f13c-a667-e698" sortIndex="1"/>
       </entryLinks>
       <infoLinks>
-        <infoLink name="Damaged: 1-4 Wounds Remaining" hidden="false" type="profile" id="7a9e-7486-35b6-3d6e" targetId="ee64-aaaf-75df-8da9"/>
-        <infoLink name="Deadly Demise" hidden="false" type="rule" id="3ee3-e684-64ee-51a8" targetId="b68a-5ded-65ac-98c">
+        <infoLink name="Damaged" hidden="false" type="rule" id="3ee3-e684-64ee-51a8" targetId="e8c5-d3a7-de88-7f07">
           <modifiers>
-            <modifier type="append" value="D3" field="name"/>
+            <modifier type="append" value="4" field="name"/>
           </modifiers>
         </infoLink>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="c726-923b-68c0-7456" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="ea5c-3499-db05-9a4a" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
+        <infoLink name="Deadly Demise" hidden="false" type="rule" id="1c74-ef67-9fa7-c879" targetId="b68a-5ded-65ac-98c">
+          <modifiers>
+            <modifier type="append" value="D3" field="name"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <categoryLinks>
         <categoryLink targetId="dbd4-63-af05-998" id="be9b-aea5-348-cf7b" primary="true" name="Vehicle"/>
@@ -12565,7 +12589,7 @@ by 1.</characteristic>
                     <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
                     <characteristic name="S" typeId="2229-f494-25db-c5d3">12</characteristic>
                     <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6+1</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+3</characteristic>
                     <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">-</characteristic>
                   </characteristics>
                 </profile>
@@ -12583,12 +12607,12 @@ by 1.</characteristic>
                 <profile name="➤ Ballistus Missile Launcher - Frag" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="ce22-d3da-1a2c-5f7d">
                   <characteristics>
                     <characteristic name="Range" typeId="9896-9419-16a1-92fc">48&quot;</characteristic>
-                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">2D6</characteristic>
+                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6+6</characteristic>
                     <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
                     <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
-                    <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                     <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 2</characteristic>
                   </characteristics>
                   <modifiers>
                     <modifier type="append" value="+0" field="3bb-c35f-f54-fb08" join="">
@@ -12605,7 +12629,7 @@ by 1.</characteristic>
                     <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
                     <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
                     <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
-                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+3</characteristic>
                     <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">-</characteristic>
                   </characteristics>
                   <modifiers>
@@ -12618,7 +12642,7 @@ by 1.</characteristic>
                 </profile>
               </profiles>
               <infoLinks>
-                <infoLink name="Blast" id="85f8-8610-78b9-ffe1" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                <infoLink name="Blast" id="85f8-8610-78b9-ffe1" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
               </infoLinks>
               <entryLinks>
                 <entryLink import="true" name="Weapon Modifications" hidden="false" id="fec8-3370-c5cb-ceb8" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -12646,9 +12670,13 @@ by 1.</characteristic>
             <modifier type="append" value="D3" field="name"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Damaged: 1-4 Wounds Remaining" hidden="false" type="profile" id="c597-f117-dcff-91c6" targetId="ee64-aaaf-75df-8da9"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="eb6f-5591-4a7e-fd5f" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="5b3b-9d18-9f41-813b" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
+        <infoLink name="Damaged" hidden="false" type="rule" id="825f-3163-b95e-e99a" targetId="e8c5-d3a7-de88-7f07">
+          <modifiers>
+            <modifier type="append" value="4" field="name"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <constraints>
         <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="cec5-2793-a763-e647"/>
@@ -12659,7 +12687,7 @@ by 1.</characteristic>
       <profiles>
         <profile name="Brutalis Dreadnought" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="7f57-4ff2-3b71-eafb">
           <characteristics>
-            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">8&quot;</characteristic>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">10&quot;</characteristic>
             <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">10</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">12</characteristic>
@@ -12669,7 +12697,11 @@ by 1.</characteristic>
         </profile>
         <profile name="Brutalis Charge" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="dbd0-636-26e-2482">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this model ends a Charge move, select one enemy unit within Engagement Range of it and roll one D6: on a 2-3, that enemy unit suffers D3 mortal wounds; on a 4-5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">You can target this unit with the Crushing Impact stratagem, regardless of any other uses of that stratagem this phase. If you do:
+
+
+    That use is -1 CP.
+    That use does not prevent any uses of that stratagem on other units this phase.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12717,8 +12749,8 @@ by 1.</characteristic>
                             <characteristic name="A" typeId="2337-daa1-6682-b110">6</characteristic>
                             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
                             <characteristic name="S" typeId="ab33-d393-96ce-ccba">12</characteristic>
-                            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-                            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
+                            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+                            <characteristic name="D" typeId="3254-9fe6-d824-513e">D3+3</characteristic>
                             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Twin-linked</characteristic>
                           </characteristics>
                         </profile>
@@ -12734,7 +12766,7 @@ by 1.</characteristic>
                             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
                             <characteristic name="A" typeId="3bb-c35f-f54-fb08">4</characteristic>
                             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-                            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
+                            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
                             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
                             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-linked</characteristic>
@@ -12756,31 +12788,22 @@ by 1.</characteristic>
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Brutalis Talons" hidden="false" id="3221-309e-810a-39a9">
                   <profiles>
-                    <profile name="➤ Brutalis Talons - Strike" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="a042-66db-3ce0-a3ab">
+                    <profile name="Brutalis Talons" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="7048-2ef3-7430-e152">
                       <characteristics>
                         <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-                        <characteristic name="A" typeId="2337-daa1-6682-b110">6</characteristic>
+                        <characteristic name="A" typeId="2337-daa1-6682-b110">8</characteristic>
                         <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-                        <characteristic name="S" typeId="ab33-d393-96ce-ccba">12</characteristic>
+                        <characteristic name="S" typeId="ab33-d393-96ce-ccba">10</characteristic>
                         <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-                        <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
-                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Twin-linked</characteristic>
-                      </characteristics>
-                    </profile>
-                    <profile name="➤ Brutalis Talons - Sweep" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="7048-2ef3-7430-e152">
-                      <characteristics>
-                        <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-                        <characteristic name="A" typeId="2337-daa1-6682-b110">10</characteristic>
-                        <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-                        <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
-                        <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-                        <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
-                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Twin-linked</characteristic>
+                        <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+                        <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Cleave 2, Sustained 1 [non-Monster/Vehicle], Twin-linked</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
                   <infoLinks>
-                    <infoLink name="Twin-linked" id="17ec-7bf5-c25e-193e" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
+                    <infoLink name="Cleave" id="17ec-7bf5-c25e-193e" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                    <infoLink name="Twin-linked" id="b06f-f7f3-0216-f43a" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
+                    <infoLink name="Sustained Hits" id="e497-512e-2e4d-c3fa" hidden="false" type="rule" targetId="1897-c22c-9597-12b1"/>
                   </infoLinks>
                   <entryLinks>
                     <entryLink import="true" name="Weapon Modifications" hidden="false" id="463b-cf96-ff7d-8da8" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -12918,10 +12941,10 @@ by 1.</characteristic>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">18&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Melta 2, Twin-linked</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Melta 3, Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -15381,7 +15404,7 @@ by 1.</characteristic>
                       <infoLinks>
                         <infoLink name="Assault" id="119f-8c52-2152-8e86" hidden="false" type="rule" targetId="fc8a-8c24-bae9-cc1c"/>
                         <infoLink name="Twin-linked" id="74e0-e02a-3cb2-5fda" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
-                        <infoLink name="Pistol" id="2032-5d41-135f-7c1a" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+                        <infoLink name="Close-Quarters" id="2032-5d41-135f-7c1a" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
                         <infoLink name="Sustained Hits" id="fb22-76f0-d8ee-9e3c" hidden="false" type="rule" targetId="1897-c22c-9597-12b1"/>
                       </infoLinks>
                       <constraints>
@@ -15425,7 +15448,7 @@ by 1.</characteristic>
                       </profiles>
                       <infoLinks>
                         <infoLink name="Assault" id="b0a9-b587-3fc2-6cf8" hidden="false" type="rule" targetId="fc8a-8c24-bae9-cc1c"/>
-                        <infoLink name="Pistol" id="f7b2-b1b7-921b-1d18" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+                        <infoLink name="Close-Quarters" id="f7b2-b1b7-921b-1d18" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
                         <infoLink name="Twin-linked" id="64c3-45ec-1ae0-d651" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
                         <infoLink name="Hazardous" id="5201-1243-52ae-e123" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
                       </infoLinks>
@@ -15496,7 +15519,7 @@ by 1.</characteristic>
                       <infoLinks>
                         <infoLink name="Assault" id="4d91-c4ce-833b-956d" hidden="false" type="rule" targetId="fc8a-8c24-bae9-cc1c"/>
                         <infoLink name="Twin-linked" id="1f08-bc10-8e4c-2444" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
-                        <infoLink name="Pistol" id="f03-cd98-98c4-2388" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+                        <infoLink name="Close-Quarters" id="f03-cd98-98c4-2388" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
                         <infoLink name="Sustained Hits" id="3cb6-e3a2-d66-499a" hidden="false" type="rule" targetId="1897-c22c-9597-12b1"/>
                       </infoLinks>
                     </selectionEntry>
@@ -15527,7 +15550,7 @@ by 1.</characteristic>
                       </profiles>
                       <infoLinks>
                         <infoLink name="Assault" id="bf03-949e-88d9-7acb" hidden="false" type="rule" targetId="fc8a-8c24-bae9-cc1c"/>
-                        <infoLink name="Pistol" id="9c5b-d4b3-9582-8697" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+                        <infoLink name="Close-Quarters" id="9c5b-d4b3-9582-8697" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
                         <infoLink name="Twin-linked" id="4340-7bd8-3db3-4293" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
                         <infoLink name="Hazardous" id="defb-e57-39de-3d4e" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
                       </infoLinks>
@@ -16810,7 +16833,7 @@ by 1.</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Blast" hidden="false" type="rule" id="967a-7737-f812-3fc2" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" hidden="false" type="rule" id="967a-7737-f812-3fc2" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Hellblaster Squad" hidden="false" id="7102-b3a4-9bfc-1b84">
@@ -17985,7 +18008,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
                       </profiles>
                       <infoLinks>
                         <infoLink name="Heavy" hidden="false" type="rule" id="6a3b-5c51-2503-9fea" targetId="1202-10a8-78e9-4c67"/>
-                        <infoLink name="Blast" hidden="false" type="rule" id="b60d-ed50-4190-1d00" targetId="6c1f-1cf7-ff25-c99e"/>
+                        <infoLink name="Blast" hidden="false" type="rule" id="b60d-ed50-4190-1d00" targetId="abfe-1f79-862e-d6dd"/>
                       </infoLinks>
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a61b-b61a-506-2bd0"/>
@@ -18086,7 +18109,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
                       </profiles>
                       <infoLinks>
                         <infoLink name="Heavy" hidden="false" type="rule" id="e787-d349-7a3e-8e3f" targetId="1202-10a8-78e9-4c67"/>
-                        <infoLink name="Blast" hidden="false" type="rule" id="7454-aa8a-adee-f35" targetId="6c1f-1cf7-ff25-c99e"/>
+                        <infoLink name="Blast" hidden="false" type="rule" id="7454-aa8a-adee-f35" targetId="abfe-1f79-862e-d6dd"/>
                       </infoLinks>
                       <modifiers>
                         <modifier type="set" value="true" field="hidden">
@@ -18430,7 +18453,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
                   </profiles>
                   <infoLinks>
                     <infoLink name="Indirect Fire" id="3c13-cba2-7564-8782" hidden="false" type="rule" targetId="4ddd-4e29-acdd-5e6d"/>
-                    <infoLink name="Blast" id="2b99-5e12-4191-6a05" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                    <infoLink name="Blast" id="2b99-5e12-4191-6a05" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                   </infoLinks>
                   <entryLinks>
                     <entryLink import="true" name="Weapon Modifications" hidden="false" id="d954-27d2-c7d8-8ec7" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -19282,7 +19305,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
                 </profile>
               </profiles>
               <infoLinks>
-                <infoLink name="Blast" id="ec52-57a8-4b9f-6c26" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                <infoLink name="Blast" id="ec52-57a8-4b9f-6c26" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                 <infoLink name="Indirect Fire" id="977e-57b4-6571-eca6" hidden="false" type="rule" targetId="4ddd-4e29-acdd-5e6d"/>
               </infoLinks>
               <entryLinks>
@@ -19955,7 +19978,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 3</characteristic>
           </characteristics>
@@ -20539,7 +20562,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
                 </profile>
               </profiles>
               <infoLinks>
-                <infoLink name="Blast" id="81c9-3ebb-32e1-489b" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                <infoLink name="Blast" id="81c9-3ebb-32e1-489b" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
               </infoLinks>
               <entryLinks>
                 <entryLink import="true" name="Weapon Modifications" hidden="false" id="d6bb-e56e-d4fa-7701" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -22553,7 +22576,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
                 </profile>
               </profiles>
               <infoLinks>
-                <infoLink name="Blast" id="8c62-fb08-a64b-b191" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                <infoLink name="Blast" id="8c62-fb08-a64b-b191" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
               </infoLinks>
               <entryLinks>
                 <entryLink import="true" name="Weapon Modifications" hidden="false" id="23d0-5490-f8d8-905f" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -23152,7 +23175,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
                   <infoLinks>
                     <infoLink name="Twin-linked" id="4c27-8a96-5142-fda" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
                     <infoLink name="Hazardous" id="3b80-18eb-27c9-522c" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
-                    <infoLink name="Blast" id="b0a1-1f6-33ee-671b" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                    <infoLink name="Blast" id="b0a1-1f6-33ee-671b" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                   </infoLinks>
                   <entryLinks>
                     <entryLink import="true" name="Weapon Modifications" hidden="false" id="952b-f473-207c-0af2" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -23332,7 +23355,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
             </profile>
           </profiles>
           <infoLinks>
-            <infoLink name="Blast" hidden="false" type="rule" id="50d0-c252-df3d-404" targetId="6c1f-1cf7-ff25-c99e"/>
+            <infoLink name="Blast" hidden="false" type="rule" id="50d0-c252-df3d-404" targetId="abfe-1f79-862e-d6dd"/>
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
@@ -23845,7 +23868,7 @@ Normal move. If it does so, until the end of the turn, this unit is not eligible
                   </profiles>
                   <infoLinks>
                     <infoLink name="Devastating Wounds" hidden="false" type="rule" id="4b30-356-babc-653" targetId="be1e-ac8e-1e2c-3528"/>
-                    <infoLink name="Pistol" hidden="false" type="rule" id="a58-1037-e6fb-7679" targetId="8bf7-8812-923d-29e4"/>
+                    <infoLink name="Close-Quarters" hidden="false" type="rule" id="a58-1037-e6fb-7679" targetId="8bf7-8812-923d-29e4"/>
                   </infoLinks>
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="629-fa6f-2d8e-d40d"/>
@@ -24234,7 +24257,7 @@ You can attach this model a unit it can lead even if one Captain or Chapter Mas
                 </profile>
               </profiles>
               <infoLinks>
-                <infoLink name="Pistol" id="9859-6097-dcae-e28e" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+                <infoLink name="Close-Quarters" id="9859-6097-dcae-e28e" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
                 <infoLink name="Precision" id="f1ee-605-6db2-7515" hidden="false" type="rule" targetId="9143-31ae-e0a6-6007"/>
               </infoLinks>
               <entryLinks>
@@ -25492,14 +25515,14 @@ model is within 12&quot;.</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close-Quarters</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="f931-4454-45dc-750c" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="f931-4454-45dc-750c" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Ranged Weapon" hidden="false" id="9b43-513c-6ab1-c478" targetId="eeda-8544-a2f3-3fab" primary="false"/>
@@ -26904,7 +26927,14 @@ Attacks characteristic of 7.</characteristic>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Apothecary" hidden="false" id="8a9d-11f-fad-bd0f">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="50"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="45"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="9cfd-1c32-585f-7d5c" id="b96e-3c8c-981d-5cf7" primary="true" name="Character"/>
@@ -26922,7 +26952,7 @@ Attacks characteristic of 7.</characteristic>
         <constraint type="min" value="0" field="716d-91b7-d55a-1022" scope="self" shared="true" id="77be-e4f5-2611-d1b4" includeChildSelections="true"/>
       </constraints>
       <infoLinks>
-        <infoLink name="Leader" type="rule" id="bdb5-c15-f33e-ebb6" targetId="b4dd-3e1f-41cb-218f"/>
+        <infoLink name="Support" type="rule" id="bdb5-c15-f33e-ebb6" targetId="827d-25dc-3de8-84d7"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="366c-ed2b-2e99-b23b" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="537d-6f09-1156-ed56" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
       </infoLinks>
@@ -26936,10 +26966,10 @@ Attacks characteristic of 7.</characteristic>
         <entryLink import="true" name="Crusade" hidden="false" id="9008-e755-299e-9007" type="selectionEntryGroup" targetId="9a99-f13c-a667-e698" sortIndex="1"/>
       </entryLinks>
       <profiles>
-        <profile name="Primaris Apothecary" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="3e73-5871-b359-b78">
+        <profile name="Apothecary" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="3e73-5871-b359-b78">
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
-            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
@@ -26948,28 +26978,22 @@ Attacks characteristic of 7.</characteristic>
         </profile>
         <profile name="Narthecium" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="1b7d-5cf9-f91f-3938">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, in your Command phase, you can return 1 destroyed model (excluding Character models) to that unit.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, this unit heals D3+1 wounds.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Gene Seed Recovery" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="1826-b313-9e4f-57c">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model’s Bodyguard unit is destroyed, roll one D6: on a 2+, you gain 1CP.</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="a19-ea12-9d03-65c4">
+        <profile name="Support" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="a19-ea12-9d03-65c4">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
 
 ■ Assault Intercessor Squad
+■ Bladeguard Veteran Squad
+■ Company Heroes
 ■ Desolation Squad
-■ Devastator Squad
 ■ Hellblaster Squad
 ■ Infernus Squad
 ■ Intercessor Squad
 ■ Sternguard Veteran Squad
-■ Tactical Squad
-
-You can attach this model to one of the above units even if one Captain, Chapter Master or Lieutenant model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.</characteristic>
+</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -27060,7 +27084,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                 <entryLink import="true" name="Weapon Upgrades" hidden="false" id="fcc3-e741-0011-5b38" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
               </entryLinks>
             </entryLink>
-            <entryLink import="true" name="Close combat weapon" hidden="false" id="3ec2-e772-f282-f257" type="selectionEntry" targetId="db5b-fe94-e50c-4f4b">
+            <entryLink import="true" name="Servo Armature" hidden="false" id="3ec2-e772-f282-f257" type="selectionEntry" targetId="db5b-fe94-e50c-4f4b">
               <entryLinks>
                 <entryLink import="true" name="Weapon Upgrades" hidden="false" id="0510-14bb-cefa-1e95" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
               </entryLinks>
@@ -27077,20 +27101,20 @@ You can attach this model to one of the above units even if one Captain, Chapte
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="409f-19de-1608-29fc"/>
               </constraints>
               <profiles>
-                <profile name="Reductor Pistol" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="46d1-c07b-d1bb-4778">
+                <profile name="Reductor Pistol" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="aa7c-3107-85cf-af87">
                   <characteristics>
-                    <characteristic name="Range" typeId="9896-9419-16a1-92fc">3&quot;</characteristic>
-                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
-                    <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-                    <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
-                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Pistol</characteristic>
+                    <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                    <characteristic name="A" typeId="2337-daa1-6682-b110">1</characteristic>
+                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+                    <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+                    <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-4</characteristic>
+                    <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+                    <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Extra Attacks</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
               <infoLinks>
-                <infoLink name="Pistol" id="533e-be79-421-3c38" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+                <infoLink name="Extra Attacks" id="533e-be79-421-3c38" hidden="false" type="rule" targetId="115b-79dc-f723-d761"/>
               </infoLinks>
               <entryLinks>
                 <entryLink import="true" name="Archeotech Armament upgrade" hidden="false" id="0570-1fda-3e47-6be8" type="selectionEntry" targetId="4485-e8e3-43a0-6c02"/>
@@ -27106,11 +27130,14 @@ You can attach this model to one of the above units even if one Captain, Chapte
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Apothecary Biologis" hidden="false" id="c6e9-c0c8-5f13-5771">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="60"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
         <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="9cfd-1c32-585f-7d5c" id="1d2f-f664-b40e-69c8" primary="true" name="Character"/>
@@ -27131,6 +27158,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
         <infoLink id="3452-4340-9abf-53af" name="Leader" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="3fed-e19f-d789-ccf5" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="5fdd-00be-10f7-9b65" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
+        <infoLink name="Support" id="2a60-066c-cb05-5612" hidden="false" type="profile" targetId="bed0-0ea8-070d-4af6"/>
       </infoLinks>
       <entryLinks>
         <entryLink id="15f1-f783-aee4-f802" name="Warlord" hidden="false" collective="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry" sortIndex="2"/>
@@ -27148,25 +27176,9 @@ You can attach this model to one of the above units even if one Captain, Chapte
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">3</characteristic>
           </characteristics>
         </profile>
-        <profile name="Surgical Precision" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="a06d-1a78-a0e3-8b0d">
+        <profile name="Vivispectral Analysis Targeting" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="739f-7ad5-5b0f-cd36">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Vivispectrum" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="739f-7ad5-5b0f-cd36">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">If this model’s unit destroys an enemy unit as the result of a melee attack, until the end of the battle, this model has an Objective Control characteristic of 9.</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="90f4-f4cf-7e9-2088">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
-
-■ Aggressor Squad
-■ Eradicator Squad
-■ Heavy Intercessor Squad
-
-You can attach this model to one of the above units even if one Captain or Chapter Master model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit’s attacks have [Lethal Hits: non-Vehicle].</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -27257,7 +27269,7 @@ You can attach this model to one of the above units even if one Captain or Chap
                 <entryLink import="true" name="Weapon Upgrades" hidden="false" id="cd0c-947d-1c5c-7c6a" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
               </entryLinks>
             </entryLink>
-            <entryLink import="true" name="Close combat weapon" hidden="false" id="c277-f63c-6a70-7172" type="selectionEntry" targetId="db5b-fe94-e50c-4f4b">
+            <entryLink import="true" name="Servo Armature" hidden="false" id="c277-f63c-6a70-7172" type="selectionEntry" targetId="db5b-fe94-e50c-4f4b">
               <entryLinks>
                 <entryLink import="true" name="Weapon Upgrades" hidden="false" id="9405-4265-61bb-8b74" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
               </entryLinks>
@@ -27272,7 +27284,14 @@ You can attach this model to one of the above units even if one Captain or Chap
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Ancient" hidden="false" id="6562-d718-b8e0-c457">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="50"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="40"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="cf47-a0d7-7207-29dc" id="87-79-5ac6-b220" primary="false" name="Infantry"/>
@@ -27284,43 +27303,36 @@ You can attach this model to one of the above units even if one Captain or Chap
         <categoryLink name="Ancient" hidden="false" id="f96d-d386-1fe1-0f0c" targetId="9bb1-7b6c-326a-da2c" primary="false"/>
       </categoryLinks>
       <profiles>
-        <profile name="Primaris Ancient" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="ef41-38e-a6c5-a998">
+        <profile name="Ancient" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="ef41-38e-a6c5-a998">
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
-            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
-            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">2</characteristic>
           </characteristics>
         </profile>
-        <profile name="Unbreakable Duty" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="29e1-1525-b058-e9ad">
-          <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is within range of an objective marker and/or within 6&quot; of the centre of the battlefield, this model has the Feel No Pain 4+ ability.</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="d9f5-17f1-fc0c-cb61">
+        <profile name="Support" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="d9f5-17f1-fc0c-cb61">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
 
 ■ Assault Intercessor Squad
-■ Devastator Squad
+■ Desolation Squad
 ■ Hellblaster Squad
 ■ Infernus Squad
 ■ Intercessor Squad
 ■ Sternguard Veteran Squad
-■ Desolation Squad
-■ Tactical Squad
-
-You can attach this model to one of the above units even if one Captain, Chapter Master or Lieutenant model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.</characteristic>
+</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Leader" type="rule" id="fbce-2cd6-5a2e-ad36" targetId="b4dd-3e1f-41cb-218f"/>
-        <infoLink name="Astartes Banner" hidden="false" type="profile" id="2518-a891-3e93-cf7e" targetId="4873-996f-a8a2-bcb1"/>
+        <infoLink name="Support" type="rule" id="fbce-2cd6-5a2e-ad36" targetId="827d-25dc-3de8-84d7"/>
+        <infoLink name="" hidden="false" type="profile" id="2518-a891-3e93-cf7e" targetId="4873-996f-a8a2-bcb1"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="cc6e-fb7-411d-1491" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="4666-a96d-daf7-8f2c" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
+        <infoLink name="Raise the Banner" id="cf8c-5af1-0abb-82cb" hidden="false" type="profile" targetId="adc7-c824-86f5-db24"/>
       </infoLinks>
       <entryLinks>
         <entryLink id="3ca6-7594-661a-263b" name="Warlord" hidden="false" collective="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry" sortIndex="2">
@@ -27345,10 +27357,6 @@ You can attach this model to one of the above units even if one Captain, Chapte
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7f0f-7675-f76e-2586"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a7c6-7e37-4081-5cab"/>
               </constraints>
-              <entryLinks>
-                <entryLink import="true" name="Archeotech Armament upgrade" hidden="false" id="1d90-678e-d2ed-00bc" type="selectionEntry" targetId="4485-e8e3-43a0-6c02"/>
-                <entryLink import="true" name="Weapon Upgrades" hidden="false" id="03b9-f33f-d550-672b" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-              </entryLinks>
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
@@ -27365,12 +27373,8 @@ You can attach this model to one of the above units even if one Captain, Chapte
                         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c187-4ac2-eb70-db91"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="73db-d187-ab38-3ef0"/>
                       </constraints>
-                      <entryLinks>
-                        <entryLink import="true" name="Archeotech Armament upgrade" hidden="false" id="ece7-daab-d85b-ad79" type="selectionEntry" targetId="4485-e8e3-43a0-6c02"/>
-                        <entryLink import="true" name="Weapon Upgrades" hidden="false" id="2ec8-99fe-f923-44bf" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-                      </entryLinks>
                     </entryLink>
-                    <entryLink import="true" name="Close combat weapon" hidden="false" id="cd4f-2bdf-eeb1-a002" type="selectionEntry" targetId="f3c7-067a-894a-cc3a">
+                    <entryLink import="true" name="Close combat weapon" hidden="false" id="cd4f-2bdf-eeb1-a002" type="selectionEntry" targetId="db5b-fe94-e50c-4f4b">
                       <entryLinks>
                         <entryLink import="true" name="Weapon Upgrades" hidden="false" id="830f-cc8c-b22d-ea90" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
                       </entryLinks>
@@ -27383,7 +27387,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                 </selectionEntry>
               </selectionEntries>
               <entryLinks>
-                <entryLink import="true" name="Power Weapon" hidden="false" id="00c4-0315-3191-fcd1" type="selectionEntry" targetId="de20-8042-7b1f-dff7">
+                <entryLink import="true" name="Power Weapon" hidden="false" id="00c4-0315-3191-fcd1" type="selectionEntry" targetId="8504-91b4-305a-b7d7">
                   <entryLinks>
                     <entryLink import="true" name="Weapon Upgrades" hidden="false" id="8007-fcb3-3128-391e" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
                   </entryLinks>
@@ -27463,7 +27467,14 @@ You can attach this model to one of the above units even if one Captain, Chapte
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Bladeguard Ancient" hidden="false" id="9ca5-e5f4-f85d-bcca">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="45"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="70"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="cf47-a0d7-7207-29dc" id="dc64-8954-1e66-a23" primary="false" name="Infantry"/>
@@ -27482,8 +27493,8 @@ You can attach this model to one of the above units even if one Captain, Chapte
         <constraint type="min" value="0" field="716d-91b7-d55a-1022" scope="self" shared="true" id="d2e7-c3de-927a-c18c" includeChildSelections="true"/>
       </constraints>
       <infoLinks>
-        <infoLink name="Astartes Banner" hidden="false" type="profile" id="7abc-605f-235c-2982" targetId="4873-996f-a8a2-bcb1"/>
-        <infoLink id="b80e-7107-a966-cab1" name="Leader" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink name="Raise the Banner" hidden="false" type="profile" id="7abc-605f-235c-2982" targetId="adc7-c824-86f5-db24"/>
+        <infoLink id="b80e-7107-a966-cab1" name="Support" hidden="false" targetId="827d-25dc-3de8-84d7" type="rule"/>
         <infoLink name="Invulnerable Save" hidden="false" type="profile" id="9ee3-35d5-c5e7-a671" targetId="db19-dee7-9530-ef0e"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="9c7d-5218-2cc8-6733" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="3e6c-1e6c-eef2-4c87" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
@@ -27497,25 +27508,24 @@ You can attach this model to one of the above units even if one Captain, Chapte
         <profile name="Bladeguard Ancient" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="bdf-a17c-a74c-4f">
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
-            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
           </characteristics>
         </profile>
-        <profile name="Deeds of Heroism" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="80e9-b186-e4ce-2ae5">
+        <profile name="Deeds of Legend" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="80e9-b186-e4ce-2ae5">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, when this model is selected to fight, it can use this ability. If it does, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in this model’s unit</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this unit is within range of an objective, this unit’s melee attacks have +1 A.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="16d0-eff3-f5d2-a2cf">
+        <profile name="Support" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="16d0-eff3-f5d2-a2cf">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following unit:
 
 ■ Bladeguard Veteran Squad
-
-You can attach this model to the above unit even if one Captain, Chapter Master or Lieutenant model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.</characteristic>
+</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -27606,7 +27616,7 @@ You can attach this model to the above unit even if one Captain, Chapter Master
                 <entryLink import="true" name="Weapon Upgrades" hidden="false" id="7bf5-925f-213e-0840" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
               </entryLinks>
             </entryLink>
-            <entryLink import="true" name="Close combat weapon" hidden="false" id="40e5-ca50-a158-123d" type="selectionEntry" targetId="f3c7-067a-894a-cc3a">
+            <entryLink import="true" name="Relics of Battle" hidden="false" id="40e5-ca50-a158-123d" type="selectionEntry" targetId="0645-ac79-df4d-bd2a">
               <entryLinks>
                 <entryLink import="true" name="Weapon Upgrades" hidden="false" id="ed40-6f4a-bada-ea1d" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
               </entryLinks>
@@ -27629,12 +27639,12 @@ You can attach this model to the above unit even if one Captain, Chapter Master
         <categoryLink targetId="6e7-40c-58d9-e402" id="ea81-5fc5-b091-b9eb" primary="false" name="Faction: Adeptus Astartes"/>
       </categoryLinks>
       <infoLinks>
-        <infoLink id="7e13-9c83-8a1a-1b7e" name="Leader" hidden="false" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink id="7e13-9c83-8a1a-1b7e" name="Support" hidden="false" targetId="827d-25dc-3de8-84d7" type="rule"/>
         <infoLink name="Invulnerable Save" hidden="false" type="profile" id="a1e2-8a85-6db5-2f31" targetId="db19-dee7-9530-ef0e"/>
-        <infoLink name="Astartes Banner" hidden="false" type="profile" id="ed23-a3ba-f7fc-5f6f" targetId="4873-996f-a8a2-bcb1"/>
         <infoLink name="Deep Strike" hidden="false" type="rule" id="3adf-d05d-c59a-14cb" targetId="7cb5-dd6b-dd87-ad3b"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="717c-3bfc-616-2c3c" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="8691-7664-cf96-800d" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
+        <infoLink name="Raise the Banner" id="8cb5-707d-827a-f0ee" hidden="false" type="profile" targetId="adc7-c824-86f5-db24"/>
       </infoLinks>
       <entryLinks>
         <entryLink id="97a0-a592-2933-89e6" name="Warlord" hidden="false" collective="false" import="true" targetId="caa-f869-3cbd-b48e" type="selectionEntry" sortIndex="2"/>
@@ -27651,38 +27661,37 @@ You can attach this model to the above unit even if one Captain, Chapter Master
         <profile name="Ancient in Terminator Armor" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="46d4-cee9-bc-b12d">
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
-            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">6</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">5</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
             <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
           </characteristics>
-          <modifiers>
-            <modifier type="increment" value="1" field="750a-a2ec-90d3-21fe">
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="parent" childId="5ad9-2fe2-f5ad-3bcf" shared="true" includeChildSelections="true"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </profile>
-        <profile name="Keep the Banner High" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="15d8-f178-3876-42f5">
+        <profile name="Never Shall the Standard Fall" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="15d8-f178-3876-42f5">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Hit roll if that unit is below its Starting Strength, and add 1 to the Wound roll as well if that unit is Below Half-strength</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this unit is within range of an objective, attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="ab49-936e-921e-b30b">
+        <profile name="Support" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="ab49-936e-921e-b30b">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
 
 ■ Terminator Squad
 ■ Terminator Assault Squad
-
-You can attach this model to one of the above units even if one Captain, Chapter Master or Lieutenant model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.</characteristic>
+</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="75"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="95"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <selectionEntryGroups>
         <selectionEntryGroup name="Wargear" hidden="false" id="6c-6431-c036-ca20" defaultSelectionEntryId="c352-4bc4-16a-ee96" sortIndex="4">
@@ -27703,80 +27712,10 @@ You can attach this model to one of the above units even if one Captain, Chapte
                     <entryLink import="true" name="Weapon Upgrades" hidden="false" id="a5cb-b1f7-16fc-f2dc" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
                   </entryLinks>
                 </entryLink>
-              </entryLinks>
-              <selectionEntryGroups>
-                <selectionEntryGroup name="Melee Weapon" hidden="false" id="e265-27f8-eedb-1e6" defaultSelectionEntryId="163d-15d6-ba3b-30c5">
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f68e-963c-2cc1-2eb2"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6293-ca9d-1c50-44ed"/>
-                  </constraints>
-                  <entryLinks>
-                    <entryLink import="true" name="Power Weapon" hidden="false" id="c4dd-c7ca-afaf-d9e0" type="selectionEntry" targetId="de20-8042-7b1f-dff7">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Upgrades" hidden="false" id="e60f-f3ad-e20c-6ca1" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-                      </entryLinks>
-                    </entryLink>
-                    <entryLink import="true" name="Power Fist" hidden="false" id="3512-1f5a-010d-a51f" type="selectionEntry" targetId="ae9d-92b6-ba7b-3f52">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Upgrades" hidden="false" id="5f5b-d0c0-0678-4e20" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-                      </entryLinks>
-                    </entryLink>
-                    <entryLink import="true" name="Thunder Hammer" hidden="false" id="cbdb-fe52-e93e-2edd" type="selectionEntry" targetId="b637-5b1c-59f5-d463">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Upgrades" hidden="false" id="91c2-ef88-6a6e-0055" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-                      </entryLinks>
-                    </entryLink>
-                    <entryLink import="true" name="Chainfist" hidden="false" id="919c-6da0-85ec-2b01" type="selectionEntry" targetId="0e44-bfc8-cd51-8ad0">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Upgrades" hidden="false" id="a005-02a1-acde-958f" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-                      </entryLinks>
-                    </entryLink>
-                    <entryLink import="true" name="Close combat weapon" hidden="false" id="afc0-8f90-90fc-6a24" type="selectionEntry" targetId="f3c7-067a-894a-cc3a">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Upgrades" hidden="false" id="4b0b-78c7-3149-cced" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-                      </entryLinks>
-                    </entryLink>
-                  </entryLinks>
-                </selectionEntryGroup>
-              </selectionEntryGroups>
-            </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Thunder Hammer &amp; Terminator Storm Shield" hidden="false" id="6415-dac1-21f9-7ecb">
-              <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Terminator Storm Shield" hidden="false" id="5ad9-2fe2-f5ad-3bcf">
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1e43-2f1d-d16f-c27d"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6f8e-b14c-a817-6607"/>
-                  </constraints>
-                  <profiles>
-                    <profile name="Terminator Storm Shield" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="ff00-af01-4169-de2a">
-                      <characteristics>
-                        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">The bearer has a Wounds characteristic of 6.</characteristic>
-                      </characteristics>
-                    </profile>
-                  </profiles>
-                </selectionEntry>
-              </selectionEntries>
-              <entryLinks>
-                <entryLink import="true" name="Thunder Hammer" hidden="false" type="selectionEntry" id="b2c5-475-63d4-41c3" targetId="b637-5b1c-59f5-d463">
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="68aa-5b6e-e0f6-d81f"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9ee6-4678-c084-c85e"/>
-                  </constraints>
-                  <entryLinks>
-                    <entryLink import="true" name="Weapon Upgrades" hidden="false" id="2609-b36c-0b14-b204" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-                  </entryLinks>
-                </entryLink>
+                <entryLink import="true" name="Master-crafted Power Weapon" hidden="false" id="9e89-f508-c7d3-d92b" type="selectionEntry" targetId="cee1-0598-1469-778b"/>
               </entryLinks>
             </selectionEntry>
           </selectionEntries>
-          <entryLinks>
-            <entryLink import="true" name="Twin Lightning Claws" hidden="false" type="selectionEntry" id="d999-560b-3c1d-f99d" targetId="fd43-829-68bc-b28f">
-              <entryLinks>
-                <entryLink import="true" name="Archeotech Armament upgrade" hidden="false" id="d4a2-fbce-6751-2e11" type="selectionEntry" targetId="4485-e8e3-43a0-6c02"/>
-                <entryLink import="true" name="Weapon Upgrades" hidden="false" id="670d-3a68-eb3b-7fe4" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-              </entryLinks>
-            </entryLink>
-          </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
@@ -28604,21 +28543,33 @@ You can attach this model to one of the above units even if one Captain, Chapte
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Bolt Rifle" hidden="false" id="6155-c404-a228-cb72" collective="true">
       <profiles>
-        <profile name="Bolt Rifle" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="837b-6918-767-152b">
+        <profile name="Bolt Rifle - Focused Fire" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="837b-6918-767-152b">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">6</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Heavy, Rapid Fire 1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Bolt Rifle - Saturation" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="6a58-e083-fc72-809d">
           <characteristics>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Assault, Heavy</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Assault, Rapid Fire 1</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink name="Assault" hidden="false" type="rule" id="4bf4-3dc0-ba78-1ef" targetId="fc8a-8c24-bae9-cc1c"/>
-        <infoLink name="Heavy" hidden="false" type="rule" id="86d2-1aee-5b65-4b52" targetId="1202-10a8-78e9-4c67"/>
+        <infoLink name="Rapid Fire" hidden="false" type="rule" id="86d2-1aee-5b65-4b52" targetId="c5c8-8b58-b8b6-7786"/>
+        <infoLink name="Heavy" hidden="false" type="rule" id="038c-4ed6-9eb3-f452" targetId="1202-10a8-78e9-4c67"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Ranged Weapon" hidden="false" id="087f-88dd-5ec5-93c9" targetId="eeda-8544-a2f3-3fab" primary="false"/>
@@ -28626,7 +28577,14 @@ You can attach this model to one of the above units even if one Captain, Chapte
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Captain" hidden="false" id="6c10-5b51-5bc0-8d2c">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="80"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="9cfd-1c32-585f-7d5c" id="2216-f594-1ac3-85eb" primary="true" name="Character"/>
@@ -28653,6 +28611,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
         <infoLink id="8a13-952a-4a5-70e5" name="Rites of Battle" hidden="false" targetId="90c7-c55c-21e2-2232" type="profile"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="23b9-915-c3d6-3d21" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="cd01-df1f-c140-302e" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
+        <infoLink name="Transhuman Strategist" id="fc83-055c-b346-7299" hidden="false" type="rule" targetId="9d67-13dd-f80a-3aa4"/>
       </infoLinks>
       <profiles>
         <profile id="c1ba-2289-ba1-9cb8" name="Captain" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
@@ -28665,7 +28624,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
           </modifiers>
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
-            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
             <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
             <characteristic name="W" typeId="750a-a2ec-90d3-21fe">5</characteristic>
             <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
@@ -28677,15 +28636,14 @@ You can attach this model to one of the above units even if one Captain, Chapte
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
 
 ■ Assault Intercessor Squad
-■ Bladeguard Veteran Squad*
-■ Hellblaster Squad*
+■ Bladeguard Veteran Squad
+■ Desolation Squad
+■ Hellblaster Squad
 ■ Infernus Squad
 ■ Intercessor Squad
 ■ Sternguard Veteran Squad
 ■ Company Heroes
-■ Tactical Squad
-
-* This model cannot be attached to a Bladeguard Veteran Squad unless it is equipped with a relic shield, and cannot be attached to a Hellblaster Squad unless it is equipped with a plasma pistol.</characteristic>
+</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -28710,11 +28668,6 @@ You can attach this model to one of the above units even if one Captain, Chapte
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7799-2b9-cba9-f760" type="max"/>
                   </constraints>
                   <entryLinks>
-                    <entryLink id="74b1-e680-e6f1-2845" name="Close combat weapon" hidden="false" collective="false" import="true" targetId="6e7b-4796-0ba3-a2d0" type="selectionEntry">
-                      <entryLinks>
-                        <entryLink import="true" name="Weapon Upgrades" hidden="false" id="02cb-6733-eca9-6ca2" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
-                      </entryLinks>
-                    </entryLink>
                     <entryLink id="667f-2fe-d8c8-c6f7" name="Power Fist" hidden="false" collective="false" import="true" targetId="99de-5985-8cb8-f571" type="selectionEntry">
                       <entryLinks>
                         <entryLink import="true" name="Weapon Upgrades" hidden="false" id="b0a3-a68a-9758-8fd2" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
@@ -28748,6 +28701,10 @@ You can attach this model to one of the above units even if one Captain, Chapte
                     <entryLink import="true" name="Archeotech Armament upgrade" hidden="false" id="df3a-a555-776b-1017" type="selectionEntry" targetId="4485-e8e3-43a0-6c02"/>
                     <entryLink import="true" name="Weapon Upgrades" hidden="false" id="93e1-aa6b-21a4-0a1d" type="selectionEntryGroup" targetId="8cf2-a48c-58d2-cb4e"/>
                   </entryLinks>
+                  <infoLinks>
+                    <infoLink name="Assault" id="f5a4-0ff3-73b7-3879" hidden="false" type="rule" targetId="fc8a-8c24-bae9-cc1c"/>
+                    <infoLink name="Rapid Fire" id="b8b1-14bb-31c6-3b83" hidden="false" type="rule" targetId="c5c8-8b58-b8b6-7786"/>
+                  </infoLinks>
                 </entryLink>
               </entryLinks>
               <costs>
@@ -28819,7 +28776,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                         </profile>
                       </profiles>
                       <infoLinks>
-                        <infoLink name="Pistol" hidden="false" type="rule" id="d58e-17e4-4d94-af05" targetId="8bf7-8812-923d-29e4"/>
+                        <infoLink name="Close-Quarters" hidden="false" type="rule" id="d58e-17e4-4d94-af05" targetId="8bf7-8812-923d-29e4"/>
                         <infoLink name="Devastating Wounds" hidden="false" type="rule" id="86ce-8a81-aae0-bb33" targetId="be1e-ac8e-1e2c-3528"/>
                       </infoLinks>
                       <entryLinks>
@@ -28961,7 +28918,14 @@ You can attach this model to one of the above units even if one Captain, Chapte
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Astraeus" hidden="false" id="98db-fff3-b1b2-e22f">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="525"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="550"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+        <cost name="Honour Points" typeId="8135-9a2f-6627-09e2" value="0"/>
+        <cost name="Relic Fragments" typeId="0ece-6541-4662-ece2" value="0"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="6e7-40c-58d9-e402" id="b5a9-e1ca-f5ee-44ff" primary="false" name="Faction: Adeptus Astartes"/>
@@ -28985,9 +28949,13 @@ You can attach this model to one of the above units even if one Captain, Chapte
             <modifier type="append" value="D6+2" field="name"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Damaged: 1-8 wounds remaining" hidden="false" type="profile" id="241f-f84f-4d2f-95a7" targetId="4362-2036-1522-de2e"/>
         <infoLink name="Oath of Moment" hidden="false" type="rule" id="fc0-2f3f-d6a0-e29a" targetId="3b76-4053-ece9-6e7d"/>
         <infoLink name="Templar Vows" id="3460-8817-94c0-af9e" hidden="false" type="rule" targetId="f26c-4b28-aaea-40cf"/>
+        <infoLink name="Damaged" hidden="false" type="rule" id="5bbf-573f-5292-7d08" targetId="e8c5-d3a7-de88-7f07">
+          <modifiers>
+            <modifier type="append" value="8" field="name"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <profiles>
         <profile name="Astraeus" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="c14d-f472-9ab7-7a86">
@@ -29002,10 +28970,13 @@ You can attach this model to one of the above units even if one Captain, Chapte
         </profile>
         <profile name="Suppression Fire" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="b05-d2dc-4dd4-81ee">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Shooting phase, after this model has shot, select one enemy unit hit by one or more attacks made with its twin macro-accelerator cannon this phase. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Shooting phase, when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn:
+
+
+    While a unit is suppressed, that unit’s attacks have -1 to hit rolls.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Invulnerable Save" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="9622-e60b-c2fe-dd8f">
+        <profile name="Invulnerable Save" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="8c31-20a8-2b24-b025">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model has a 5+ invulnerable save against ranged attacks.</characteristic>
           </characteristics>
@@ -29049,7 +29020,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                     <characteristic name="Range" typeId="9896-9419-16a1-92fc">72&quot;</characteristic>
                     <characteristic name="A" typeId="3bb-c35f-f54-fb08">12</characteristic>
                     <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
-                    <characteristic name="S" typeId="2229-f494-25db-c5d3">9</characteristic>
+                    <characteristic name="S" typeId="2229-f494-25db-c5d3">10</characteristic>
                     <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
                     <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
                     <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Sustained Hits 1, Twin-linked</characteristic>
@@ -29105,7 +29076,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
                             <characteristic name="S" typeId="2229-f494-25db-c5d3">12</characteristic>
                             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-                            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6+1</characteristic>
+                            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+3</characteristic>
                             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">-</characteristic>
                           </characteristics>
                         </profile>
@@ -29127,28 +29098,28 @@ You can attach this model to one of the above units even if one Captain, Chapte
                         <profile name="➤ Plasma eradicator - standard" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="88ed-cb52-5134-d404">
                           <characteristics>
                             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
-                            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6</characteristic>
+                            <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
                             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
                             <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
                             <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
                             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast</characteristic>
+                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 2</characteristic>
                           </characteristics>
                         </profile>
                         <profile name="➤ Plasma eradicator - supercharge" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="fc19-a1ee-33c5-91e0">
                           <characteristics>
                             <characteristic name="Range" typeId="9896-9419-16a1-92fc">36&quot;</characteristic>
-                            <characteristic name="A" typeId="3bb-c35f-f54-fb08">D6</characteristic>
+                            <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
                             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
                             <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
                             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
                             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
-                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast, Hazardous</characteristic>
+                            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Blast 2, Hazardous</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
                       <infoLinks>
-                        <infoLink name="Blast" id="daba-fab9-2d2a-bd8c" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                        <infoLink name="Blast" id="daba-fab9-2d2a-bd8c" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                         <infoLink name="Hazardous" id="4b64-4a06-f2da-4f5d" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
                       </infoLinks>
                       <entryLinks>
@@ -29374,7 +29345,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                     </profile>
                   </profiles>
                   <infoLinks>
-                    <infoLink name="Blast" id="ee9e-fcf6-7878-2b2b" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                    <infoLink name="Blast" id="ee9e-fcf6-7878-2b2b" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                   </infoLinks>
                   <entryLinks>
                     <entryLink import="true" name="Weapon Modifications" hidden="false" id="4edf-a955-74d6-6df5" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -29395,7 +29366,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                     </profile>
                   </profiles>
                   <infoLinks>
-                    <infoLink name="Blast" id="119-7ff-bf6d-b14d" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                    <infoLink name="Blast" id="119-7ff-bf6d-b14d" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                   </infoLinks>
                   <entryLinks>
                     <entryLink import="true" name="Weapon Modifications" hidden="false" id="1b77-a099-8827-469f" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -29509,7 +29480,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="315b-7099-7d3b-18bf" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="315b-7099-7d3b-18bf" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Ranged Weapon" hidden="false" id="5a84-c196-659a-19ba" targetId="eeda-8544-a2f3-3fab" primary="false"/>
@@ -30098,7 +30069,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
       </profiles>
       <infoLinks>
         <infoLink name="Hazardous" hidden="false" type="rule" id="9f7d-102d-d452-a3d9" targetId="8367-374c-f87-c627"/>
-        <infoLink name="Blast" hidden="false" type="rule" id="92b5-a64f-5473-75d6" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" hidden="false" type="rule" id="92b5-a64f-5473-75d6" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Attacks Dx Weapon" hidden="false" id="dab8-4ba0-4738-1d82" targetId="e993-e086-6de1-12af" primary="false"/>
@@ -30242,7 +30213,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                     </profile>
                   </profiles>
                   <infoLinks>
-                    <infoLink name="Blast" id="efc7-8b99-8f9a-ce4b" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                    <infoLink name="Blast" id="efc7-8b99-8f9a-ce4b" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                     <infoLink name="Hazardous" id="d4f-e59-7322-ece4" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
                   </infoLinks>
                   <entryLinks>
@@ -30900,7 +30871,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                 </profile>
               </profiles>
               <infoLinks>
-                <infoLink name="Blast" id="efa6-385-1a16-b7b1" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                <infoLink name="Blast" id="efa6-385-1a16-b7b1" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
               </infoLinks>
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="42f2-ec61-4f80-87e0"/>
@@ -31219,7 +31190,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                 </profile>
               </profiles>
               <infoLinks>
-                <infoLink name="Blast" id="c9ff-4e71-a98f-9047" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                <infoLink name="Blast" id="c9ff-4e71-a98f-9047" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
                 <infoLink name="Ignores Cover" id="dffa-bb9-839c-309" hidden="false" type="rule" targetId="4640-43e7-30b-215a"/>
               </infoLinks>
               <entryLinks>
@@ -32364,7 +32335,7 @@ You can attach this model to one of the above units even if one Character model
               <infoLinks>
                 <infoLink name="Anti-" id="7f82-3d72-9c80-84a6" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
                 <infoLink name="Devastating Wounds" id="e274-ed31-1ea2-c0e2" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
-                <infoLink name="Pistol" id="5814-72f-ac1e-2450" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+                <infoLink name="Close-Quarters" id="5814-72f-ac1e-2450" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
               </infoLinks>
               <entryLinks>
                 <entryLink import="true" name="Archeotech Armament upgrade" hidden="false" id="b3df-1108-544a-6f0a" type="selectionEntry" targetId="4485-e8e3-43a0-6c02"/>
@@ -34646,7 +34617,7 @@ per turn.</characteristic>
               </profiles>
               <infoLinks>
                 <infoLink name="Anti-" id="c55d-5b09-a2c2-3afe" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
-                <infoLink name="Blast" id="db41-25e0-fd7e-cd90" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                <infoLink name="Blast" id="db41-25e0-fd7e-cd90" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
               </infoLinks>
               <entryLinks>
                 <entryLink import="true" name="Weapon Modifications" hidden="false" id="fd0d-ba28-d986-8706" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9"/>
@@ -34811,7 +34782,10 @@ per turn.</characteristic>
       <profiles>
         <profile name="Hammer of Wrath" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="1df-b883-26cb-3084">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in this unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this unit ends a charge move, you can select one enemy unit engaged with this unit. For each model in this unit engaged with that enemy unit, roll one D6:
+
+
+    On a 4+, that enemy unit suffers 1 mortal wound.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -34838,7 +34812,7 @@ per turn.</characteristic>
         <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
       </costs>
       <modifiers>
-        <modifier type="set" value="170" field="51b2-306e-1021-d207">
+        <modifier type="set" value="180" field="51b2-306e-1021-d207">
           <conditions>
             <condition type="atLeast" value="6" field="selections" scope="cdd9-efda-95-e7b2" childId="39ae-d203-80cc-60d4" shared="true" id="e634-3709-1823-c93" includeChildSelections="true"/>
           </conditions>
@@ -35622,9 +35596,9 @@ per turn.</characteristic>
       </categoryLinks>
       <comment>A5 WS2+</comment>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Master-crafted Power Weapon" hidden="false" id="2b6b-56b9-13a8-3320" collective="true">
+    <selectionEntry type="upgrade" import="true" name="Master-crafted Power Sword" hidden="false" id="2b6b-56b9-13a8-3320" collective="true">
       <profiles>
-        <profile name="Master-crafted Power Weapon" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="5560-a207-ed07-fdb6">
+        <profile name="Master-crafted Power Sword" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="5560-a207-ed07-fdb6">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
@@ -35775,7 +35749,7 @@ per turn.</characteristic>
       </constraints>
       <infoLinks>
         <infoLink name="Devastating Wounds" id="bcf9-d1f7-b793-c20" hidden="false" type="rule" targetId="be1e-ac8e-1e2c-3528"/>
-        <infoLink name="Pistol" id="119a-bd1-451f-bce4" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" id="119a-bd1-451f-bce4" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <profiles>
         <profile name="Sternguard Bolt Pistol" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="89ed-d67-d36e-8acf">
@@ -35810,7 +35784,7 @@ per turn.</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" id="42a2-d5a3-c0e7-b951" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" id="42a2-d5a3-c0e7-b951" hidden="false" type="rule" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Ranged Weapon" hidden="false" id="ad94-6ae9-8a79-1c68" targetId="eeda-8544-a2f3-3fab" primary="false"/>
@@ -35863,7 +35837,7 @@ per turn.</characteristic>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
@@ -35882,7 +35856,7 @@ per turn.</characteristic>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
@@ -35901,7 +35875,7 @@ per turn.</characteristic>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
@@ -35941,7 +35915,7 @@ per turn.</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="c677-9505-bca2-10a0" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="c677-9505-bca2-10a0" targetId="8bf7-8812-923d-29e4"/>
         <infoLink name="Anti-" id="af92-8019-5624-2a34" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
       </infoLinks>
       <categoryLinks>
@@ -36193,7 +36167,7 @@ per turn.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Anti-" id="3192-b0bd-055d-0ed1" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
-        <infoLink name="Blast" id="e0df-4d9a-82e3-6874" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" id="e0df-4d9a-82e3-6874" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Hunter-slayer missile" hidden="false" id="63a5-9c8a-4b8b-bf8b">
@@ -36260,7 +36234,7 @@ per turn.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Hazardous" hidden="false" type="rule" id="4235-6cbb-c79a-f745" targetId="8367-374c-f87-c627"/>
-        <infoLink name="Pistol" hidden="false" type="rule" id="9229-786a-f607-1cc2" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="9229-786a-f607-1cc2" targetId="8bf7-8812-923d-29e4"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Ranged Weapon" hidden="false" id="6d16-0ee7-f2f0-264d" targetId="eeda-8544-a2f3-3fab" primary="false"/>
@@ -36299,8 +36273,8 @@ per turn.</characteristic>
             <characteristic name="Range" typeId="9896-9419-16a1-92fc">24&quot;</characteristic>
             <characteristic name="A" typeId="3bb-c35f-f54-fb08">2</characteristic>
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">2+</characteristic>
-            <characteristic name="S" typeId="2229-f494-25db-c5d3">4</characteristic>
-            <characteristic name="AP" typeId="9ead-8a10-520-de15">0</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 2</characteristic>
           </characteristics>
@@ -36330,7 +36304,7 @@ per turn.</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="00dd-5762-ba1e-08ab" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="00dd-5762-ba1e-08ab" targetId="8bf7-8812-923d-29e4"/>
         <infoLink name="Melta" hidden="false" type="rule" id="3cb8-0947-3367-8a9f" targetId="7cdb-fb99-44a9-8849"/>
       </infoLinks>
       <categoryLinks>
@@ -36355,7 +36329,7 @@ per turn.</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Pistol" hidden="false" type="rule" id="c90f-e4a7-e28f-0cdc" targetId="8bf7-8812-923d-29e4"/>
+        <infoLink name="Close-Quarters" hidden="false" type="rule" id="c90f-e4a7-e28f-0cdc" targetId="8bf7-8812-923d-29e4"/>
         <infoLink name="Anti-" id="5036-a731-162b-a8c6" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
       </infoLinks>
       <categoryLinks>
@@ -36404,13 +36378,13 @@ per turn.</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Blast" id="0200-4635-4ef2-38d9" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" id="0200-4635-4ef2-38d9" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Plasma cannon" hidden="false" id="fdd7-3066-57cc-ce52" collective="false">
       <infoLinks>
         <infoLink name="Hazardous" id="c016-10d3-85c3-767d" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
-        <infoLink name="Blast" id="b4c9-a171-1411-6895" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" id="b4c9-a171-1411-6895" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <profiles>
         <profile name="➤ Plasma cannon - standard" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="c718-bdaf-b0b4-3f35">
@@ -36457,7 +36431,7 @@ per turn.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Indirect Fire" id="3d5d-d3b5-cd89-f1b4" hidden="false" type="rule" targetId="4ddd-4e29-acdd-5e6d"/>
-        <infoLink name="Blast" id="8edd-6d8c-74a4-261b" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" id="8edd-6d8c-74a4-261b" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Attacks Dx Weapon" hidden="false" id="8e96-e021-2a3b-65b1" targetId="e993-e086-6de1-12af" primary="false"/>
@@ -36542,7 +36516,7 @@ per turn.</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Indirect Fire" id="292c-6edd-7e21-ea15" hidden="false" type="rule" targetId="4ddd-4e29-acdd-5e6d"/>
-        <infoLink name="Blast" id="f62d-bbeb-79ee-ceaf" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" id="f62d-bbeb-79ee-ceaf" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Attacks Dx Weapon" hidden="false" id="0296-ef13-2d16-5e7b" targetId="e993-e086-6de1-12af" primary="false"/>
@@ -36563,7 +36537,7 @@ per turn.</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Blast" id="dcd4-4dc4-8a02-5a78" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+        <infoLink name="Blast" id="dcd4-4dc4-8a02-5a78" hidden="false" type="rule" targetId="abfe-1f79-862e-d6dd"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Attacks Dx Weapon" hidden="false" id="ee4e-ac26-7da4-8075" targetId="e993-e086-6de1-12af" primary="false"/>
@@ -36720,16 +36694,59 @@ the Hit roll.</characteristic>
         <categoryLink targetId="091f-c1c6-7108-a175" id="74dc-91ea-2670-607d" primary="false" name="Ferren Areios"/>
       </categoryLinks>
     </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Master-crafted Power Weapon" hidden="false" id="cee1-0598-1469-778b" collective="true">
+      <profiles>
+        <profile name="Master-crafted Power Weapon" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" hidden="false" id="7911-6e9c-043e-84dd">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <comment>A5 WS3+</comment>
+      <categoryLinks>
+        <categoryLink name="Power Weapon" hidden="false" id="bc83-635b-3ebc-e029" targetId="72a2-ff76-451c-9d12" primary="false"/>
+        <categoryLink name="Melee Weapon" hidden="false" id="6aa1-49cf-3f76-d867" targetId="ccdd-3987-11ed-90cd" primary="false"/>
+      </categoryLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Relics of Battle" id="0645-ac79-df4d-bd2a">
+      <profiles>
+        <profile name="Relics of Battle" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons" id="4a38-dde4-1c52-70e9">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink name="Melee Weapon" hidden="false" id="a3f3-db9e-70c2-a618" targetId="ccdd-3987-11ed-90cd" primary="false"/>
+      </categoryLinks>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedProfiles>
-    <profile id="90c7-c55c-21e2-2232" name="Rites of Battle" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+    <profile id="90c7-c55c-21e2-2232" name="Strategic Acumen" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
       <characteristics>
-        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.</characteristic>
+        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase.</characteristic>
       </characteristics>
     </profile>
     <profile id="fdf1-64a5-906c-3474" name="Finest Hour" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
       <characteristics>
-        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and those weapons have the [DEVASTATING WOUNDS] ability.</characteristic>
+        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per Battle:
+In the Fight phase, when this unit is selected to fight, you can use this ability. If you do, this model’s melee attacks have:
+
+
+    +3 A.
+    [Devastating Wounds].</characteristic>
       </characteristics>
     </profile>
     <profile name="Psychic Hood" hidden="false" id="116b-b23c-4ea4-30ed" typeName="Abilities" typeId="9cc3-6d83-4dd3-9b64">
@@ -36749,16 +36766,16 @@ the Hit roll.</characteristic>
     </profile>
     <profile name="Invulnerable Save" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="db19-dee7-9530-ef0e">
       <characteristics>
-        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">4+</characteristic>
+        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">4++</characteristic>
       </characteristics>
       <comment>4+</comment>
     </profile>
-    <profile name="Damaged: 1-4 Wounds Remaining" hidden="false" id="ee64-aaaf-75df-8da9" typeName="Abilities" typeId="9cc3-6d83-4dd3-9b64">
+    <profile name="Damaged 4" hidden="false" id="ee64-aaaf-75df-8da9" typeName="Abilities" typeId="9cc3-6d83-4dd3-9b64">
       <characteristics>
         <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.</characteristic>
       </characteristics>
     </profile>
-    <profile name="Damaged: 1-5 Wounds Remaining" hidden="false" id="1aac-b083-4318-f750" typeName="Abilities" typeId="9cc3-6d83-4dd3-9b64">
+    <profile name="Damaged 5" hidden="false" id="1aac-b083-4318-f750" typeName="Abilities" typeId="9cc3-6d83-4dd3-9b64">
       <characteristics>
         <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.</characteristic>
       </characteristics>
@@ -36773,9 +36790,40 @@ the Hit roll.</characteristic>
         <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Once per battle, at the start of any phase, you can select one friendly Adeptus Astartes unit that is Battle-shocked and within 12&quot; of this model. That unit is no longer Battle-shocked.</characteristic>
       </characteristics>
     </profile>
-    <profile name="Astartes Banner" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="4873-996f-a8a2-bcb1">
+    <profile name="Honour of the Company" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="4873-996f-a8a2-bcb1">
       <characteristics>
-        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, add 1 to the Objective Control characteristic of models in that unit.</characteristic>
+        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This unit has +1 OC.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="8b27-57d8-84d0-1f58">
+      <characteristics>
+        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
+
+
+
+
+■ AGGRESSOR SQUAD
+■ ERADICATOR SQUAD WITH HEAVY BOLTERS
+■ ERADICATOR SQUAD WITH MELTA RIFLES
+■ HEAVY INTERCESSOR SQUAD</characteristic>
+      </characteristics>
+      <comment>Gravis</comment>
+    </profile>
+    <profile name="Support" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="bed0-0ea8-070d-4af6">
+      <characteristics>
+        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
+
+
+■ AGGRESSOR SQUAD
+■ ERADICATOR SQUAD WITH HEAVY BOLTERS
+■ ERADICATOR SQUAD WITH MELTA RIFLES
+■ HEAVY INTERCESSOR SQUAD</characteristic>
+      </characteristics>
+      <comment>Gravis</comment>
+    </profile>
+    <profile name="Raise the Banner" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="adc7-c824-86f5-db24">
+      <characteristics>
+        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the end of your Movement phase, if this unit is controlling an objective, that objective is secured.</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -48816,10 +48864,25 @@ Until the end of the phase, this model&apos;s melee weapons have that ability.</
     </profileType>
   </profileTypes>
   <sharedRules>
-    <rule name="Oath of Moment" id="3b76-4053-ece9-6e7d" hidden="false">
-      <description>If your Army Faction is **^^Adeptus Astartes^^**, at the start of your Command phase, select one unit from your opponent’s army. Until the start of your next Command phase, that enemy unit is your Oath of Moment target. Each time a model with this ability makes an attack that targets your Oath of Moment target:
-■ You can reroll the Hit roll
-■ If you are using a Codex: Space Marines Detachment and your army does not include one or more units with the **^^Black Templars^^**, **^^Blood Angels^^**, **^^Dark Angels^^**, **^^Deathwatch^^** or **^^Space Wolves^^** keywords, add 1 to the Wound roll as well.</description>
+    <rule name="Combat Doctrines" id="3b76-4053-ece9-6e7d" hidden="false">
+      <description>At the start of your Command phase, you can select one combat doctrine listed below. If you do, that combat doctrine is active for friendly ADEPTUS ASTARTES units with this ability until the start of your next Command phase.
+
+
+ASSAULT DOCTRINE
+When this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge.
+
+
+DEVASTATOR DOCTRINE
+This unit’s ranged attacks have [ASSAULT].
+
+
+TACTICAL DOCTRINE
+When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot and eligible to declare a charge.
+Unless otherwise stated:
+
+
+    You can only select each combat doctrine once per battle.
+    Only one combat doctrine can be active for each unit. If a rule makes a combat doctrine active for a unit, any combat doctrine previously active for that unit is no longer active for that unit.</description>
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <conditions>
@@ -48851,6 +48914,9 @@ If this unit has the **^^Infantry^^** keyword:
           </conditions>
         </modifier>
       </modifiers>
+    </rule>
+    <rule name="Transhuman Strategist" id="9d67-13dd-f80a-3aa4" hidden="false">
+      <description>At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.</description>
     </rule>
   </sharedRules>
   <infoLinks>

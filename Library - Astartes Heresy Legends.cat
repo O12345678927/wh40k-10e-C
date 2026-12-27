@@ -778,13 +778,14 @@
             <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-1</characteristic>
             <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
-            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Sustained Hits 1, Twin-linked</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Rapid Fire 2, Sustained Hits 1, Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink id="2c26-8118-4b80-1722" name="Sustained Hits" hidden="false" targetId="1897-c22c-9597-12b1" type="rule"/>
-        <infoLink id="f18a-ae1b-fe6a-8b92" name="Twin-linked" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
+        <infoLink id="f18a-ae1b-fe6a-8b92" name="Rapid Fire" hidden="false" targetId="c5c8-8b58-b8b6-7786" type="rule"/>
+        <infoLink id="2a4b-07a8-615d-c3c4" name="Twin-linked" hidden="false" targetId="cf93-ad4d-2f08-a79d" type="rule"/>
       </infoLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="0"/>
@@ -825,7 +826,7 @@
             <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
             <characteristic name="S" typeId="2229-f494-25db-c5d3">12</characteristic>
             <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
-            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6+1</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D3+3</characteristic>
             <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-linked</characteristic>
           </characteristics>
         </profile>
@@ -9141,7 +9142,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </profile>
         <profile name="Lord&apos;s Retinue" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="962f-688d-ccdc-2696">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the Start of the Battle; Attach this Unit to one WARLORD Unit in your army, even if one or more other models have already been attached to it. In such cases, if that Bodyguard unit is destroyed, the WARLORD model becomes leader of this unit. If you cannot attach this model to a WARLORD Unit, this Unit cannot be deployed and counts as having been destroyed during the first battle round.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the Start of the Battle; Attach this Unit to one WARLORD Unit in your army, even if one or more other Units have already been attached to it. In such cases, if that Bodyguard Unit is destroyed, the WARLORD model becomes the Leader of this Unit. If you cannot attach this Unit to a WARLORD Unit, this Unit cannot be deployed and counts as having been destroyed during the first battle round.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9399,7 +9400,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </modifiers>
       <infoLinks>
         <infoLink name="Deep Strike" id="b9ba-aed3-ab8e-dc7f" hidden="false" type="rule" targetId="7cb5-dd6b-dd87-ad3b"/>
-        <infoLink name="Invulnerable Save [5+]" id="9945-f6d2-5ce3-a9f7" hidden="false" type="profile" targetId="0b83-bdb8-5b21-0efc"/>
+        <infoLink name="Invulnerable Save [4+]" id="9945-f6d2-5ce3-a9f7" hidden="false" type="profile" targetId="735b-0675-25f1-b5a8"/>
       </infoLinks>
       <modifierGroups>
         <modifierGroup type="and">
@@ -9908,7 +9909,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       <infoLinks>
         <infoLink name="Leader" id="2a93-f958-53fe-8d21" hidden="false" type="rule" targetId="b4dd-3e1f-41cb-218f"/>
         <infoLink name="Deep Strike" id="5ba1-249c-5a65-fc69" hidden="false" type="rule" targetId="7cb5-dd6b-dd87-ad3b"/>
-        <infoLink name="Invulnerable Save [5+]" id="95c7-d7f9-48b7-fd85" hidden="false" type="profile" targetId="0b83-bdb8-5b21-0efc"/>
+        <infoLink name="Invulnerable Save [4+]" id="95c7-d7f9-48b7-fd85" hidden="false" type="profile" targetId="735b-0675-25f1-b5a8"/>
       </infoLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Wargear" id="b0b4-e089-bf42-ff40" hidden="false" sortIndex="4">
@@ -10158,9 +10159,9 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Sustained Hits 2</characteristic>
           </characteristics>
         </profile>
@@ -10171,7 +10172,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits</characteristic>
           </characteristics>
         </profile>
@@ -10184,11 +10185,12 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Dark Angels Inner Circle Knights Cenobium" hidden="false" id="7543-cf78-fe7d-d317">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="250"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
         <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
       </costs>
       <profiles>
         <profile name="Order Exemplars" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="1a4e-308f-613c-2bec">
@@ -10297,7 +10299,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="set" value="360" field="51b2-306e-1021-d207">
+        <modifier type="set" value="500" field="51b2-306e-1021-d207">
           <conditions>
             <condition type="atLeast" value="6" field="selections" scope="7543-cf78-fe7d-d317" childId="9737-53a7-2645-bcf1" shared="true" id="5d66-1688-5124-f1f6"/>
           </conditions>
@@ -10849,6 +10851,11 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time an Enemy Unit ends a Move within Engagement Range of this Unit; Increase the T Characteristic of Models in this Unit by 1 until the start of your next Command Phase.</characteristic>
           </characteristics>
         </profile>
+        <profile name="Lord&apos;s Retinue" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="bbe7-db3f-0b31-e963">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the Start of the Battle; Attach this Unit to one WARLORD Unit in your army, even if one or more other Units have already been attached to it. In such cases, if that Bodyguard Unit is destroyed, the WARLORD model becomes the Leader of this Unit. If you cannot attach this Unit to a WARLORD Unit, this Unit cannot be deployed and counts as having been destroyed during the first battle round.</characteristic>
+          </characteristics>
+        </profile>
       </profiles>
       <constraints>
         <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="cae2-b02d-8e9e-b779"/>
@@ -10861,7 +10868,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
         <infoLink name="Invulnerable Save [4+]" id="d684-3115-a88b-3936" hidden="false" type="profile" targetId="735b-0675-25f1-b5a8"/>
       </infoLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="300"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="180"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -10933,8 +10940,8 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
                 </profile>
               </profiles>
               <constraints>
-                <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="d4f7-e5e7-d774-fe3c-min"/>
-                <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="d4f7-e5e7-d774-fe3c-max"/>
+                <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="d4f7-e5e7-d774-fe3c-min"/>
+                <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="d4f7-e5e7-d774-fe3c-max"/>
               </constraints>
             </selectionEntry>
           </selectionEntries>
@@ -11461,7 +11468,7 @@ The first time each Phase a Model in this Unit would have Damage Inflicted to it
       </constraints>
       <infoLinks>
         <infoLink name="Deep Strike" id="51d9-c469-4442-e91a" hidden="false" type="rule" targetId="7cb5-dd6b-dd87-ad3b"/>
-        <infoLink name="Invulnerable Save [5+]" id="6716-2783-b676-510a" hidden="false" type="profile" targetId="0b83-bdb8-5b21-0efc"/>
+        <infoLink name="Invulnerable Save [4+]" id="6716-2783-b676-510a" hidden="false" type="profile" targetId="735b-0675-25f1-b5a8"/>
       </infoLinks>
       <costs>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="230"/>
@@ -12946,7 +12953,8 @@ Each Unit may only use this Ability once per Battle</characteristic>
         </profile>
         <profile name="Lies and Obfuscation" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="6d5b-0131-3867-83f5">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Models in this Unit start the Game Hidden, and remain Hidden until they make a Ranged Attack</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this Unit is selected as the target of a Shooting Attack; Reduce the Range Characteristic of Ranged Weapon&apos;s in the Attacking Unit by 4&quot; until the end of that Shooting Attack.
+Each time this Unit is selected as the target of a Charge; Reduce that Charge Roll by 2.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leaders" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="f5cb-6382-eff6-0296">
@@ -13086,7 +13094,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Alpha Legion Headhunter Kill Team" hidden="false" id="a1bb-d44c-9f9f-613b">
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="120"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="125"/>
         <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
         <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
         <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
@@ -13107,7 +13115,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <constraint type="min" value="0" field="716d-91b7-d55a-1022" scope="self" shared="true" id="c8a9-e725-0d5a-8e7a" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Superlative Assassins" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="67b6-0e73-fceb-f293">
+        <profile name="Sever the Head" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="67b6-0e73-fceb-f293">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Weapons equipped by Models in this Unit gain the Precision Ability</characteristic>
           </characteristics>
@@ -13123,8 +13131,8 @@ Each Unit may only use this Ability once per Battle</characteristic>
           <selectionEntries>
             <selectionEntry type="model" import="true" name="Headhunter" hidden="false" id="540d-d771-ab2f-769e" sortIndex="2">
               <constraints>
-                <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="9efd-88af-3aae-af01"/>
-                <constraint type="max" value="5" field="selections" scope="parent" shared="true" id="22b9-d195-b208-7765"/>
+                <constraint type="min" value="4" field="selections" scope="parent" shared="true" id="9efd-88af-3aae-af01"/>
+                <constraint type="max" value="9" field="selections" scope="parent" shared="true" id="22b9-d195-b208-7765"/>
               </constraints>
               <profiles>
                 <profile name="Headhunter" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="a3b5-3858-6a4a-3b8f">
@@ -13195,9 +13203,9 @@ Each Unit may only use this Ability once per Battle</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="set" value="240" field="51b2-306e-1021-d207">
+        <modifier type="set" value="245" field="51b2-306e-1021-d207">
           <conditions>
-            <condition type="atLeast" value="4" field="selections" scope="self" childId="model" shared="true" includeChildSelections="true"/>
+            <condition type="atLeast" value="6" field="selections" scope="self" childId="model" shared="true" includeChildSelections="true"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -13565,7 +13573,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
           </characteristics>
         </profile>
       </profiles>
-      <comment>A5 WS 3+</comment>
+      <comment>A5 WS 3+ | 5 -2 1</comment>
       <categoryLinks>
         <categoryLink name="Melee Weapon" hidden="false" id="8b59-fa48-32f5-1312" targetId="ccdd-3987-11ed-90cd" primary="false"/>
       </categoryLinks>
@@ -14225,7 +14233,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
               <profiles>
                 <profile name="Phoenix Guard" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="7266-4ebc-6c61-b0de">
                   <characteristics>
-                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">7&quot;</characteristic>
                     <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">6</characteristic>
                     <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
@@ -14254,7 +14262,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
               <profiles>
                 <profile name="Phoenix Champion" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="31dd-a5ee-7845-3e13">
                   <characteristics>
-                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">7&quot;</characteristic>
                     <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">6</characteristic>
                     <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
                     <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
@@ -14284,9 +14292,9 @@ Each Unit may only use this Ability once per Battle</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a Model in this Unit is Targeted for a Melee Attack; The WS of that Attack is Reduced to WS 5+</characteristic>
           </characteristics>
         </profile>
-        <profile name="Lord&apos;s Retinue" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="2d65-5b44-0f6d-64aa">
+        <profile name="Phoenician Guard" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="2d65-5b44-0f6d-64aa">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the Start of the Battle; Attach this Unit to one WARLORD Unit in your army, even if one or more other models have already been attached to it. In such cases, if that Bodyguard unit is destroyed, the WARLORD model becomes leader of this unit. If you cannot attach this model to a WARLORD Unit, this Unit cannot be deployed and counts as having been destroyed during the first battle round.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the Start of the Battle; Attach one Unit with this Ability to one WARLORD Unit in your army, even if one or more other models have already been attached to it. In such cases, if that Bodyguard unit is destroyed, the WARLORD model becomes leader of this unit. If you cannot attach one Unit with this Ability to a WARLORD Unit, Units with this Ability cannot be deployed and count as having been destroyed during the first battle round.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -14387,19 +14395,381 @@ Each Unit may only use this Ability once per Battle</characteristic>
       </profiles>
       <comment>A4 2+</comment>
     </selectionEntry>
+    <selectionEntry type="model" import="true" name="Character Base" hidden="false" id="b8cb-33f8-02d9-6cff">
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="dbd4-63-af05-998" id="5512-542a-4e4a-711f" primary="true" name="Vehicle"/>
+        <categoryLink targetId="6df-937-16bc-8c1a" id="7e28-a889-8873-8f37" primary="false" name="Smoke"/>
+        <categoryLink targetId="d38b-c5f4-6414-19d4" id="1a42-6ffa-5f03-6e87" primary="false" name="Cerberus"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink id="e92d-115d-d3de-d2ee" name="Damaged: 1-6 wounds remaining" hidden="false" targetId="8edb-b088-4c26-2fef" type="profile"/>
+        <infoLink id="0246-765d-1375-8d1f" name="Deadly Demise" hidden="false" targetId="b68a-5ded-65ac-98c" type="rule">
+          <modifiers>
+            <modifier type="append" field="name" value="D6"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Profile" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="ac9e-4563-5fe7-7de5">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">10&quot;</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">12</characteristic>
+            <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">18</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">6</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Ability" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="fc68-1957-6b8b-261d">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this unit shoots its Cerberus neutron pulse array in your Shooting phase, provided it Remained Stationary this turn, that weapon has the [LETHAL HITS] ability.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Wargear" id="9d3c-0724-1a0f-d759" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="Armoured tracks" hidden="false" id="a054-d6d1-f7bc-3a49" collective="false" targetId="3013-a16f-26c5-21fa" type="selectionEntry">
+              <entryLinks>
+                <entryLink import="true" name="Weapon Modifications" hidden="false" id="02f2-36cb-801b-9fc8" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9" flatten="false"/>
+              </entryLinks>
+            </entryLink>
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Cerberus neutron pulse array" hidden="false" id="9b2a-dd05-3479-b677">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4529-4cb6-0bbc-9a91"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="77aa-a6d2-5ee0-a242"/>
+              </constraints>
+              <profiles>
+                <profile name="Cerberus neutron pulse array" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="e508-2806-6e15-cffe">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9896-9419-16a1-92fc">48&quot;</characteristic>
+                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
+                    <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                    <characteristic name="S" typeId="2229-f494-25db-c5d3">16</characteristic>
+                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6+3</characteristic>
+                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-linked</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Twin-linked" id="b03c-f8e9-29b5-69da" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
+              </infoLinks>
+              <entryLinks>
+                <entryLink import="true" name="Weapon Modifications" hidden="false" id="d350-d34e-4d80-caa6" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9" flatten="false"/>
+              </entryLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="9ed-cbf4-bfe5-90bf" shared="true" id="1463-6cd5-89be-a24f" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Alpha Legion Saboteur" hidden="false" id="d772-8815-8f2f-e00a">
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="135"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="dbd4-63-af05-998" id="5765-fec2-a5e8-c296" primary="true" name="Vehicle"/>
+        <categoryLink targetId="6df-937-16bc-8c1a" id="c326-69ed-6627-706f" primary="false" name="Smoke"/>
+        <categoryLink targetId="d38b-c5f4-6414-19d4" id="ca7f-ac2b-fa4e-5d7c" primary="false" name="Cerberus"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Alpha Legion Saboteur" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="8584-476f-a884-bb50">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+            <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">3</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Support" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="a303-c795-07f9-4ab4">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This Model Supports the same Units as a Master of Executions *or* Lieutenant.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="False Colours" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="ac2d-0309-c86b-0283">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Until this Unit has made an Attack; This Unit cannot be targeted by Ranged Weapons or Charges unless the attacking model is within 6&quot; of this unit</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Rewards of Treachery" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="b626-cde4-c6bc-61d5">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When Mustering your Army; You may include one LEGION/CHAPTER specific Unit from any LEGION/CHAPTER.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Wargear" id="5ead-e45c-4829-6fef" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="Banestrike Combi-bolter" hidden="false" id="aeee-0aef-f137-8ed2" collective="false" targetId="dbed-f9e4-d71f-e338" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3d6d-e48b-430d-315b"/>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="38c6-6b2e-b6b1-0d1c"/>
+              </constraints>
+            </entryLink>
+            <entryLink import="true" name="Power Dagger" hidden="false" id="ce8c-0bd7-6d19-885c" collective="false" targetId="6558-d4a6-380d-cd90" type="selectionEntry">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cffb-93cd-d525-6b79"/>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d48e-3c6e-2f7b-0317"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Venom Sphere" hidden="false" id="17de-c517-3da6-ad30">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1d5d-4628-1567-e93c"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fbe8-4388-7058-a3df"/>
+              </constraints>
+              <profiles>
+                <profile name="Venom Sphere" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="ae5d-bdab-35b5-5d75">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9896-9419-16a1-92fc">10&quot;</characteristic>
+                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
+                    <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                    <characteristic name="S" typeId="2229-f494-25db-c5d3">2</characteristic>
+                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">1</characteristic>
+                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Anti-Infantry [3+], Blast [2], One Shot</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Blast" id="b2ff-abde-3ff8-157d" hidden="false" type="rule" targetId="6c1f-1cf7-ff25-c99e"/>
+                <infoLink name="One Shot" id="953b-cded-2ec6-2901" hidden="false" type="rule" targetId="cd26-1611-860a-91e4"/>
+                <infoLink name="Anti-" id="96f7-6eae-e4fe-21e9" hidden="false" type="rule" targetId="4111-82e3-9444-e942"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Dark Angels Paladin of the Hekatonystika" hidden="false" id="01c7-7230-3fa7-ba58">
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="160"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="dbd4-63-af05-998" id="ca62-a3f7-23e7-cc46" primary="true" name="Vehicle"/>
+        <categoryLink targetId="6df-937-16bc-8c1a" id="4c55-b70a-e11a-2197" primary="false" name="Smoke"/>
+        <categoryLink targetId="d38b-c5f4-6414-19d4" id="b296-02ec-d82e-80e7" primary="false" name="Cerberus"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink name="Invulnerable Save [5+]" id="10d5-cc9b-7b67-b7e1" hidden="false" type="profile" targetId="0b83-bdb8-5b21-0efc"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Dark Angels Paladin of the Hekatonystika" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="5fd4-16fc-2ace-5991">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+            <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">5</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">0</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leader" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="cd09-7615-52d7-1083">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This Unit can be Attached to any Unit a Captain *or* Chaos Lord could Attach to.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Sword of the Order" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="489c-a4a1-138a-b9cc">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Melee Attacks made by this Model score Critical Hits on a 4+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Order Exemplar" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="b91b-c1ba-b910-6dcc">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">At the Start of the Battle select one of the following Orders of the Hekatonystika to be active for this Unit until the End of the Battle;
+
+■ **Augurs of Weakness** - Each time a Model in this Unit makes an Attack targeting a VEHICLE Model; add 1 to the Wound Roll
+■ **Icons of Resolve** - Add 1 to the Leadership Characteristic of Models in this Unit
+■ **Slayers of Kings** - Each time a Model in this Unit makes a Melee Attack targeting a CHARACTER Unit; you can reroll Hit Rolls of 1
+■ **Hunters of Beasts** - Each time a Model in this Unit makes a Melee Attack targeting a MONSTER Unit; you can reroll the Wound Roll
+■ **Reapers of Hosts** - At the start of the Fight Phase; each Model in this Unit that is in Base Contact with more than 1 Enemy Model may add 1 to the Attacks Characteristic of its Melee Weapons for each Enemy Model in Base Contact
+■ **Breakers of Witches** - Each time a Model in this Unit makes a Melee Attack targeting a PSYKER or DAEMON Unit; you can reroll the Hit and Wound Rolls</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Wargear" id="cef3-e5e9-4f4b-81e0" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="Terranic Greatsword" hidden="false" id="1a7a-7044-85a7-e5bf" collective="false" targetId="24b7-f685-8d88-7c65" type="selectionEntry">
+              <entryLinks>
+                <entryLink import="true" name="Weapon Modifications" hidden="false" id="2133-23fe-0209-575d" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9" flatten="false"/>
+              </entryLinks>
+            </entryLink>
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Plasma Incinerator" hidden="false" id="7bdd-0772-40df-e0fc">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0f4a-c8c2-eddf-a615"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6398-0999-6b48-8428"/>
+              </constraints>
+              <profiles>
+                <profile name="➤ Plasma Incinerator - Standard" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="87e0-63b0-3b0a-7497">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9896-9419-16a1-92fc">9&quot;</characteristic>
+                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3+1</characteristic>
+                    <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
+                    <characteristic name="S" typeId="2229-f494-25db-c5d3">7</characteristic>
+                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="➤ Plasma Incinerator - Supercharge" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="edda-4ed4-0c3a-20dc">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9896-9419-16a1-92fc">9&quot;</characteristic>
+                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">D3+1</characteristic>
+                    <characteristic name="BS" typeId="94d-8a98-cf90-183e">N/A</characteristic>
+                    <characteristic name="S" typeId="2229-f494-25db-c5d3">8</characteristic>
+                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-3</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">3</characteristic>
+                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Torrent, Hazardous</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Hazardous" id="6628-69e5-4197-11c6" hidden="false" type="rule" targetId="8367-374c-f87-c627"/>
+                <infoLink name="Torrent" id="0cd7-9bce-330e-30c8" hidden="false" type="rule" targetId="5edf-d619-23e0-9b56"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="9ed-cbf4-bfe5-90bf" shared="true" id="7192-2f36-9ecc-d0e1" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Character Base" hidden="false" id="f2ad-735b-fbba-cd94">
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+        <cost name="Crusade Points" typeId="b03b-c239-15a5-da55" value="0"/>
+        <cost name="Crusade: Battle Honours" typeId="75bb-ded1-c86d-bdf0" value="0"/>
+        <cost name="Crusade: Experience" typeId="a623-fe74-1d33-cddf" value="0"/>
+        <cost name="Crusade: Weapon Modifications" typeId="716d-91b7-d55a-1022" value="0"/>
+        <cost name="Blackstone Fragments" typeId="ac6b-ced3-9b5e-9a6e" value="0"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="dbd4-63-af05-998" id="2fd3-36cf-f6c1-8dba" primary="true" name="Vehicle"/>
+        <categoryLink targetId="6df-937-16bc-8c1a" id="dbbc-d375-cc3c-664a" primary="false" name="Smoke"/>
+        <categoryLink targetId="d38b-c5f4-6414-19d4" id="1cad-299a-d3f7-01c2" primary="false" name="Cerberus"/>
+      </categoryLinks>
+      <infoLinks>
+        <infoLink id="4daf-27a8-fe95-e0dd" name="Damaged: 1-6 wounds remaining" hidden="false" targetId="8edb-b088-4c26-2fef" type="profile"/>
+        <infoLink id="eeda-9214-1f6c-d816" name="Deadly Demise" hidden="false" targetId="b68a-5ded-65ac-98c" type="rule">
+          <modifiers>
+            <modifier type="append" field="name" value="D6"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <profiles>
+        <profile name="Profile" typeId="c547-1836-d8a-ff4f" typeName="Unit" hidden="false" id="331c-d310-ca09-f747">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">10&quot;</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">12</characteristic>
+            <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">18</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">6</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Ability" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities" hidden="false" id="4cd0-2129-e2be-f3e5">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time this unit shoots its Cerberus neutron pulse array in your Shooting phase, provided it Remained Stationary this turn, that weapon has the [LETHAL HITS] ability.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Wargear" id="a07d-636d-c010-9797" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="Armoured tracks" hidden="false" id="92d3-a035-7341-970a" collective="false" targetId="3013-a16f-26c5-21fa" type="selectionEntry">
+              <entryLinks>
+                <entryLink import="true" name="Weapon Modifications" hidden="false" id="d8b3-5a28-71ca-b3f1" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9" flatten="false"/>
+              </entryLinks>
+            </entryLink>
+          </entryLinks>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Cerberus neutron pulse array" hidden="false" id="9e29-8c35-70a1-2036">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3c85-387c-355e-9a51"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="116c-e9ee-5431-412c"/>
+              </constraints>
+              <profiles>
+                <profile name="Cerberus neutron pulse array" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="c24a-3470-c9f3-ee21">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9896-9419-16a1-92fc">48&quot;</characteristic>
+                    <characteristic name="A" typeId="3bb-c35f-f54-fb08">3</characteristic>
+                    <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+                    <characteristic name="S" typeId="2229-f494-25db-c5d3">16</characteristic>
+                    <characteristic name="AP" typeId="9ead-8a10-520-de15">-4</characteristic>
+                    <characteristic name="D" typeId="a354-c1c8-a745-f9e3">D6+3</characteristic>
+                    <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Twin-linked</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Twin-linked" id="56a4-9601-b080-09df" hidden="false" type="rule" targetId="cf93-ad4d-2f08-a79d"/>
+              </infoLinks>
+              <entryLinks>
+                <entryLink import="true" name="Weapon Modifications" hidden="false" id="40e1-0d52-fb0d-e6a8" type="selectionEntryGroup" targetId="f9da-852a-d7f0-92e9" flatten="false"/>
+              </entryLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <modifiers>
+        <modifier type="set" value="true" field="hidden">
+          <conditions>
+            <condition type="lessThan" value="1" field="selections" scope="roster" childId="9ed-cbf4-bfe5-90bf" shared="true" id="09dc-1d1f-b175-b2a7" includeChildSelections="true" includeChildForces="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedProfiles>
-    <profile id="8edb-b088-4c26-2fef" name="Damaged: 1-6 wounds remaining" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+    <profile id="8edb-b088-4c26-2fef" name="Damaged 6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
       <characteristics>
         <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.</characteristic>
       </characteristics>
     </profile>
-    <profile id="d44e-2f5-cadf-9eb" name="Damaged: 1-4 wounds remaining" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+    <profile id="d44e-2f5-cadf-9eb" name="Damaged 4" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
       <characteristics>
         <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.</characteristic>
       </characteristics>
     </profile>
-    <profile id="3106-d752-30b8-b24d" name="Damaged: 1-5 wounds remaining" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+    <profile id="3106-d752-30b8-b24d" name="Damaged 5" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
       <characteristics>
         <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.</characteristic>
       </characteristics>
@@ -14409,9 +14779,9 @@ Each Unit may only use this Ability once per Battle</characteristic>
         <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.</characteristic>
       </characteristics>
     </profile>
-    <profile name="Damaged: 1-8 wounds remaining" hidden="false" id="4362-2036-1522-de2e" typeName="Abilities" typeId="9cc3-6d83-4dd3-9b64">
+    <profile name="Damaged 8" hidden="false" id="4362-2036-1522-de2e" typeName="Abilities" typeId="9cc3-6d83-4dd3-9b64">
       <characteristics>
-        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model has 1-8 wounds remaining, subtract 4 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll.</characteristic>
+        <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model has 1-8 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.</characteristic>
       </characteristics>
     </profile>
     <profile name="Hellflamer" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons" hidden="false" id="cf56-3eca-1ad7-9340">
@@ -14447,9 +14817,9 @@ Each Unit may only use this Ability once per Battle</characteristic>
     </rule>
   </sharedRules>
   <entryLinks>
-    <entryLink import="true" name="Alpha Legion Lernaen Terminator Squad" hidden="false" id="d1a0-6a9d-3807-3a9d" type="selectionEntry" targetId="bde0-2950-d6f0-bed8"/>
+    <entryLink import="true" name="Alpha Legion Saboteur" hidden="false" id="d1a0-6a9d-3807-3a9d" type="selectionEntry" targetId="d772-8815-8f2f-e00a"/>
     <entryLink import="true" name="Dark Angels Dreadwing Interemptor Squad" hidden="false" id="abd3-6968-29e8-5c63" type="selectionEntry" targetId="035a-e150-a80f-de3c"/>
-    <entryLink import="true" name="Dark Angels Inner Circle Knights Cenobium" hidden="false" id="c25d-b85b-a7c8-1e92" type="selectionEntry" targetId="7543-cf78-fe7d-d317"/>
+    <entryLink import="true" name="Dark Angels Paladin of the Hekatonystika" hidden="false" id="c25d-b85b-a7c8-1e92" type="selectionEntry" targetId="01c7-7230-3fa7-ba58"/>
     <entryLink import="true" name="White Scars Golden Keshig Squadron" hidden="false" id="4496-b774-7a4d-9d9e" type="selectionEntry" targetId="816b-3793-505a-fc8b"/>
     <entryLink import="true" name="Iron Warriors Iron Circle Maniple" hidden="false" id="d312-cd51-3dd9-898e" type="selectionEntry" targetId="3d63-5c3c-25fd-f294"/>
     <entryLink import="true" name="Iron Warriors Iron Legionaries" hidden="false" id="8027-c588-5755-104a" type="selectionEntry" targetId="39e5-0442-1ab8-bdd7"/>
@@ -14487,5 +14857,7 @@ Each Unit may only use this Ability once per Battle</characteristic>
     <entryLink import="true" name="Raven Guard Mor Deythan Squad" hidden="false" id="d9ad-0e62-2bf1-3e7a" type="selectionEntry" targetId="3832-5a91-54b9-05eb"/>
     <entryLink import="true" name="Alpha Legion Headhunter Kill Team" hidden="false" id="2ca7-8b25-84fe-a273" type="selectionEntry" targetId="a1bb-d44c-9f9f-613b"/>
     <entryLink import="true" name="Emperor&apos;s Children Sun Killer Squad" hidden="false" id="3262-bee9-6bf1-1cfb" type="selectionEntry" targetId="0bc8-2e50-e5af-3518"/>
+    <entryLink import="true" name="Dark Angels Inner Circle Knights Cenobium" hidden="false" id="d8bc-6d0c-2f34-e3d0" type="selectionEntry" targetId="7543-cf78-fe7d-d317"/>
+    <entryLink import="true" name="Alpha Legion Lernaen Terminator Squad" hidden="false" id="eeff-8cbd-fec7-236e" type="selectionEntry" targetId="bde0-2950-d6f0-bed8"/>
   </entryLinks>
 </catalogue>
